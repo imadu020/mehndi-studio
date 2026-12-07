@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mehndi-studio.pages.dev/sitemap.xml

@@ -1,0 +1,415 @@
+#!/usr/bin/env python3
+"""Mehndi Studio — static site generator. Run: python3 build.py
+Emits the whole site into the repo root. assets/js/ads.js and assets/css
+are hand-maintained and NOT touched by this script (fleet pattern)."""
+import json, os, secrets, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from designs_data import DESIGNS
+from designs_data2 import DESIGNS2
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+BASE = "https://mehndi-studio.pages.dev"
+BRAND = "#7F1D1D"  # deep henna maroon — hard colour, pure white canvas
+NAME = "Mehndi Studio"
+ALL = DESIGNS + DESIGNS2
+
+GSC_TOKEN = "4cG-Xgdo_r61ClE7yeh8MrbAPYSqcxFUXi9z2Y-alfo"
+BING_TOKEN = "1E87C6B7FD19545AFC1FB12AB9DDC39A"
+
+# ---------- fleet directory footer (copied from the fleet standard) ----------
+FLEET_DIR = open(os.path.join(ROOT, "fleet_dir.html"), encoding="utf-8").read() \
+    if os.path.exists(os.path.join(ROOT, "fleet_dir.html")) else ""
+
+def esc(s):
+    return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+             .replace('"', "&quot;"))
+
+def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
+    url = BASE + path
+    og = og_img or (BASE + "/assets/og.png")
+    ld = ""
+    if extra_ld:
+        ld = ('<script type="application/ld+json">\n'
+              + json.dumps(extra_ld, indent=2) + "\n</script>\n")
+    pin = ""
+    if pin_desc:
+        pin = f'<meta name="pinterest" content="nopin" />\n'  # placeholder removed below
+        pin = ""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta name="google-site-verification" content="{GSC_TOKEN}">
+<meta name="msvalidate.01" content="{BING_TOKEN}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{og}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{og}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+{ld}</head>
+"""
+
+HEADER = f"""<body>
+<header class="site-head">
+  <a class="logo" href="/"><span class="mark">✿</span>Mehndi<em>Studio</em></a>
+  <span class="badge-free">40 free designs · step-by-step</span>
+  <nav>
+    <a href="/">Gallery</a>
+    <a href="/beginner/">Beginner Corner</a>
+    <a href="/bridal/">Bridal</a>
+    <a href="/eid/">Eid</a>
+    <a href="/about/">About &amp; Aftercare</a>
+  </nav>
+</header>
+"""
+
+def footer(smartlink=""):
+    sl = ""
+    if smartlink:
+        sl = f' · <a href="{smartlink}" target="_blank" rel="sponsored noopener">Sponsored</a>'
+    return f"""{FLEET_DIR}
+<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. All artwork is original illustration created for this site. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/privacy/">Privacy</a></footer>
+<script src="/assets/js/ads.js" defer></script>
+</body>
+</html>
+"""
+
+AD_TOP = '<div class="ad-slot" data-slot="page-top"></div>\n'
+AD_BOTTOM = '<div class="ad-slot" data-slot="page-bottom"></div>\n'
+
+def card(d):
+    occ = " ".join(d["occasions"])
+    t = d["minutes"]
+    tband = "t1" if t < 10 else ("t2" if t <= 20 else ("t3" if t <= 40 else "t4"))
+    return f"""<article class="card" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
+  <a href="/designs/{d['slug']}/"><img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" loading="lazy" width="600" height="800"></a>
+  <div class="card-body">
+    <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
+    <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">⏱ {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
+  </div>
+</article>"""
+
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(content)
+    print("wrote", path)
+
+# ================= HOME (gallery + filters) =================
+def home():
+    diffs = ["Very simple", "Simple", "Medium", "Detailed", "Bridal"]
+    occs = ["Eid", "Diwali", "Wedding", "Party", "Daily", "Kids", "Festivals"]
+    styles = sorted({d["style"] for d in ALL})
+    places = ["Front hand", "Back hand", "Fingers", "Wrist", "Forearm", "Feet", "Both hands"]
+    def opts(vals):
+        return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in vals)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "name": NAME, "url": BASE + "/"},
+        {"@type": "ItemList", "name": "Mehndi designs", "numberOfItems": len(ALL),
+         "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                              "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
+                             for i, d in enumerate(ALL)]}]}
+    body = HEADER + AD_TOP + f"""
+<main>
+<section class="hero">
+  <h1>Mehndi designs for every hand, every occasion</h1>
+  <p class="lede">40 free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. No sign-up, nothing to buy.</p>
+  <p class="hero-links"><a class="btn" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a></p>
+</section>
+<section class="filters" id="gallery">
+  <h2>Browse all 40 designs</h2>
+  <div class="filter-row">
+    <label>Difficulty <select id="f-difficulty"><option value="">All levels</option>{opts(diffs)}</select></label>
+    <label>Occasion <select id="f-occasion"><option value="">All occasions</option>{opts(occs)}</select></label>
+    <label>Style <select id="f-style"><option value="">All styles</option>{opts(styles)}</select></label>
+    <label>Placement <select id="f-placement"><option value="">All placements</option>{opts(places)}</select></label>
+    <label>Time <select id="f-time"><option value="">Any time</option><option value="t1">Under 10 min</option><option value="t2">10–20 min</option><option value="t3">20–40 min</option><option value="t4">Over 40 min</option></select></label>
+  </div>
+  <p class="count" id="result-count"></p>
+  <div class="grid">
+{chr(10).join(card(d) for d in ALL)}
+  </div>
+  <p class="empty" id="no-results" hidden>No design matches that mix yet — try removing one filter.</p>
+</section>
+<section class="strip">
+  <div><h2>Beginner Corner</h2><p>Your first five designs, in the order to learn them — from a 5-minute finger vine to a full simple palm.</p><a class="btn" href="/beginner/">Start learning →</a></div>
+  <div><h2>Bridal Collection</h2><p>Full-hand classics, arms to the elbow, bridal feet — plus the modern minimal set for brides who want less.</p><a class="btn" href="/bridal/">See bridal designs →</a></div>
+  <div><h2>Eid Collection</h2><p>Chaand (moon) designs, quick Eid-morning flowers and full festive palms, ready for Chaand Raat.</p><a class="btn" href="/eid/">See Eid designs →</a></div>
+</section>
+</main>
+""" + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + footer()
+    write("index.html", head("Mehndi Studio — 40 Free Mehndi & Henna Designs with Step-by-Step Guides",
+          "Browse 40 free mehndi designs with difficulty, time and occasion for each — very simple beginner designs, Eid favourites and full bridal sets, every one with a step-by-step drawing guide.",
+          "/", extra_ld=ld) + body)
+
+# ================= DESIGN PAGES =================
+def design_page(d):
+    steps_ld = {"@type": "HowTo", "name": f"How to draw the {d['name']} mehndi design",
+                "totalTime": f"PT{d['minutes']}M",
+                "step": [{"@type": "HowToStep", "position": i + 1, "text": s}
+                         for i, s in enumerate(d["steps"])]}
+    crumbs = {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": d["name"],
+         "item": f"{BASE}/designs/{d['slug']}/"}]}
+    img_ld = {"@type": "ImageObject", "contentUrl": f"{BASE}/assets/img/{d['slug']}.jpg",
+              "caption": f"{d['name']} mehndi design — original illustration"}
+    ld = {"@context": "https://schema.org", "@graph": [steps_ld, crumbs, img_ld]}
+    rel = [x for x in ALL if x is not d and (x["style"] == d["style"] or x["difficulty"] == d["difficulty"])][:3]
+    steps_html = "\n".join(f"<li>{esc(s)}</li>" for s in d["steps"])
+    occ_links = " · ".join(d["occasions"])
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(d['name'])}</span></nav>
+<article class="design">
+  <h1>{esc(d['name'])} — mehndi design</h1>
+  <p class="lede">{esc(d['blurb'])}</p>
+  <div class="design-main">
+    <figure class="design-fig">
+      <img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" width="600" height="800">
+      <figcaption>Original illustration created for Mehndi Studio — your result will vary with your cone and hand, and that's the charm.</figcaption>
+    </figure>
+    <div class="design-side">
+      <table class="facts-table">
+        <tr><th>Difficulty</th><td>{esc(d['difficulty'])}</td></tr>
+        <tr><th>Time to draw</th><td>About {d['minutes']} minutes</td></tr>
+        <tr><th>Best for</th><td>{esc(occ_links)}</td></tr>
+        <tr><th>Style</th><td>{esc(d['style'])}</td></tr>
+        <tr><th>Placement</th><td>{esc(d['placement'])}</td></tr>
+      </table>
+      <p class="dl-row"><a class="btn" href="/assets/img/{d['slug']}.jpg" download>⬇ Download printable sheet</a> <button class="btn ghost" onclick="window.print()">🖨 Print</button></p>
+      <p class="pin-note">Saving to Pinterest? The tall image above is pin-ready — pin it straight from this page.</p>
+      <h2>How to draw it</h2>
+      <ol class="steps">{steps_html}</ol>
+      <p class="tip"><strong>Artist's tip:</strong> {esc(d['tip'])}</p>
+    </div>
+  </div>
+</article>
+<section class="related"><h2>You may also like</h2><div class="grid">
+{chr(10).join(card(x) for x in rel)}
+</div></section>
+</main>
+""" + AD_BOTTOM + footer()
+    write(f"designs/{d['slug']}/index.html",
+          head(f"{d['name']} Mehndi Design — {d['difficulty']}, {d['minutes']} min | Mehndi Studio",
+               f"{d['name']}: a {d['difficulty'].lower()} {d['style'].lower()} mehndi design for {occ_links.lower()}, about {d['minutes']} minutes, with a step-by-step drawing guide and printable sheet.",
+               f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/{d['slug']}.jpg", extra_ld=ld) + body)
+
+# ================= COLLECTION PAGES =================
+def collection(slugpath, title, desc, h1, intro, designs, faq=None):
+    ld_items = {"@context": "https://schema.org", "@graph": [
+        {"@type": "ItemList", "name": title, "numberOfItems": len(designs),
+         "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                              "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
+                             for i, d in enumerate(designs)]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": h1, "item": BASE + "/" + slugpath + "/"}]}]}
+    if faq:
+        ld_items["@graph"].append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq]})
+    faq_html = ""
+    if faq:
+        faq_html = '<section class="faq"><h2>Questions</h2>' + "".join(
+            f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq) + "</section>"
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(h1)}</span></nav>
+<h1>{esc(h1)}</h1>
+<p class="lede">{esc(intro)}</p>
+<div class="grid">
+{chr(10).join(card(d) for d in designs)}
+</div>
+{faq_html}
+</main>
+""" + AD_BOTTOM + footer()
+    write(f"{slugpath}/index.html", head(title, desc, "/" + slugpath + "/", extra_ld=ld_items) + body)
+
+def beginner():
+    order = ["tiny-finger-vines", "single-mandala-palm", "dot-petal-wrist-band",
+             "one-flower-back-hand", "simple-paisley-palm"]
+    by = {d["slug"]: d for d in ALL}
+    designs = [by[s] for s in order]
+    steps_html = "".join(
+        f'<li><a href="/designs/{d["slug"]}/"><strong>Lesson {i+1}: {esc(d["name"])}</strong></a> — {esc(d["difficulty"])}, about {d["minutes"]} minutes. {esc(d["blurb"])}</li>'
+        for i, d in enumerate(designs))
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "ItemList", "name": "Beginner Corner — your first five mehndi designs",
+         "numberOfItems": 5,
+         "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                              "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
+                             for i, d in enumerate(designs)]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Beginner Corner", "item": BASE + "/beginner/"}]}]}
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>Beginner Corner</span></nav>
+<h1>Beginner Corner — your first five designs</h1>
+<p class="lede">Never held a henna cone? Learn in this order. Each design teaches one new skill, and by Lesson 5 you will be drawing the paisley that sits inside almost every traditional design. All five together take under an hour of practice.</p>
+<ol class="lessons">{steps_html}</ol>
+<section class="faq"><h2>Before you start</h2>
+<h3>What do I need?</h3><p>One henna cone (natural, brown henna — see the safety note on our <a href="/about/">About &amp; Aftercare</a> page), a tissue, and a steady table. Nothing else.</p>
+<h3>How long does the colour last?</h3><p>Natural henna stains for 1–3 weeks depending on where it is (palms last longest) and how long the paste stayed on. Leave paste on at least 2 hours; overnight gives the deepest colour.</p>
+<h3>My lines are shaky. Is that normal?</h3><p>Completely. Rest both elbows on the table, squeeze gently, and keep the cone moving — slow, hovering lines wobble more than steady ones.</p>
+</section>
+</main>
+""" + AD_BOTTOM + footer()
+    write("beginner/index.html",
+          head("Beginner Corner — Learn Mehndi in 5 Simple Designs | Mehndi Studio",
+               "New to henna? Learn mehndi step by step with five very simple designs in the right order — finger vines, mandala palm, wrist band, first flower and the classic paisley.",
+               "/beginner/", extra_ld=ld) + body)
+
+def designs_index():
+    groups = {}
+    for d in ALL:
+        groups.setdefault(d["difficulty"], []).append(d)
+    order = ["Very simple", "Simple", "Medium", "Detailed", "Bridal"]
+    secs = ""
+    for g in order:
+        items = "".join(f'<li><a href="/designs/{d["slug"]}/">{esc(d["name"])}</a> — {d["minutes"]} min · {esc(d["style"])} · {esc(d["placement"])}</li>' for d in groups[g])
+        secs += f'<h2>{esc(g)} designs</h2><ul class="plain-list">{items}</ul>'
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "All mehndi designs",
+          "numberOfItems": len(ALL),
+          "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                               "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
+                              for i, d in enumerate(ALL)]}
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>All designs A–Z by level</span></nav>
+<h1>All 40 mehndi designs, by level</h1>
+<p class="lede">Every design on the site, grouped from very simple to full bridal. Prefer pictures? Use the <a href="/#gallery">gallery with filters</a> instead.</p>
+{secs}
+</main>
+""" + AD_BOTTOM + footer()
+    write("designs/index.html",
+          head("All 40 Mehndi Designs by Level | Mehndi Studio",
+               "The complete Mehndi Studio index: 40 henna designs grouped by difficulty, with time, style and placement for each.",
+               "/designs/", extra_ld=ld) + body)
+
+def about():
+    faq = [("Is mehndi safe?",
+            "Natural henna — a green-brown powder mixed into a brown paste — has been used on skin for thousands of years and is generally safe. Avoid anything sold as 'black henna': it can contain PPD, a chemical that can burn skin and cause lifelong allergies. Real henna is never jet black and never stains instantly."),
+           ("How do I make the colour darker?",
+            "Leave the paste on longer (4–6 hours or overnight), keep the design warm, and avoid water for the first 12 hours after removing the paste. The stain darkens over the following 24–48 hours."),
+           ("How long does a design last?",
+            "Typically 1–3 weeks. Palms and soles stain darkest and last longest; the backs of hands fade sooner."),
+           ("Can children use henna?",
+            "Natural henna is traditionally used for children at festivals, but always patch-test a small dot first, use only natural (never 'black') henna, and supervise application.")]
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+    faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>About &amp; Aftercare</span></nav>
+<h1>About mehndi — and how to look after it</h1>
+<p class="lede">Mehndi is the art of drawing with henna paste — a plant dye used across South Asia, the Middle East and East Africa for weddings, Eid, Diwali and every celebration in between. Mehndi Studio collects designs for everyone: brides, beginners, children, party guests and working artists looking for fresh layouts.</p>
+<h2>Aftercare: the five rules of a deep stain</h2>
+<ol class="steps">
+<li>Let the paste dry fully, then leave it on — 2 hours minimum, 4–6 for events, overnight for brides.</li>
+<li>Seal it once dry with a lemon-and-sugar dab to keep the paste moist and in place.</li>
+<li>Remove the paste by scraping, never by washing, and rub a natural oil (coconut or mustard) over the design.</li>
+<li>Keep water off the design for the first 12 hours if you can.</li>
+<li>Expect the colour to bloom: orange at first, deep maroon-brown by day two.</li>
+</ol>
+<h2>Safety, plainly</h2>
+{faq_html}
+<p>All artwork on this site is original illustration made for Mehndi Studio — designs are shown as illustrations, not photographs, so your own result will have its own character.</p>
+</main>
+""" + AD_BOTTOM + footer()
+    write("about/index.html",
+          head("About Mehndi & Henna Aftercare | Mehndi Studio",
+               "What mehndi is, the five aftercare rules for a deep stain, and honest safety guidance — including why to avoid 'black henna'.",
+               "/about/", extra_ld=ld) + body)
+
+def privacy():
+    body = HEADER + f"""
+<main>
+<h1>Privacy</h1>
+<p class="lede">Mehndi Studio is a static website. We run no accounts, no sign-ups, no comments and no contact forms, and we collect no personal information about you.</p>
+<h2>What runs on this site</h2>
+<p>Pages are plain files. The gallery filters work entirely in your browser. Downloading a printable sheet simply downloads the image file — nothing is uploaded anywhere.</p>
+<h2>Advertising</h2>
+<p>When advertising is enabled on this site it is served by Adsterra, which may use cookies to measure and personalise ads. You can clear or block cookies in your browser settings at any time; the site works fully without them.</p>
+<h2>Analytics</h2>
+<p>If analytics are enabled, they are aggregate page-view statistics only (which pages are popular), never individual profiles.</p>
+</main>
+""" + footer()
+    write("privacy/index.html", head("Privacy | Mehndi Studio",
+          "Mehndi Studio privacy: no accounts, no sign-ups, no personal data collected.", "/privacy/") + body)
+
+def notfound():
+    body = HEADER + """
+<main>
+<h1>That page has faded away</h1>
+<p class="lede">Like henna after three weeks, this page is gone. The designs are all still here though:</p>
+<p><a class="btn" href="/">Browse the gallery →</a></p>
+</main>
+""" + footer()
+    write("404.html", head("Page not found | Mehndi Studio", "Page not found.", "/404.html") + body)
+
+def sitemap():
+    urls = [("/", "weekly", "1.0"), ("/designs/", "weekly", "0.8"),
+            ("/beginner/", "monthly", "0.8"), ("/bridal/", "monthly", "0.8"),
+            ("/eid/", "monthly", "0.8"), ("/about/", "monthly", "0.6"),
+            ("/privacy/", "yearly", "0.3")]
+    urls += [(f"/designs/{d['slug']}/", "monthly", "0.7") for d in ALL]
+    items = "\n".join(f'  <url><loc>{BASE}{u}</loc><changefreq>{c}</changefreq><priority>{p}</priority></url>'
+                      for u, c, p in urls)
+    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n')
+
+def main():
+    # IndexNow key file (kept stable across rebuilds)
+    keyfile = os.path.join(ROOT, "indexnow_key.txt")
+    if os.path.exists(keyfile):
+        key = open(keyfile).read().strip()
+    else:
+        key = secrets.token_hex(16)
+        open(keyfile, "w").write(key)
+    with open(os.path.join(ROOT, key + ".txt"), "w") as f:
+        f.write(key)
+    home()
+    for d in ALL:
+        design_page(d)
+    beginner()
+    designs_index()
+    bridal = [d for d in ALL if d["difficulty"] == "Bridal" or (d["difficulty"] == "Detailed" and "Wedding" in d["occasions"])]
+    collection("bridal", "Bridal Mehndi Collection — Full-Hand & Modern Bridal Designs | Mehndi Studio",
+               "Bridal mehndi designs: classic full-hand sets front and back, arms to the elbow, bridal feet, and a modern minimal bridal — each with time, steps and printable sheet.",
+               "Bridal Mehndi Collection",
+               "The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — plus a modern minimal design for brides who want less. Every design lists its real drawing time, so you can plan the day honestly.",
+               bridal,
+               faq=[("When should bridal mehndi be applied?",
+                     "One to two days before the wedding. Natural henna reaches its deepest colour 24–48 hours after the paste comes off."),
+                    ("How long does a full bridal set take?",
+                     "A classic front-and-back set with feet usually takes 3–5 hours of drawing in total, plus at least 30 minutes of drying before the bride needs to move around.")])
+    eid = [d for d in ALL if "Eid" in d["occasions"]]
+    collection("eid", "Eid Mehndi Designs — Chaand, Quick & Festive Henna | Mehndi Studio",
+               "Eid mehndi designs from 5-minute chaand (moon) motifs to full festive palms — every design with difficulty, time and a step-by-step guide.",
+               "Eid Mehndi Designs",
+               "For Chaand Raat and Eid morning: the crescent-moon chaand, quick flowers you can draw in minutes, and full festive palms for when there is time to celebrate properly.",
+               eid,
+               faq=[("What is the most traditional Eid design?",
+                     "The chaand — a crescent moon, often with a star — drawn for Chaand Raat, the night the Eid moon is sighted. Our Moon & Stars design takes about 8 minutes."),
+                    ("I only have 10 minutes on Eid morning. What should I pick?",
+                     "One-Flower Back Hand or the Simple Mandala Back Hand: both look complete in about 10–15 minutes.")])
+    about()
+    privacy()
+    notfound()
+    sitemap()
+    print(f"Built {len(ALL)} designs.")
+
+if __name__ == "__main__":
+    main()

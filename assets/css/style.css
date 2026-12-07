@@ -1,0 +1,73 @@
+/* Mehndi Studio — hard deep henna maroon #7F1D1D on pure white. */
+:root { --brand: #7F1D1D; --brand-dark: #5F1414; --ink: #1d1d1f; --mut: #5c5c60; --line: #e6ddd5; --chip: #fdf3ec; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: var(--ink); background: #fff; }
+a { color: var(--brand); }
+.site-head { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; padding: .8rem 1.2rem; border-bottom: 3px solid var(--brand); background: #fff; position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 1.45rem; font-weight: bold; color: var(--ink); text-decoration: none; }
+.logo .mark { color: var(--brand); margin-right: .3rem; }
+.logo em { color: var(--brand); font-style: normal; }
+.badge-free { background: var(--brand); color: #fff; padding: .2rem .6rem; border-radius: 999px; font-size: .8rem; font-family: system-ui, sans-serif; }
+.site-head nav { margin-left: auto; display: flex; gap: 1rem; font-family: system-ui, sans-serif; }
+.site-head nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.site-head nav a:hover { color: var(--brand); }
+main { max-width: 1180px; margin: 0 auto; padding: 1.2rem; }
+h1 { font-size: 2.1rem; line-height: 1.15; margin: .4rem 0 .6rem; }
+h2 { font-size: 1.4rem; margin-top: 1.6rem; }
+.lede { font-size: 1.12rem; color: #333; max-width: 62ch; }
+.btn { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; padding: .55rem 1.1rem; border-radius: 8px; font-family: system-ui, sans-serif; font-weight: 600; border: 2px solid var(--brand); cursor: pointer; font-size: 1rem; }
+.btn:hover { background: var(--brand-dark); }
+.btn.ghost { background: #fff; color: var(--brand); }
+.hero { text-align: left; padding: 1.2rem 0 .4rem; }
+.hero h1 { font-size: 2.5rem; }
+.hero-links { display: flex; gap: .7rem; flex-wrap: wrap; }
+.filters { margin-top: 1.5rem; }
+.filter-row { display: flex; flex-wrap: wrap; gap: .8rem; font-family: system-ui, sans-serif; background: var(--chip); border: 1px solid var(--line); padding: .9rem; border-radius: 10px; }
+.filter-row label { display: flex; flex-direction: column; gap: .3rem; font-size: .85rem; font-weight: 600; }
+.filter-row select { padding: .45rem; border: 1px solid #cbb; border-radius: 6px; font-size: .95rem; background: #fff; }
+.count { font-family: system-ui, sans-serif; color: var(--mut); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.1rem; margin-top: 1rem; }
+.card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.card img { width: 100%; height: auto; display: block; aspect-ratio: 3/4; object-fit: cover; }
+.card-body { padding: .7rem .9rem .9rem; }
+.card h3 { margin: .1rem 0 .4rem; font-size: 1.08rem; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--brand); }
+.facts { margin: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+.chip { background: var(--chip); border: 1px solid var(--line); border-radius: 999px; padding: .12rem .55rem; font-size: .78rem; font-family: system-ui, sans-serif; }
+.chip.diff { background: var(--brand); color: #fff; border-color: var(--brand); font-weight: 700; }
+.strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.1rem; margin: 2.2rem 0; }
+.strip > div { border: 2px solid var(--brand); border-radius: 12px; padding: 1.1rem; }
+.strip h2 { margin-top: 0; color: var(--brand); }
+.crumbs { font-family: system-ui, sans-serif; color: var(--mut); margin-bottom: .4rem; }
+.design-main { display: grid; grid-template-columns: minmax(280px, 460px) 1fr; gap: 1.6rem; align-items: start; }
+@media (max-width: 760px) { .design-main { grid-template-columns: 1fr; } }
+.design-fig { margin: 0; }
+.design-fig img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.design-fig figcaption { color: var(--mut); font-size: .88rem; margin-top: .4rem; }
+.facts-table { border-collapse: collapse; width: 100%; max-width: 430px; }
+.facts-table th, .facts-table td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid var(--line); }
+.facts-table th { color: var(--brand); width: 38%; }
+.dl-row { display: flex; gap: .6rem; flex-wrap: wrap; margin: 1rem 0; }
+.pin-note { color: var(--mut); font-size: .9rem; }
+ol.steps li, .lessons li { margin-bottom: .55rem; line-height: 1.45; }
+.tip { background: var(--chip); border-left: 4px solid var(--brand); padding: .7rem .9rem; border-radius: 0 8px 8px 0; }
+.lessons { font-size: 1.05rem; }
+.plain-list li { margin-bottom: .35rem; }
+.faq h3 { margin-bottom: .2rem; color: var(--brand); }
+.related { margin-top: 2rem; }
+.ad-slot { max-width: 1180px; margin: .8rem auto; text-align: center; }
+.ad-label { font-size: .7rem; color: var(--mut); text-transform: uppercase; letter-spacing: .08em; font-family: system-ui, sans-serif; }
+.fleet-dir { max-width: 1180px; margin: 2.5rem auto 0; padding: 1.2rem; border-top: 2px solid var(--brand); }
+.fleet-dir h2 { color: var(--brand); }
+.fleet-note { color: var(--mut); }
+.fleet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.fleet-group h3 { margin-bottom: .3rem; }
+.fleet-group ul { list-style: none; padding: 0; margin: 0; }
+.fleet-group li { margin-bottom: .3rem; font-size: .92rem; }
+.site-foot { max-width: 1180px; margin: 0 auto; padding: 1.2rem; color: var(--mut); font-size: .92rem; border-top: 1px solid var(--line); }
+@media print {
+  .site-head, .site-foot, .fleet-dir, .ad-slot, .dl-row, .related, .crumbs { display: none !important; }
+  .design-main { grid-template-columns: 1fr; }
+  .design-fig img { max-height: 85vh; object-fit: contain; }
+}
