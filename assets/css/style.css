@@ -71,3 +71,11 @@ ol.steps li, .lessons li { margin-bottom: .55rem; line-height: 1.45; }
   .design-main { grid-template-columns: 1fr; }
   .design-fig img { max-height: 85vh; object-fit: contain; }
 }
+.dotd, .trending { margin-top: 2rem; }
+.dotd .grid, .trending .grid { grid-template-columns: repeat(auto-fill, minmax(230px, 300px)); }
+.step-img { display: block; width: 150px; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); margin: .45rem 0 .8rem; }
+.step-imgs { display: flex; flex-wrap: wrap; gap: .7rem; margin: .5rem 0 1.4rem; }
+.step-imgs figure { margin: 0; width: 120px; }
+.step-imgs img { width: 120px; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.step-imgs figcaption { font-size: .78rem; color: var(--mut); font-family: system-ui, sans-serif; margin-top: .25rem; text-align: center; }
+.step-visuals h3 a { color: var(--brand); text-decoration: none; }

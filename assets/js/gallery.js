@@ -1,6 +1,6 @@
 /* Mehndi Studio — gallery filters (client-side only). */
 (function () {
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".card[data-difficulty]"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".filters .card[data-difficulty]"));
   if (!cards.length) return;
   var sel = {
     difficulty: document.getElementById("f-difficulty"),
@@ -16,8 +16,7 @@
     cards.forEach(function (c) {
       var ok = true;
       if (sel.difficulty.value && c.dataset.difficulty !== sel.difficulty.value) ok = false;
-      if (sel.occasion.value && c.dataset.occasions.split(" ").indexOf(sel.occasion.value) === -1 &&
-          c.dataset.occasions.indexOf(sel.occasion.value) === -1) ok = false;
+      if (sel.occasion.value && c.dataset.occasions.split("|").indexOf(sel.occasion.value) === -1) ok = false;
       if (sel.style.value && c.dataset.style !== sel.style.value) ok = false;
       if (sel.placement.value && c.dataset.placement !== sel.placement.value) ok = false;
       if (sel.time.value && c.dataset.time !== sel.time.value) ok = false;

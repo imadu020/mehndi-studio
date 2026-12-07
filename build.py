@@ -6,12 +6,23 @@ import json, os, secrets, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from designs_data import DESIGNS
 from designs_data2 import DESIGNS2
+from designs_data3 import DESIGNS3
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://mehndi-studio.pages.dev"
 BRAND = "#7F1D1D"  # deep henna maroon — hard colour, pure white canvas
 NAME = "Mehndi Studio"
-ALL = DESIGNS + DESIGNS2
+ALL = DESIGNS + DESIGNS2 + DESIGNS3
+
+# Beginner Corner designs that carry per-step progress images
+# (assets/img/steps/<slug>-step<N>.jpg, N = 1..4)
+STEP_VISUAL = ["tiny-finger-vines", "single-mandala-palm", "dot-petal-wrist-band",
+               "one-flower-back-hand", "simple-paisley-palm"]
+
+# Editor's picks for the homepage "Trending this week" row — hand-picked by
+# the studio, honestly labelled as our picks (no view counts exist or are shown).
+TRENDING_PICKS = ["karva-chauth-moon-sieve", "indo-arabic-shaded-rose",
+                  "arabic-vine-trail", "classic-bridal-front"]
 
 GSC_TOKEN = "4cG-Xgdo_r61ClE7yeh8MrbAPYSqcxFUXi9z2Y-alfo"
 BING_TOKEN = "1E87C6B7FD19545AFC1FB12AB9DDC39A"
@@ -62,7 +73,7 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 HEADER = f"""<body>
 <header class="site-head">
   <a class="logo" href="/"><span class="mark">✿</span>Mehndi<em>Studio</em></a>
-  <span class="badge-free">40 free designs · step-by-step</span>
+  <span class="badge-free">{len(ALL)} free designs · step-by-step</span>
   <nav>
     <a href="/">Gallery</a>
     <a href="/beginner/">Beginner Corner</a>
@@ -88,7 +99,7 @@ AD_TOP = '<div class="ad-slot" data-slot="page-top"></div>\n'
 AD_BOTTOM = '<div class="ad-slot" data-slot="page-bottom"></div>\n'
 
 def card(d):
-    occ = " ".join(d["occasions"])
+    occ = "|".join(d["occasions"])  # pipe-joined: occasion names contain spaces
     t = d["minutes"]
     tband = "t1" if t < 10 else ("t2" if t <= 20 else ("t3" if t <= 40 else "t4"))
     return f"""<article class="card" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
@@ -108,10 +119,17 @@ def write(path, content):
 
 # ================= HOME (gallery + filters) =================
 def home():
+    import datetime
     diffs = ["Very simple", "Simple", "Medium", "Detailed", "Bridal"]
-    occs = ["Eid", "Diwali", "Wedding", "Party", "Daily", "Kids", "Festivals"]
+    occs = ["Eid", "Diwali", "Wedding", "Party", "Daily", "Kids", "Festivals",
+            "Karva Chauth", "Teej", "Baby shower", "Engagement"]
     styles = sorted({d["style"] for d in ALL})
-    places = ["Front hand", "Back hand", "Fingers", "Wrist", "Forearm", "Feet", "Both hands"]
+    places = ["Front hand", "Back hand", "Fingers", "Wrist", "Forearm", "Feet", "Legs", "Both hands"]
+    # Design of the Day: deterministic date-seeded rotation over the whole
+    # catalogue — same pick all day, changes daily, no data invented.
+    dotd = ALL[datetime.date.today().toordinal() % len(ALL)]
+    by_slug = {d["slug"]: d for d in ALL}
+    picks = [by_slug[s] for s in TRENDING_PICKS]
     def opts(vals):
         return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in vals)
     ld = {"@context": "https://schema.org", "@graph": [
@@ -124,11 +142,25 @@ def home():
 <main>
 <section class="hero">
   <h1>Mehndi designs for every hand, every occasion</h1>
-  <p class="lede">40 free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. No sign-up, nothing to buy.</p>
+  <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. No sign-up, nothing to buy.</p>
   <p class="hero-links"><a class="btn" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a></p>
 </section>
+<section class="dotd">
+  <h2>Design of the Day</h2>
+  <p class="lede">One design featured each day, rotating through the whole collection — today's is the <strong>{esc(dotd['name'])}</strong> ({esc(dotd['difficulty'])}, about {dotd['minutes']} minutes).</p>
+  <div class="grid">
+{card(dotd)}
+  </div>
+</section>
+<section class="trending">
+  <h2>Trending this week — our editors' picks</h2>
+  <p class="lede">Hand-picked by the studio from the newest additions and all-time favourites. Chosen by us, not by a counter.</p>
+  <div class="grid">
+{chr(10).join(card(d) for d in picks)}
+  </div>
+</section>
 <section class="filters" id="gallery">
-  <h2>Browse all 40 designs</h2>
+  <h2>Browse all {len(ALL)} designs</h2>
   <div class="filter-row">
     <label>Difficulty <select id="f-difficulty"><option value="">All levels</option>{opts(diffs)}</select></label>
     <label>Occasion <select id="f-occasion"><option value="">All occasions</option>{opts(occs)}</select></label>
@@ -149,8 +181,8 @@ def home():
 </section>
 </main>
 """ + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + footer()
-    write("index.html", head("Mehndi Studio — 40 Free Mehndi & Henna Designs with Step-by-Step Guides",
-          "Browse 40 free mehndi designs with difficulty, time and occasion for each — very simple beginner designs, Eid favourites and full bridal sets, every one with a step-by-step drawing guide.",
+    write("index.html", head(f"Mehndi Studio — {len(ALL)} Free Mehndi & Henna Designs with Step-by-Step Guides",
+          f"Browse {len(ALL)} free mehndi designs with difficulty, time and occasion for each — very simple beginner designs, Eid favourites and full bridal sets, every one with a step-by-step drawing guide.",
           "/", extra_ld=ld) + body)
 
 # ================= DESIGN PAGES =================
@@ -167,7 +199,14 @@ def design_page(d):
               "caption": f"{d['name']} mehndi design — original illustration"}
     ld = {"@context": "https://schema.org", "@graph": [steps_ld, crumbs, img_ld]}
     rel = [x for x in ALL if x is not d and (x["style"] == d["style"] or x["difficulty"] == d["difficulty"])][:3]
-    steps_html = "\n".join(f"<li>{esc(s)}</li>" for s in d["steps"])
+    def step_li(i, s):
+        img = ""
+        if d["slug"] in STEP_VISUAL and os.path.exists(
+                os.path.join(ROOT, "assets", "img", "steps", f"{d['slug']}-step{i + 1}.jpg")):
+            img = (f'<img class="step-img" src="/assets/img/steps/{d["slug"]}-step{i + 1}.jpg" '
+                   f'alt="{esc(d["name"])} — step {i + 1} in progress, illustration" loading="lazy" width="300" height="400">')
+        return f"<li>{esc(s)}{img}</li>"
+    steps_html = "\n".join(step_li(i, s) for i, s in enumerate(d["steps"]))
     occ_links = " · ".join(d["occasions"])
     body = HEADER + AD_TOP + f"""
 <main>
@@ -245,6 +284,18 @@ def beginner():
     steps_html = "".join(
         f'<li><a href="/designs/{d["slug"]}/"><strong>Lesson {i+1}: {esc(d["name"])}</strong></a> — {esc(d["difficulty"])}, about {d["minutes"]} minutes. {esc(d["blurb"])}</li>'
         for i, d in enumerate(designs))
+    def step_strip(d):
+        figs = ""
+        for n in range(1, 5):
+            if os.path.exists(os.path.join(ROOT, "assets", "img", "steps", f"{d['slug']}-step{n}.jpg")):
+                figs += (f'<figure><img src="/assets/img/steps/{d["slug"]}-step{n}.jpg" '
+                         f'alt="{esc(d["name"])} — step {n} in progress, illustration" loading="lazy" width="300" height="400">'
+                         f'<figcaption>Step {n}</figcaption></figure>')
+        if not figs:
+            return ""
+        return (f'<h3><a href="/designs/{d["slug"]}/">{esc(d["name"])}</a> — watch it grow</h3>'
+                f'<div class="step-imgs">{figs}</div>')
+    strips_html = "".join(step_strip(d) for d in designs)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "ItemList", "name": "Beginner Corner — your first five mehndi designs",
          "numberOfItems": 5,
@@ -260,6 +311,9 @@ def beginner():
 <h1>Beginner Corner — your first five designs</h1>
 <p class="lede">Never held a henna cone? Learn in this order. Each design teaches one new skill, and by Lesson 5 you will be drawing the paisley that sits inside almost every traditional design. All five together take under an hour of practice.</p>
 <ol class="lessons">{steps_html}</ol>
+<section class="step-visuals"><h2>See every step — in pictures</h2>
+<p>Each lesson builds in four strokes. These pictures show the same design growing step by step, so you can copy exactly what each stage should look like before you move on.</p>
+{strips_html}</section>
 <section class="faq"><h2>Before you start</h2>
 <h3>What do I need?</h3><p>One henna cone (natural, brown henna — see the safety note on our <a href="/about/">About &amp; Aftercare</a> page), a tissue, and a steady table. Nothing else.</p>
 <h3>How long does the colour last?</h3><p>Natural henna stains for 1–3 weeks depending on where it is (palms last longest) and how long the paste stayed on. Leave paste on at least 2 hours; overnight gives the deepest colour.</p>
@@ -289,14 +343,14 @@ def designs_index():
     body = HEADER + AD_TOP + f"""
 <main>
 <nav class="crumbs"><a href="/">Gallery</a> › <span>All designs A–Z by level</span></nav>
-<h1>All 40 mehndi designs, by level</h1>
+<h1>All {len(ALL)} mehndi designs, by level</h1>
 <p class="lede">Every design on the site, grouped from very simple to full bridal. Prefer pictures? Use the <a href="/#gallery">gallery with filters</a> instead.</p>
 {secs}
 </main>
 """ + AD_BOTTOM + footer()
     write("designs/index.html",
-          head("All 40 Mehndi Designs by Level | Mehndi Studio",
-               "The complete Mehndi Studio index: 40 henna designs grouped by difficulty, with time, style and placement for each.",
+          head(f"All {len(ALL)} Mehndi Designs by Level | Mehndi Studio",
+               f"The complete Mehndi Studio index: {len(ALL)} henna designs grouped by difficulty, with time, style and placement for each.",
                "/designs/", extra_ld=ld) + body)
 
 def about():
