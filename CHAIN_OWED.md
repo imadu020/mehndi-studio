@@ -31,11 +31,12 @@ or an external account step; nothing here was invented or faked in the repo.
 - Fleet rule held: NO popunder, NO social bar on this site.
 
 ## Images owed (pre-existing, media rate-limit)
-- [ ] 22 generated images still owed: 18 design images + 4 step images for
-      one Beginner Corner design. Pages already reference the deterministic
-      paths (`/assets/img/<slug>.jpg`, `/assets/img/steps/<slug>-step<N>.jpg`)
-      and will light up when the files land. 84 of 102 design images and 16
-      of 20 beginner step images are present today.
+- [x] DONE 7 Dec 2026: all 22 generated images landed — 18 design images +
+      4 step images for the Dot & Petal Wrist Band Beginner Corner design,
+      generated in the site's established flat-illustration style at the
+      exact referenced paths. Gallery is now 102 of 102 design images and
+      20 of 20 beginner step images present; occasion-filter sweep passes
+      at 102 cards with zero mismatches.
 
 ## Done in the Wave 4 pass (no chain step needed)
 - My Collection (device-only localStorage saves) + `/collection/` page.
