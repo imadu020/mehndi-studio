@@ -108,3 +108,24 @@ button.save-btn.btn { border-radius: 8px; }
   body.plan-print .planner .plan-controls, body.plan-print .planner .plan-actions, body.plan-print .planner .pin-note { display: none !important; }
   body.plan-print .planner { border: none; padding: 0; }
 }
+
+/* ---- Mandala Maker (/maker/) ---- */
+.maker-layout { display: grid; grid-template-columns: 240px 1fr; gap: 1.2rem; align-items: start; margin-top: 1rem; }
+@media (max-width: 760px) { .maker-layout { grid-template-columns: 1fr; } }
+.maker-panel { border: 1px solid var(--line); border-radius: 12px; padding: 1rem; background: #fff; font-family: system-ui, sans-serif; }
+.maker-panel h2 { font-size: 1rem; margin: 1rem 0 .45rem; color: var(--brand); font-family: system-ui, sans-serif; }
+.maker-panel h2:first-child { margin-top: 0; }
+.maker-btnrow { display: flex; flex-wrap: wrap; gap: .4rem; }
+.maker-opt { border: 2px solid var(--line); background: #fff; color: var(--ink); border-radius: 8px; padding: .4rem .7rem; font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; }
+.maker-opt:hover { border-color: var(--brand); }
+.maker-opt.active { border-color: var(--brand); background: var(--chip); color: var(--brand); }
+.maker-opt.swatch { width: 42px; height: 42px; padding: 0; border-radius: 50%; }
+.maker-opt.swatch.active { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--brand); }
+.maker-check { display: flex; gap: .45rem; align-items: center; font-size: .95rem; font-weight: 600; margin-top: .4rem; }
+.maker-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; }
+.maker-stage { position: relative; width: 100%; max-width: 640px; aspect-ratio: 1 / 1; margin: 0 auto; border: 2px solid var(--brand); border-radius: 12px; overflow: hidden; background: #fff; }
+.maker-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.maker-stage canvas#maker-guides { touch-action: none; cursor: crosshair; }
+.maker-note { font-family: system-ui, sans-serif; color: var(--brand); font-weight: 600; margin-top: .8rem; }
+.own-card img { width: 100%; height: auto; display: block; }
+a.save-btn.own-dl { text-decoration: none; display: inline-block; }

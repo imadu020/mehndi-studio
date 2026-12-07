@@ -24,10 +24,14 @@ or an external account step; nothing here was invented or faked in the repo.
     after the step-by-step guide and artist's tip)
 - [ ] Smartlink — NOT wired. The site's genuine download is the printable
       design sheet on every design page ("⬇ Download printable sheet" =
-      the design's own image file) plus the Print button. No real Smartlink
-      URL exists; when one is issued at registration, the fleet pattern is a
+      the design's own image file) plus the Print button. The Mandala Maker
+      (Wave D, /maker/) adds a second genuine download — the visitor's own
+      design as a PNG — also left clean: no Smartlink URL exists for it
+      either. When one is issued at registration, the fleet pattern is a
       clearly labelled sponsored link in the footer — `build.py`'s footer
       already accepts a `smartlink` argument, currently called with none.
+      The /maker/ page carries the standard empty `page-top` / `page-bottom`
+      slot structures, covered by the units owed above.
 - Fleet rule held: NO popunder, NO social bar on this site.
 
 ## Images owed (pre-existing, media rate-limit)

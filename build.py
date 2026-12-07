@@ -77,6 +77,7 @@ HEADER = f"""<body>
   <nav>
     <a href="/">Gallery</a>
     <a href="/collection/">My Collection <span class="coll-count" data-coll-count hidden></span></a>
+    <a href="/maker/">Mandala Maker</a>
     <a href="/beginner/">Beginner Corner</a>
     <a href="/bridal/">Bridal</a>
     <a href="/eid/">Eid</a>
@@ -152,7 +153,7 @@ def home():
   <h1>Find a mehndi design you love — and learn to draw it yourself</h1>
   <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. Free, no sign-up, nothing to buy. Save favourites to <a href="/collection/">My Collection</a> on this device, or <a href="/bridal/#planner">plan a complete bridal set</a> in under a minute.</p>
   <p class="lede honest-note">One honest note: every picture here is an original illustration, not a photograph — your own hand-drawn result will have its own character, and that's the charm.</p>
-  <p class="hero-links"><a class="btn" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
+  <p class="hero-links"><a class="btn" href="/maker/">✎ Design your own — Mandala Maker</a> <a class="btn ghost" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
 </section>
 <section class="dotd">
   <h2>Design of the Day</h2>
@@ -187,6 +188,7 @@ def home():
   <p class="empty" id="no-results" hidden>No design matches that mix yet — try removing one filter.</p>
 </section>
 <section class="strip">
+  <div><h2>Mandala Maker</h2><p>Draw on one wedge and watch your strokes mirror into a full mandala — henna-brown inks on paper, skin tones or a hand outline. Download it as a PNG or save it as your design in My Collection.</p><a class="btn" href="/maker/">Design your own →</a></div>
   <div><h2>Beginner Corner</h2><p>Your first five designs, in the order to learn them — from a 5-minute finger vine to a full simple palm.</p><a class="btn" href="/beginner/">Start learning →</a></div>
   <div><h2>Bridal Collection</h2><p>Full-hand classics, arms to the elbow, bridal feet — plus the modern minimal set for brides who want less.</p><a class="btn" href="/bridal/">See bridal designs →</a></div>
   <div><h2>Eid Collection</h2><p>Chaand (moon) designs, quick Eid-morning flowers and full festive palms, ready for Chaand Raat.</p><a class="btn" href="/eid/">See Eid designs →</a></div>
@@ -418,7 +420,7 @@ def privacy():
 <h2>Analytics</h2>
 <p>If analytics are enabled, they are aggregate page-view statistics only (which pages are popular), never individual profiles.</p>
 <h2>My Collection</h2>
-<p>Designs you save with the ♡ button are stored only in your own browser's local storage on this device. They are never uploaded, never sent to us, and disappear if you clear your browser data. No account is involved.</p>
+<p>Designs you save with the ♡ button are stored only in your own browser's local storage on this device. Designs you draw in the Mandala Maker and save are stored in exactly the same place, in the same collection — as your own designs, kept separate from the gallery counts. Nothing is ever uploaded, never sent to us, and everything disappears if you clear your browser data. No account is involved.</p>
 </main>
 """ + COLL_JS + footer()
     write("privacy/index.html", head("Privacy | Mehndi Studio",
@@ -482,12 +484,18 @@ def my_collection_page():
 <p class="count" id="collection-summary"></p>
 <div class="collection-sets" id="collection-sets"></div>
 <div class="grid" id="collection-grid"></div>
+<section class="own-designs" id="own-designs" hidden>
+  <h2>Your own designs</h2>
+  <p class="lede">Drawn by you in the <a href="/maker/">Mandala Maker</a> — these are your own drawings, not gallery designs, so they are counted separately and never mixed into the gallery totals above.</p>
+  <p class="count" id="own-summary"></p>
+  <div class="grid" id="own-grid"></div>
+</section>
 <div class="collection-empty" id="collection-empty" hidden>
   <h2>Nothing saved yet</h2>
-  <p>Browse the gallery and tap <strong>♡ Save to My Collection</strong> on any design — it will wait for you here on this device.</p>
-  <p><a class="btn" href="/#gallery">Browse all {len(ALL)} designs →</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
+  <p>Browse the gallery and tap <strong>♡ Save to My Collection</strong> on any design — it will wait for you here on this device. Or draw your own in the Mandala Maker and save it here as your design.</p>
+  <p><a class="btn" href="/#gallery">Browse all {len(ALL)} designs →</a> <a class="btn ghost" href="/maker/">✎ Design your own</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
 </div>
-<p class="plan-actions"><button class="btn ghost" type="button" onclick="window.print()">🖨 Print my collection</button> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set →</a></p>
+<p class="plan-actions"><button class="btn ghost" type="button" onclick="window.print()">🖨 Print my collection</button> <a class="btn ghost" href="/maker/">✎ Design your own — Mandala Maker</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set →</a></p>
 </main>
 """ + AD_BOTTOM + f'<script type="application/json" id="design-data">{data_json}</script>\n' + COLL_JS + footer()
     write("collection/index.html",
@@ -495,8 +503,79 @@ def my_collection_page():
                "Your saved Mehndi Studio designs, stored on this device only — build your bridal set or occasion shortlist with no account and nothing uploaded.",
                "/collection/") + body)
 
+# ================= MANDALA MAKER (/maker/) =================
+def maker_page():
+    seg_btns = "".join(
+        f'<button class="maker-opt seg-btn{" active" if n == 8 else ""}" type="button" data-segments="{n}" aria-pressed="{"true" if n == 8 else "false"}">{n}</button>'
+        for n in (4, 6, 8, 12))
+    brush_btns = "".join(
+        f'<button class="maker-opt brush-btn{" active" if i == 1 else ""}" type="button" data-brush="{i}" aria-pressed="{"true" if i == 1 else "false"}">{name}</button>'
+        for i, name in enumerate(["Fine", "Medium", "Bold"]))
+    ink_btns = "".join(
+        f'<button class="maker-opt swatch ink-btn{" active" if i == 0 else ""}" type="button" data-ink="{hex_}" style="background:{hex_}" title="{name}" aria-label="Ink: {name}" aria-pressed="{"true" if i == 0 else "false"}"></button>'
+        for i, (name, hex_) in enumerate([("Henna brown", "#6F3B12"), ("Deep maroon", "#7F1D1D"),
+                                          ("Cocoa", "#3B2314"), ("Paste green", "#5B6236")]))
+    bg_btns = "".join(
+        f'<button class="maker-opt bg-btn{" active" if key == "skin" else ""}" type="button" data-bg="{key}" aria-pressed="{"true" if key == "skin" else "false"}">{label}</button>'
+        for key, label in [("paper", "Paper"), ("skin-light", "Skin — light"), ("skin", "Skin — medium"),
+                           ("skin-deep", "Skin — deep"), ("hand", "Hand outline")])
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebApplication", "name": "Mandala Maker — Mehndi Studio",
+         "url": BASE + "/maker/", "applicationCategory": "DesignApplication",
+         "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Mandala Maker", "item": BASE + "/maker/"}]}]}
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>Mandala Maker</span></nav>
+<h1>Mandala Maker — design your own mehndi</h1>
+<p class="lede">Draw on one wedge of the circle and your strokes mirror live into every segment — a full mandala from a few strokes. Pick your symmetry, ink and background (paper, skin tones, or a hand outline to draw over), then download your design as a PNG or save it into <a href="/collection/">My Collection</a> as your own design.</p>
+<p class="lede honest-note">Honest note: the gallery pictures are illustrations made by the studio — but everything you make here is drawn by you. Your saved designs are your own drawings, they are labelled "your design" in My Collection, counted separately from the gallery, and stored only on this device. Nothing is uploaded.</p>
+<div class="maker-layout">
+  <div class="maker-panel">
+    <h2>Symmetry</h2>
+    <div class="maker-btnrow" role="group" aria-label="Mirror segments">{seg_btns}</div>
+    <h2>Brush</h2>
+    <div class="maker-btnrow" role="group" aria-label="Brush size">{brush_btns}</div>
+    <h2>Henna ink</h2>
+    <div class="maker-btnrow" role="group" aria-label="Ink colour">{ink_btns}</div>
+    <h2>Background</h2>
+    <div class="maker-btnrow" role="group" aria-label="Background">{bg_btns}</div>
+    <label class="maker-check"><input type="checkbox" id="guides-toggle" checked> Show guide lines</label>
+    <div class="maker-actions">
+      <button class="btn ghost" type="button" id="undo-btn">↩ Undo stroke</button>
+      <button class="btn ghost" type="button" id="clear-btn">Clear</button>
+    </div>
+    <div class="maker-actions">
+      <button class="btn" type="button" id="download-btn">⬇ Download PNG</button>
+      <button class="btn ghost" type="button" id="save-btn">♡ Save as my design</button>
+    </div>
+    <p class="maker-note" id="save-note" hidden></p>
+  </div>
+  <div>
+    <div class="maker-stage">
+      <canvas id="maker-canvas" width="840" height="840" aria-label="Mandala drawing canvas"></canvas>
+      <canvas id="maker-guides" width="840" height="840"></canvas>
+    </div>
+    <p class="pin-note">Tip: start at the centre and work outwards — a dot, a ring of petals, then dots between them is the classic mandala recipe. Changing the symmetry re-mirrors everything you have drawn so far, so try 8, then 12, and keep the one you love.</p>
+  </div>
+</div>
+<section class="faq"><h2>Make it yours, then make it real</h2>
+<h3>How do I practise this with a real cone?</h3><p>Download the PNG, print it, and trace over the printout with your cone — or copy it freehand onto paper first. When it flows on paper, it will flow on skin. The <a href="/beginner/">Beginner Corner</a> teaches the basic strokes in order.</p>
+<h3>Where does my saved design live?</h3><p>In <a href="/collection/">My Collection</a> on this device only, in a section called "Your own designs" — labelled as yours, counted separately from gallery designs, and removable at any time. Clearing your browser data clears it, so download the PNG of anything you want to keep forever.</p>
+<h3>Need inspiration first?</h3><p>Browse the <a href="/#gallery">gallery of {len(ALL)} designs</a> — open a mandala you like, copy its structure here in the Maker, then change the details until it is yours.</p>
+</section>
+</main>
+""" + AD_BOTTOM + COLL_JS + '<script src="/assets/js/maker.js" defer></script>\n' + footer()
+    write("maker/index.html",
+          head("Mandala Maker — Design Your Own Mehndi | Mehndi Studio",
+               "Draw your own mehndi mandala with live mirror symmetry (4, 6, 8 or 12 segments), henna-brown inks on paper, skin-tone or hand-outline backgrounds. Download as PNG or save it as your design in My Collection.",
+               "/maker/", extra_ld=ld) + body)
+
 def sitemap():
     urls = [("/", "weekly", "1.0"), ("/designs/", "weekly", "0.8"),
+            ("/maker/", "monthly", "0.8"),
             ("/collection/", "monthly", "0.6"),
             ("/beginner/", "monthly", "0.8"), ("/bridal/", "monthly", "0.8"),
             ("/eid/", "monthly", "0.8"), ("/about/", "monthly", "0.6"),
@@ -544,6 +623,7 @@ def main():
                     ("I only have 10 minutes on Eid morning. What should I pick?",
                      "One-Flower Back Hand or the Simple Mandala Back Hand: both look complete in about 10–15 minutes.")])
     my_collection_page()
+    maker_page()
     about()
     privacy()
     notfound()
