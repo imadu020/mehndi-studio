@@ -5,7 +5,7 @@ or an external account step; nothing here was invented or faked in the repo.
 
 ## Launch
 - [ ] Cloudflare Pages project `mehndi-studio` creation + first deploy
-      (target URL https://mehndi-studio.pages.dev). Repo is complete and
+      (target URL https://mehndi-studio-bh9.pages.dev). Repo is complete and
       builds clean with `python3 build.py`.
 
 ## Ads (Adsterra) — registration + keys owed

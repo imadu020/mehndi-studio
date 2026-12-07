@@ -9,7 +9,7 @@ from designs_data2 import DESIGNS2
 from designs_data3 import DESIGNS3
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BASE = "https://mehndi-studio.pages.dev"
+BASE = "https://mehndi-studio-bh9.pages.dev"
 BRAND = "#7F1D1D"  # deep henna maroon — hard colour, pure white canvas
 NAME = "Mehndi Studio"
 ALL = DESIGNS + DESIGNS2 + DESIGNS3

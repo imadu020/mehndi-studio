@@ -33,5 +33,5 @@ Pakistan-only framing.
   page-top, page-bottom, gallery-mid (in-flow in gallery/collection grids),
   after-steps (design pages, after the step-by-step guide). No popunder,
   no social bar. Owed chain steps: see `CHAIN_OWED.md`.
-- **Target URL:** https://mehndi-studio.pages.dev (Cloudflare Pages project
+- **Target URL:** https://mehndi-studio-bh9.pages.dev (Cloudflare Pages project
   creation is a chain step — see the launch checklist in the delivery report).

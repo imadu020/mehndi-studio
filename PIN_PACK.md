@@ -5,7 +5,7 @@ Status: COMPLETE — covers all 102 designs (40 original + 62 added in the
 
 Format per design: **Pin title** (keyword-first, ≤100 chars) · Board ·
 Description (2–3 lines, ends with the site line) · Alt text.
-Every pin links to the design's own page on mehndi-studio.pages.dev and uses
+Every pin links to the design's own page on mehndi-studio-bh9.pages.dev and uses
 that page's tall 600×800 illustration.
 
 ---
