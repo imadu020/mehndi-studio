@@ -20,8 +20,18 @@ Pakistan-only framing.
   labelled editors'-picks row (no view counts exist or are shown).
 - **Pinterest:** `PIN_PACK.md` carries a pin title, board, description and
   alt text for every one of the 102 designs.
+- **My Collection:** visitors save designs with the ♡ button; saves live
+  only in the browser's localStorage (`assets/js/collection.js`) and render
+  at `/collection/` with per-occasion set counts from the designs' own data.
+  No account, nothing uploaded — labelled as device-only everywhere.
+- **Bridal planner:** `/bridal/` carries a "Plan my bridal set" flow
+  (`assets/js/planner.js`) that assembles Bridal-tier hands/arms/feet/legs
+  designs into one printable plan with the true total drawing time, and can
+  save the plan into My Collection.
 - **Ads:** fleet-standard Adsterra slot structure ships empty (slots
-  self-remove) until the site is registered and keys are issued. No popunder,
-  no social bar.
+  self-remove) until the site is registered and keys are issued. Slots:
+  page-top, page-bottom, gallery-mid (in-flow in gallery/collection grids),
+  after-steps (design pages, after the step-by-step guide). No popunder,
+  no social bar. Owed chain steps: see `CHAIN_OWED.md`.
 - **Target URL:** https://mehndi-studio.pages.dev (Cloudflare Pages project
   creation is a chain step — see the launch checklist in the delivery report).

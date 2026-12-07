@@ -79,3 +79,32 @@ ol.steps li, .lessons li { margin-bottom: .55rem; line-height: 1.45; }
 .step-imgs img { width: 120px; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
 .step-imgs figcaption { font-size: .78rem; color: var(--mut); font-family: system-ui, sans-serif; margin-top: .25rem; text-align: center; }
 .step-visuals h3 a { color: var(--brand); text-decoration: none; }
+/* Wave 4: My Collection + bridal planner */
+.honest-note { font-size: 1rem; }
+.coll-count { font-weight: 700; color: var(--brand); }
+.save-row { margin: .55rem 0 0; }
+.save-btn { background: #fff; color: var(--brand); border: 1.5px solid var(--brand); border-radius: 999px; padding: .32rem .8rem; font-family: system-ui, sans-serif; font-size: .85rem; font-weight: 600; cursor: pointer; }
+.save-btn:hover { background: var(--chip); }
+.save-btn.saved { background: var(--brand); color: #fff; }
+button.save-btn.btn { border-radius: 8px; }
+.occ-line { color: var(--mut); font-size: .88rem; font-family: system-ui, sans-serif; margin: .35rem 0 0; }
+.collection-sets h2 { margin-bottom: .2rem; }
+.planner { border: 2px solid var(--brand); border-radius: 12px; padding: 1.1rem 1.2rem; margin: 1.6rem 0 2rem; }
+.planner h2 { margin-top: 0; color: var(--brand); }
+.plan-controls { margin-top: .8rem; }
+.plan-output { margin-top: 1rem; }
+.plan-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .9rem; }
+.plan-item { display: flex; gap: .8rem; border: 1px solid var(--line); border-radius: 10px; padding: .6rem; background: #fff; }
+.plan-item img { width: 60px; height: 80px; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); }
+.plan-label { margin: 0; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--brand); font-family: system-ui, sans-serif; font-weight: 700; }
+.plan-name { margin: .15rem 0; font-size: 1.02rem; }
+.plan-mins { margin: 0; color: var(--mut); font-size: .88rem; font-family: system-ui, sans-serif; }
+.plan-total { font-family: system-ui, sans-serif; font-weight: 700; background: var(--chip); border: 1px solid var(--line); border-radius: 8px; padding: .6rem .9rem; }
+.plan-actions { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+.plan-saved-note { font-family: system-ui, sans-serif; color: var(--brand); font-weight: 600; }
+@media print {
+  body.plan-print .site-head, body.plan-print .site-foot, body.plan-print .fleet-dir, body.plan-print .ad-slot { display: none !important; }
+  body.plan-print main > *:not(.planner) { display: none !important; }
+  body.plan-print .planner .plan-controls, body.plan-print .planner .plan-actions, body.plan-print .planner .pin-note { display: none !important; }
+  body.plan-print .planner { border: none; padding: 0; }
+}

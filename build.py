@@ -76,6 +76,7 @@ HEADER = f"""<body>
   <span class="badge-free">{len(ALL)} free designs · step-by-step</span>
   <nav>
     <a href="/">Gallery</a>
+    <a href="/collection/">My Collection <span class="coll-count" data-coll-count hidden></span></a>
     <a href="/beginner/">Beginner Corner</a>
     <a href="/bridal/">Bridal</a>
     <a href="/eid/">Eid</a>
@@ -97,16 +98,20 @@ def footer(smartlink=""):
 
 AD_TOP = '<div class="ad-slot" data-slot="page-top"></div>\n'
 AD_BOTTOM = '<div class="ad-slot" data-slot="page-bottom"></div>\n'
+AD_MID = '<div class="ad-slot" data-slot="gallery-mid"></div>\n'
+AD_AFTER_STEPS = '<div class="ad-slot" data-slot="after-steps"></div>\n'
+COLL_JS = '<script src="/assets/js/collection.js" defer></script>\n'
 
 def card(d):
     occ = "|".join(d["occasions"])  # pipe-joined: occasion names contain spaces
     t = d["minutes"]
     tband = "t1" if t < 10 else ("t2" if t <= 20 else ("t3" if t <= 40 else "t4"))
-    return f"""<article class="card" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
+    return f"""<article class="card" data-slug="{d['slug']}" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
   <a href="/designs/{d['slug']}/"><img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
     <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">⏱ {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
+    <p class="save-row"><button class="save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>"""
 
@@ -138,12 +143,16 @@ def home():
          "itemListElement": [{"@type": "ListItem", "position": i + 1,
                               "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
                              for i, d in enumerate(ALL)]}]}
+    all_cards = [card(d) for d in ALL]
+    grid_first = chr(10).join(all_cards[:24])
+    grid_rest = chr(10).join(all_cards[24:])
     body = HEADER + AD_TOP + f"""
 <main>
 <section class="hero">
-  <h1>Mehndi designs for every hand, every occasion</h1>
-  <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. No sign-up, nothing to buy.</p>
-  <p class="hero-links"><a class="btn" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a></p>
+  <h1>Find a mehndi design you love — and learn to draw it yourself</h1>
+  <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. Free, no sign-up, nothing to buy. Save favourites to <a href="/collection/">My Collection</a> on this device, or <a href="/bridal/#planner">plan a complete bridal set</a> in under a minute.</p>
+  <p class="lede honest-note">One honest note: every picture here is an original illustration, not a photograph — your own hand-drawn result will have its own character, and that's the charm.</p>
+  <p class="hero-links"><a class="btn" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
 </section>
 <section class="dotd">
   <h2>Design of the Day</h2>
@@ -170,7 +179,10 @@ def home():
   </div>
   <p class="count" id="result-count"></p>
   <div class="grid">
-{chr(10).join(card(d) for d in ALL)}
+{grid_first}
+  </div>
+{AD_MID}  <div class="grid">
+{grid_rest}
   </div>
   <p class="empty" id="no-results" hidden>No design matches that mix yet — try removing one filter.</p>
 </section>
@@ -180,7 +192,7 @@ def home():
   <div><h2>Eid Collection</h2><p>Chaand (moon) designs, quick Eid-morning flowers and full festive palms, ready for Chaand Raat.</p><a class="btn" href="/eid/">See Eid designs →</a></div>
 </section>
 </main>
-""" + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + footer()
+""" + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + COLL_JS + footer()
     write("index.html", head(f"Mehndi Studio — {len(ALL)} Free Mehndi & Henna Designs with Step-by-Step Guides",
           f"Browse {len(ALL)} free mehndi designs with difficulty, time and occasion for each — very simple beginner designs, Eid favourites and full bridal sets, every one with a step-by-step drawing guide.",
           "/", extra_ld=ld) + body)
@@ -227,26 +239,26 @@ def design_page(d):
         <tr><th>Style</th><td>{esc(d['style'])}</td></tr>
         <tr><th>Placement</th><td>{esc(d['placement'])}</td></tr>
       </table>
-      <p class="dl-row"><a class="btn" href="/assets/img/{d['slug']}.jpg" download>⬇ Download printable sheet</a> <button class="btn ghost" onclick="window.print()">🖨 Print</button></p>
-      <p class="pin-note">Saving to Pinterest? The tall image above is pin-ready — pin it straight from this page.</p>
+      <p class="dl-row"><a class="btn" href="/assets/img/{d['slug']}.jpg" download>⬇ Download printable sheet</a> <button class="btn ghost" onclick="window.print()">🖨 Print</button> <button class="btn ghost save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
+      <p class="pin-note">Saving to Pinterest? The tall image above is pin-ready — pin it straight from this page. Saving here? My Collection lives on this device only — no account, nothing uploaded.</p>
       <h2>How to draw it</h2>
       <ol class="steps">{steps_html}</ol>
       <p class="tip"><strong>Artist's tip:</strong> {esc(d['tip'])}</p>
-    </div>
+{AD_AFTER_STEPS}    </div>
   </div>
 </article>
 <section class="related"><h2>You may also like</h2><div class="grid">
 {chr(10).join(card(x) for x in rel)}
 </div></section>
 </main>
-""" + AD_BOTTOM + footer()
+""" + AD_BOTTOM + COLL_JS + footer()
     write(f"designs/{d['slug']}/index.html",
           head(f"{d['name']} Mehndi Design — {d['difficulty']}, {d['minutes']} min | Mehndi Studio",
                f"{d['name']}: a {d['difficulty'].lower()} {d['style'].lower()} mehndi design for {occ_links.lower()}, about {d['minutes']} minutes, with a step-by-step drawing guide and printable sheet.",
                f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/{d['slug']}.jpg", extra_ld=ld) + body)
 
 # ================= COLLECTION PAGES =================
-def collection(slugpath, title, desc, h1, intro, designs, faq=None):
+def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="", extra_scripts=""):
     ld_items = {"@context": "https://schema.org", "@graph": [
         {"@type": "ItemList", "name": title, "numberOfItems": len(designs),
          "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -263,17 +275,23 @@ def collection(slugpath, title, desc, h1, intro, designs, faq=None):
     if faq:
         faq_html = '<section class="faq"><h2>Questions</h2>' + "".join(
             f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq) + "</section>"
+    coll_cards = [card(d) for d in designs]
+    if len(coll_cards) > 12:
+        grid_html = ('<div class="grid">\n' + chr(10).join(coll_cards[:12]) +
+                     '\n</div>\n' + AD_MID + '<div class="grid">\n' +
+                     chr(10).join(coll_cards[12:]) + '\n</div>')
+    else:
+        grid_html = '<div class="grid">\n' + chr(10).join(coll_cards) + '\n</div>'
     body = HEADER + AD_TOP + f"""
 <main>
 <nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(h1)}</span></nav>
 <h1>{esc(h1)}</h1>
 <p class="lede">{esc(intro)}</p>
-<div class="grid">
-{chr(10).join(card(d) for d in designs)}
-</div>
+{extra_html}
+{grid_html}
 {faq_html}
 </main>
-""" + AD_BOTTOM + footer()
+""" + AD_BOTTOM + extra_scripts + COLL_JS + footer()
     write(f"{slugpath}/index.html", head(title, desc, "/" + slugpath + "/", extra_ld=ld_items) + body)
 
 def beginner():
@@ -320,7 +338,7 @@ def beginner():
 <h3>My lines are shaky. Is that normal?</h3><p>Completely. Rest both elbows on the table, squeeze gently, and keep the cone moving — slow, hovering lines wobble more than steady ones.</p>
 </section>
 </main>
-""" + AD_BOTTOM + footer()
+""" + AD_BOTTOM + COLL_JS + footer()
     write("beginner/index.html",
           head("Beginner Corner — Learn Mehndi in 5 Simple Designs | Mehndi Studio",
                "New to henna? Learn mehndi step by step with five very simple designs in the right order — finger vines, mandala palm, wrist band, first flower and the classic paisley.",
@@ -347,7 +365,7 @@ def designs_index():
 <p class="lede">Every design on the site, grouped from very simple to full bridal. Prefer pictures? Use the <a href="/#gallery">gallery with filters</a> instead.</p>
 {secs}
 </main>
-""" + AD_BOTTOM + footer()
+""" + AD_BOTTOM + COLL_JS + footer()
     write("designs/index.html",
           head(f"All {len(ALL)} Mehndi Designs by Level | Mehndi Studio",
                f"The complete Mehndi Studio index: {len(ALL)} henna designs grouped by difficulty, with time, style and placement for each.",
@@ -382,7 +400,7 @@ def about():
 {faq_html}
 <p>All artwork on this site is original illustration made for Mehndi Studio — designs are shown as illustrations, not photographs, so your own result will have its own character.</p>
 </main>
-""" + AD_BOTTOM + footer()
+""" + AD_BOTTOM + COLL_JS + footer()
     write("about/index.html",
           head("About Mehndi & Henna Aftercare | Mehndi Studio",
                "What mehndi is, the five aftercare rules for a deep stain, and honest safety guidance — including why to avoid 'black henna'.",
@@ -399,8 +417,10 @@ def privacy():
 <p>When advertising is enabled on this site it is served by Adsterra, which may use cookies to measure and personalise ads. You can clear or block cookies in your browser settings at any time; the site works fully without them.</p>
 <h2>Analytics</h2>
 <p>If analytics are enabled, they are aggregate page-view statistics only (which pages are popular), never individual profiles.</p>
+<h2>My Collection</h2>
+<p>Designs you save with the ♡ button are stored only in your own browser's local storage on this device. They are never uploaded, never sent to us, and disappear if you clear your browser data. No account is involved.</p>
 </main>
-""" + footer()
+""" + COLL_JS + footer()
     write("privacy/index.html", head("Privacy | Mehndi Studio",
           "Mehndi Studio privacy: no accounts, no sign-ups, no personal data collected.", "/privacy/") + body)
 
@@ -411,11 +431,73 @@ def notfound():
 <p class="lede">Like henna after three weeks, this page is gone. The designs are all still here though:</p>
 <p><a class="btn" href="/">Browse the gallery →</a></p>
 </main>
-""" + footer()
+""" + COLL_JS + footer()
     write("404.html", head("Page not found | Mehndi Studio", "Page not found.", "/404.html") + body)
+
+# ================= BRIDAL SET PLANNER (on /bridal/) =================
+# Groups map onto real placements in the data; only Bridal-tier designs are
+# offered, and every time shown is that design's own recorded minutes.
+PLAN_GROUPS = [("hands-front", "Hands — front (palms)", "Front hand"),
+               ("hands-back", "Hands — back", "Back hand"),
+               ("both-hands", "Both hands — one matching set", "Both hands"),
+               ("arms", "Arms & forearms", "Forearm"),
+               ("feet", "Feet & ankles", "Feet"),
+               ("legs", "Legs", "Legs")]
+
+def planner_html():
+    bridal = [d for d in ALL if d["difficulty"] == "Bridal"]
+    controls = ""
+    for gid, label, placement in PLAN_GROUPS:
+        group = [d for d in bridal if d["placement"] == placement]
+        if not group:
+            continue
+        opts = '<option value="">— none —</option>'
+        for i, d in enumerate(group):
+            sel = " selected" if i == 0 else ""
+            opts += (f'<option value="{d["slug"]}" data-minutes="{d["minutes"]}"{sel}>'
+                     f'{esc(d["name"])} — {d["minutes"]} min</option>')
+        controls += (f'<label>{esc(label)} <select class="plan-select" data-group="{gid}" '
+                     f'data-label="{esc(label)}">{opts}</select></label>\n    ')
+    return f"""<section class="planner" id="planner">
+  <h2>Plan my bridal set</h2>
+  <p class="lede">Assemble a complete bridal look from the real collection — hands, arms, feet and legs — and see the true total drawing time before the big day. Every design below is already in the bridal collection on this page; nothing here is invented, and the plan is ready the moment this page loads.</p>
+  <div class="plan-controls filter-row">
+    {controls}</div>
+  <div class="plan-output" id="plan-output" aria-live="polite"></div>
+  <p class="plan-actions"><button class="btn" type="button" id="plan-print">🖨 Print my plan</button> <button class="btn ghost" type="button" id="plan-save">♡ Save plan to My Collection</button> <span class="plan-saved-note" id="plan-saved-note" hidden>Saved — find it any time under <a href="/collection/">My Collection</a> (this device only).</span></p>
+  <p class="pin-note">Times are drawing time from each design's own page. Add paste-drying and stain-setting time on the day — see the bridal questions below.</p>
+</section>"""
+
+# ================= MY COLLECTION (/collection/) =================
+def my_collection_page():
+    data = [{"slug": d["slug"], "name": d["name"], "difficulty": d["difficulty"],
+             "minutes": d["minutes"], "style": d["style"], "placement": d["placement"],
+             "occasions": d["occasions"]} for d in ALL]
+    data_json = json.dumps(data).replace("</", "<\\/")
+    body = HEADER + AD_TOP + f"""
+<main>
+<nav class="crumbs"><a href="/">Gallery</a> › <span>My Collection</span></nav>
+<h1>My Collection — your saved designs</h1>
+<p class="lede">Every design you save with the ♡ button lands here, ready to build your bridal set, your Eid shortlist, or your practice list. Saved on this device only: your collection lives in this browser's local storage — no account, nothing uploaded, nothing leaves your phone or computer. Clearing your browser data clears the collection.</p>
+<p class="count" id="collection-summary"></p>
+<div class="collection-sets" id="collection-sets"></div>
+<div class="grid" id="collection-grid"></div>
+<div class="collection-empty" id="collection-empty" hidden>
+  <h2>Nothing saved yet</h2>
+  <p>Browse the gallery and tap <strong>♡ Save to My Collection</strong> on any design — it will wait for you here on this device.</p>
+  <p><a class="btn" href="/#gallery">Browse all {len(ALL)} designs →</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
+</div>
+<p class="plan-actions"><button class="btn ghost" type="button" onclick="window.print()">🖨 Print my collection</button> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set →</a></p>
+</main>
+""" + AD_BOTTOM + f'<script type="application/json" id="design-data">{data_json}</script>\n' + COLL_JS + footer()
+    write("collection/index.html",
+          head("My Collection — Your Saved Mehndi Designs | Mehndi Studio",
+               "Your saved Mehndi Studio designs, stored on this device only — build your bridal set or occasion shortlist with no account and nothing uploaded.",
+               "/collection/") + body)
 
 def sitemap():
     urls = [("/", "weekly", "1.0"), ("/designs/", "weekly", "0.8"),
+            ("/collection/", "monthly", "0.6"),
             ("/beginner/", "monthly", "0.8"), ("/bridal/", "monthly", "0.8"),
             ("/eid/", "monthly", "0.8"), ("/about/", "monthly", "0.6"),
             ("/privacy/", "yearly", "0.3")]
@@ -445,6 +527,8 @@ def main():
                "Bridal Mehndi Collection",
                "The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — plus a modern minimal design for brides who want less. Every design lists its real drawing time, so you can plan the day honestly.",
                bridal,
+               extra_html=planner_html(),
+               extra_scripts='<script src="/assets/js/planner.js" defer></script>\n',
                faq=[("When should bridal mehndi be applied?",
                      "One to two days before the wedding. Natural henna reaches its deepest colour 24–48 hours after the paste comes off."),
                     ("How long does a full bridal set take?",
@@ -459,6 +543,7 @@ def main():
                      "The chaand — a crescent moon, often with a star — drawn for Chaand Raat, the night the Eid moon is sighted. Our Moon & Stars design takes about 8 minutes."),
                     ("I only have 10 minutes on Eid morning. What should I pick?",
                      "One-Flower Back Hand or the Simple Mandala Back Hand: both look complete in about 10–15 minutes.")])
+    my_collection_page()
     about()
     privacy()
     notfound()

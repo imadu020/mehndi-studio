@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mehndi-studio.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://mehndi-studio.pages.dev/designs/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mehndi-studio.pages.dev/collection/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mehndi-studio.pages.dev/beginner/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mehndi-studio.pages.dev/bridal/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mehndi-studio.pages.dev/eid/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
