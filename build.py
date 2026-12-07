@@ -65,14 +65,21 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og}">
+<meta property="og:site_name" content="Mehndi Studio">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#7F1D1D">
 <link rel="stylesheet" href="/assets/css/style.css">
 {ld}</head>
 """
 
 HEADER = f"""<body>
 <header class="site-head">
-  <a class="logo" href="/"><span class="mark">✿</span>Mehndi<em>Studio</em></a>
+  <a class="logo" href="/"><img class="logo-mark" src="/logo.svg" alt="" width="36" height="36">Mehndi<em>Studio</em></a>
   <span class="badge-free">{len(ALL)} free designs · step-by-step</span>
   <nav>
     <a href="/">Gallery</a>

@@ -4,9 +4,9 @@
 body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: var(--ink); background: #fff; }
 a { color: var(--brand); }
 .site-head { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; padding: .8rem 1.2rem; border-bottom: 3px solid var(--brand); background: #fff; position: sticky; top: 0; z-index: 10; }
-.logo { font-size: 1.45rem; font-weight: bold; color: var(--ink); text-decoration: none; }
-.logo .mark { color: var(--brand); margin-right: .3rem; }
-.logo em { color: var(--brand); font-style: normal; }
+.logo { font-size: 1.45rem; font-weight: bold; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; }
+.logo .logo-mark { width: 36px; height: 36px; display: block; flex: none; }
+.logo em { color: var(--brand); font-style: normal; margin-left: -.35rem; }
 .badge-free { background: var(--brand); color: #fff; padding: .2rem .6rem; border-radius: 999px; font-size: .8rem; font-family: system-ui, sans-serif; }
 .site-head nav { margin-left: auto; display: flex; gap: 1rem; font-family: system-ui, sans-serif; }
 .site-head nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
