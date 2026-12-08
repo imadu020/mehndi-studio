@@ -25,6 +25,9 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#7F1D1D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script type="application/ld+json">
 {
@@ -312,9 +315,12 @@
 <div class="ad-slot" data-slot="page-top"></div>
 
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Bridal Mehndi Collection</span></nav>
+<p class="eyebrow">Bridal collection</p>
 <h1>Bridal Mehndi Collection</h1>
 <p class="lede">The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — plus a modern minimal design for brides who want less. Every design lists its real drawing time, so you can plan the day honestly.</p>
+</section>
 <section class="planner" id="planner">
   <h2>Plan my bridal set</h2>
   <p class="lede">Assemble a complete bridal look from the real collection — hands, arms, feet and legs — and see the true total drawing time before the big day. Every design below is already in the bridal collection on this page; nothing here is invented, and the plan is ready the moment this page loads.</p>
@@ -327,7 +333,7 @@
     <label>Legs <select class="plan-select" data-group="legs" data-label="Legs"><option value="">— none —</option><option value="full-bridal-legs" data-minutes="70" selected>Full Bridal Legs — 70 min</option></select></label>
     </div>
   <div class="plan-output" id="plan-output" aria-live="polite"></div>
-  <p class="plan-actions"><button class="btn" type="button" id="plan-print">🖨 Print my plan</button> <button class="btn ghost" type="button" id="plan-save">♡ Save plan to My Collection</button> <span class="plan-saved-note" id="plan-saved-note" hidden>Saved — find it any time under <a href="/collection/">My Collection</a> (this device only).</span></p>
+  <p class="plan-actions"><button class="btn" type="button" id="plan-print"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V4h12v5"/><rect x="4" y="9" width="16" height="8" rx="1.5"/><path d="M6 14h12v6H6z"/></svg> Print my plan</button> <button class="btn ghost" type="button" id="plan-save">♡ Save plan to My Collection</button> <span class="plan-saved-note" id="plan-saved-note" hidden>Saved — find it any time under <a href="/collection/">My Collection</a> (this device only).</span></p>
   <p class="pin-note">Times are drawing time from each design's own page. Add paste-drying and stain-setting time on the day — see the bridal questions below.</p>
 </section>
 <div class="grid">
@@ -335,7 +341,7 @@
   <a href="/designs/royal-peacock-full-back/"><img src="/assets/img/royal-peacock-full-back.jpg" alt="Royal Peacock Full Back Hand mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/royal-peacock-full-back/">Royal Peacock Full Back Hand</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 50 min</span> <span class="chip">Traditional</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 50 min</span> <span class="chip">Traditional</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="royal-peacock-full-back" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -343,7 +349,7 @@
   <a href="/designs/dulhan-paisley-full-palm/"><img src="/assets/img/dulhan-paisley-full-palm.jpg" alt="Dulhan Paisley Full Palm mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/dulhan-paisley-full-palm/">Dulhan Paisley Full Palm</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 45 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="dulhan-paisley-full-palm" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -351,7 +357,7 @@
   <a href="/designs/mandala-lace-glove/"><img src="/assets/img/mandala-lace-glove.jpg" alt="Mandala Lace Glove mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/mandala-lace-glove/">Mandala Lace Glove</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 45 min</span> <span class="chip">Mandala</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Mandala</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="mandala-lace-glove" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -359,7 +365,7 @@
   <a href="/designs/garden-roses-arm-trail/"><img src="/assets/img/garden-roses-arm-trail.jpg" alt="Garden of Roses Arm Trail mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/garden-roses-arm-trail/">Garden of Roses Arm Trail</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 40 min</span> <span class="chip">Floral</span> <span class="chip">Forearm</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 40 min</span> <span class="chip">Floral</span> <span class="chip">Forearm</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="garden-roses-arm-trail" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -367,7 +373,7 @@
   <a href="/designs/festive-feet-full/"><img src="/assets/img/festive-feet-full.jpg" alt="Festive Feet, Fully Covered mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/festive-feet-full/">Festive Feet, Fully Covered</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 40 min</span> <span class="chip">Traditional</span> <span class="chip">Feet</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 40 min</span> <span class="chip">Traditional</span> <span class="chip">Feet</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="festive-feet-full" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -375,7 +381,7 @@
   <a href="/designs/bride-groom-motif/"><img src="/assets/img/bride-groom-motif.jpg" alt="Bride &amp; Groom Motif Palm mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/bride-groom-motif/">Bride &amp; Groom Motif Palm</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 60 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 60 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="bride-groom-motif" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -383,7 +389,7 @@
   <a href="/designs/classic-bridal-front/"><img src="/assets/img/classic-bridal-front.jpg" alt="Classic Full-Hand Bridal — Front mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/classic-bridal-front/">Classic Full-Hand Bridal — Front</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 90 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 90 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="classic-bridal-front" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -391,7 +397,7 @@
   <a href="/designs/classic-bridal-back/"><img src="/assets/img/classic-bridal-back.jpg" alt="Classic Full-Hand Bridal — Back mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/classic-bridal-back/">Classic Full-Hand Bridal — Back</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 90 min</span> <span class="chip">Traditional</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 90 min</span> <span class="chip">Traditional</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="classic-bridal-back" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -399,7 +405,7 @@
   <a href="/designs/bridal-arms-to-elbow/"><img src="/assets/img/bridal-arms-to-elbow.jpg" alt="Bridal Arms to the Elbow mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/bridal-arms-to-elbow/">Bridal Arms to the Elbow</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 120 min</span> <span class="chip">Arabic</span> <span class="chip">Forearm</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 120 min</span> <span class="chip">Arabic</span> <span class="chip">Forearm</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="bridal-arms-to-elbow" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -407,7 +413,7 @@
   <a href="/designs/bridal-feet-ankles/"><img src="/assets/img/bridal-feet-ankles.jpg" alt="Bridal Feet &amp; Ankles mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/bridal-feet-ankles/">Bridal Feet &amp; Ankles</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 60 min</span> <span class="chip">Traditional</span> <span class="chip">Feet</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 60 min</span> <span class="chip">Traditional</span> <span class="chip">Feet</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="bridal-feet-ankles" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -415,7 +421,7 @@
   <a href="/designs/modern-minimal-bridal/"><img src="/assets/img/modern-minimal-bridal.jpg" alt="Modern Minimal Bridal mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/modern-minimal-bridal/">Modern Minimal Bridal</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 45 min</span> <span class="chip">Modern minimal</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Modern minimal</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="modern-minimal-bridal" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -423,7 +429,7 @@
   <a href="/designs/dulhan-palms-pair/"><img src="/assets/img/dulhan-palms-pair.jpg" alt="Dulhan Palms — The Matching Pair mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/dulhan-palms-pair/">Dulhan Palms — The Matching Pair</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 100 min</span> <span class="chip">Traditional</span> <span class="chip">Both hands</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 100 min</span> <span class="chip">Traditional</span> <span class="chip">Both hands</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="dulhan-palms-pair" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -434,7 +440,7 @@
   <a href="/designs/indo-arabic-shaded-peacock/"><img src="/assets/img/indo-arabic-shaded-peacock.jpg" alt="Indo-Arabic Shaded Peacock mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/indo-arabic-shaded-peacock/">Indo-Arabic Shaded Peacock</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 45 min</span> <span class="chip">Indo-Arabic</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Indo-Arabic</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="indo-arabic-shaded-peacock" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -442,7 +448,7 @@
   <a href="/designs/leg-detailed-paisley/"><img src="/assets/img/leg-detailed-paisley.jpg" alt="Detailed Leg Paisleys mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/leg-detailed-paisley/">Detailed Leg Paisleys</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 40 min</span> <span class="chip">Traditional</span> <span class="chip">Legs</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 40 min</span> <span class="chip">Traditional</span> <span class="chip">Legs</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="leg-detailed-paisley" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -450,7 +456,7 @@
   <a href="/designs/arabic-full-arm-grandeur/"><img src="/assets/img/arabic-full-arm-grandeur.jpg" alt="Arabic Full-Arm Grandeur mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/arabic-full-arm-grandeur/">Arabic Full-Arm Grandeur</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 50 min</span> <span class="chip">Arabic</span> <span class="chip">Forearm</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 50 min</span> <span class="chip">Arabic</span> <span class="chip">Forearm</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="arabic-full-arm-grandeur" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -458,7 +464,7 @@
   <a href="/designs/cathedral-mandala/"><img src="/assets/img/cathedral-mandala.jpg" alt="Cathedral Mandala mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/cathedral-mandala/">Cathedral Mandala</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 50 min</span> <span class="chip">Mandala</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 50 min</span> <span class="chip">Mandala</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="cathedral-mandala" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -466,7 +472,7 @@
   <a href="/designs/floral-jungle-arm/"><img src="/assets/img/floral-jungle-arm.jpg" alt="Floral Jungle Arm mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/floral-jungle-arm/">Floral Jungle Arm</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 45 min</span> <span class="chip">Floral</span> <span class="chip">Forearm</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Floral</span> <span class="chip">Forearm</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="floral-jungle-arm" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -474,7 +480,7 @@
   <a href="/designs/moroccan-royal-grid/"><img src="/assets/img/moroccan-royal-grid.jpg" alt="Moroccan Royal Grid mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/moroccan-royal-grid/">Moroccan Royal Grid</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 45 min</span> <span class="chip">Moroccan</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Moroccan</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="moroccan-royal-grid" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -482,7 +488,7 @@
   <a href="/designs/arabic-mughal-arch/"><img src="/assets/img/arabic-mughal-arch.jpg" alt="Arabic Mughal Arch Palm mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/arabic-mughal-arch/">Arabic Mughal Arch Palm</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 48 min</span> <span class="chip">Arabic</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 48 min</span> <span class="chip">Arabic</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="arabic-mughal-arch" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -490,7 +496,7 @@
   <a href="/designs/peacock-flower-garden/"><img src="/assets/img/peacock-flower-garden.jpg" alt="Peacock in the Flower Garden mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/peacock-flower-garden/">Peacock in the Flower Garden</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 55 min</span> <span class="chip">Floral</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 55 min</span> <span class="chip">Floral</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="peacock-flower-garden" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -498,7 +504,7 @@
   <a href="/designs/double-mandala-lace/"><img src="/assets/img/double-mandala-lace.jpg" alt="Double Mandala Lace mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/double-mandala-lace/">Double Mandala Lace</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 48 min</span> <span class="chip">Mandala</span> <span class="chip">Both hands</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 48 min</span> <span class="chip">Mandala</span> <span class="chip">Both hands</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="double-mandala-lace" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -506,7 +512,7 @@
   <a href="/designs/traditional-jaali-palm/"><img src="/assets/img/traditional-jaali-palm.jpg" alt="Traditional Jaali Net Palm mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/traditional-jaali-palm/">Traditional Jaali Net Palm</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 45 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 min</span> <span class="chip">Traditional</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="traditional-jaali-palm" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -514,7 +520,7 @@
   <a href="/designs/moroccan-lattice-feet/"><img src="/assets/img/moroccan-lattice-feet.jpg" alt="Moroccan Lattice Feet mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/moroccan-lattice-feet/">Moroccan Lattice Feet</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 40 min</span> <span class="chip">Moroccan</span> <span class="chip">Feet</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 40 min</span> <span class="chip">Moroccan</span> <span class="chip">Feet</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="moroccan-lattice-feet" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -522,7 +528,7 @@
   <a href="/designs/arabic-swirl-symphony/"><img src="/assets/img/arabic-swirl-symphony.jpg" alt="Arabic Swirl Symphony mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/arabic-swirl-symphony/">Arabic Swirl Symphony</a></h3>
-    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip">⏱ 42 min</span> <span class="chip">Arabic</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Detailed</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 42 min</span> <span class="chip">Arabic</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="arabic-swirl-symphony" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -530,7 +536,7 @@
   <a href="/designs/back-hand-bridal-lace/"><img src="/assets/img/back-hand-bridal-lace.jpg" alt="Back-Hand Bridal Lace mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/back-hand-bridal-lace/">Back-Hand Bridal Lace</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 75 min</span> <span class="chip">Mandala</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 75 min</span> <span class="chip">Mandala</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="back-hand-bridal-lace" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -538,7 +544,7 @@
   <a href="/designs/back-hand-bridal-peacock/"><img src="/assets/img/back-hand-bridal-peacock.jpg" alt="Back-Hand Bridal Peacock Pair mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/back-hand-bridal-peacock/">Back-Hand Bridal Peacock Pair</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 80 min</span> <span class="chip">Traditional</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 80 min</span> <span class="chip">Traditional</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="back-hand-bridal-peacock" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -546,7 +552,7 @@
   <a href="/designs/royal-bridal-feet/"><img src="/assets/img/royal-bridal-feet.jpg" alt="Royal Bridal Feet mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/royal-bridal-feet/">Royal Bridal Feet</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 55 min</span> <span class="chip">Traditional</span> <span class="chip">Feet</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 55 min</span> <span class="chip">Traditional</span> <span class="chip">Feet</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="royal-bridal-feet" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -554,7 +560,7 @@
   <a href="/designs/bridal-feet-lattice-roses/"><img src="/assets/img/bridal-feet-lattice-roses.jpg" alt="Bridal Feet Lattice &amp; Roses mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/bridal-feet-lattice-roses/">Bridal Feet Lattice &amp; Roses</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 60 min</span> <span class="chip">Floral</span> <span class="chip">Feet</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 60 min</span> <span class="chip">Floral</span> <span class="chip">Feet</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="bridal-feet-lattice-roses" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -562,7 +568,7 @@
   <a href="/designs/full-bridal-legs/"><img src="/assets/img/full-bridal-legs.jpg" alt="Full Bridal Legs mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/full-bridal-legs/">Full Bridal Legs</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 70 min</span> <span class="chip">Traditional</span> <span class="chip">Legs</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 70 min</span> <span class="chip">Traditional</span> <span class="chip">Legs</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="full-bridal-legs" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -570,7 +576,7 @@
   <a href="/designs/indo-arabic-bridal-set/"><img src="/assets/img/indo-arabic-bridal-set.jpg" alt="Indo-Arabic Bridal Set mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/indo-arabic-bridal-set/">Indo-Arabic Bridal Set</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 95 min</span> <span class="chip">Indo-Arabic</span> <span class="chip">Both hands</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 95 min</span> <span class="chip">Indo-Arabic</span> <span class="chip">Both hands</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="indo-arabic-bridal-set" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -578,7 +584,7 @@
   <a href="/designs/moroccan-bridal-set/"><img src="/assets/img/moroccan-bridal-set.jpg" alt="Moroccan Bridal Set mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/moroccan-bridal-set/">Moroccan Bridal Set</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 85 min</span> <span class="chip">Moroccan</span> <span class="chip">Both hands</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 85 min</span> <span class="chip">Moroccan</span> <span class="chip">Both hands</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="moroccan-bridal-set" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -586,7 +592,7 @@
   <a href="/designs/bridal-floral-waterfall/"><img src="/assets/img/bridal-floral-waterfall.jpg" alt="Bridal Floral Waterfall mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/bridal-floral-waterfall/">Bridal Floral Waterfall</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 90 min</span> <span class="chip">Floral</span> <span class="chip">Forearm</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 90 min</span> <span class="chip">Floral</span> <span class="chip">Forearm</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="bridal-floral-waterfall" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -594,7 +600,7 @@
   <a href="/designs/mandala-royale-bridal/"><img src="/assets/img/mandala-royale-bridal.jpg" alt="Mandala Royale Bridal mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/mandala-royale-bridal/">Mandala Royale Bridal</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 100 min</span> <span class="chip">Mandala</span> <span class="chip">Front hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 100 min</span> <span class="chip">Mandala</span> <span class="chip">Front hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="mandala-royale-bridal" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -602,7 +608,7 @@
   <a href="/designs/arabic-royale-bridal/"><img src="/assets/img/arabic-royale-bridal.jpg" alt="Arabic Royale Bridal mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/arabic-royale-bridal/">Arabic Royale Bridal</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 95 min</span> <span class="chip">Arabic</span> <span class="chip">Both hands</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 95 min</span> <span class="chip">Arabic</span> <span class="chip">Both hands</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="arabic-royale-bridal" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -610,7 +616,7 @@
   <a href="/designs/rose-vine-bridal-set/"><img src="/assets/img/rose-vine-bridal-set.jpg" alt="Rose Vine Bridal Full Set mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/rose-vine-bridal-set/">Rose Vine Bridal Full Set</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 105 min</span> <span class="chip">Floral</span> <span class="chip">Both hands</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 105 min</span> <span class="chip">Floral</span> <span class="chip">Both hands</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="rose-vine-bridal-set" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>
@@ -618,7 +624,7 @@
   <a href="/designs/bridal-jaali-hathphool/"><img src="/assets/img/bridal-jaali-hathphool.jpg" alt="Bridal Jaali Hathphool Set mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/bridal-jaali-hathphool/">Bridal Jaali Hathphool Set</a></h3>
-    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip">⏱ 80 min</span> <span class="chip">Jewellery</span> <span class="chip">Back hand</span></p>
+    <p class="facts"><span class="chip diff">Bridal</span> <span class="chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 80 min</span> <span class="chip">Jewellery</span> <span class="chip">Back hand</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="bridal-jaali-hathphool" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>

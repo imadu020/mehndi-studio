@@ -25,6 +25,9 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#7F1D1D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script type="application/ld+json">
 {
@@ -79,10 +82,13 @@
 <div class="ad-slot" data-slot="page-top"></div>
 
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Mandala Maker</span></nav>
+<p class="eyebrow">Studio tool</p>
 <h1>Mandala Maker — design your own mehndi</h1>
 <p class="lede">Draw on one wedge of the circle and your strokes mirror live into every segment — a full mandala from a few strokes. Pick your symmetry, ink and background (paper, skin tones, or a hand outline to draw over), then download your design as a PNG or save it into <a href="/collection/">My Collection</a> as your own design.</p>
 <p class="lede honest-note">Honest note: the gallery pictures are illustrations made by the studio — but everything you make here is drawn by you. Your saved designs are your own drawings, they are labelled "your design" in My Collection, counted separately from the gallery, and stored only on this device. Nothing is uploaded.</p>
+</section>
 <div class="maker-layout">
   <div class="maker-panel">
     <h2>Symmetry</h2>
@@ -95,11 +101,11 @@
     <div class="maker-btnrow" role="group" aria-label="Background"><button class="maker-opt bg-btn" type="button" data-bg="paper" aria-pressed="false">Paper</button><button class="maker-opt bg-btn" type="button" data-bg="skin-light" aria-pressed="false">Skin — light</button><button class="maker-opt bg-btn active" type="button" data-bg="skin" aria-pressed="true">Skin — medium</button><button class="maker-opt bg-btn" type="button" data-bg="skin-deep" aria-pressed="false">Skin — deep</button><button class="maker-opt bg-btn" type="button" data-bg="hand" aria-pressed="false">Hand outline</button></div>
     <label class="maker-check"><input type="checkbox" id="guides-toggle" checked> Show guide lines</label>
     <div class="maker-actions">
-      <button class="btn ghost" type="button" id="undo-btn">↩ Undo stroke</button>
+      <button class="btn ghost" type="button" id="undo-btn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg> Undo stroke</button>
       <button class="btn ghost" type="button" id="clear-btn">Clear</button>
     </div>
     <div class="maker-actions">
-      <button class="btn" type="button" id="download-btn">⬇ Download PNG</button>
+      <button class="btn" type="button" id="download-btn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> Download PNG</button>
       <button class="btn ghost" type="button" id="save-btn">♡ Save as my design</button>
     </div>
     <p class="maker-note" id="save-note" hidden></p>

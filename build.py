@@ -73,6 +73,9 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#7F1D1D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 {ld}</head>
 """
@@ -110,6 +113,18 @@ AD_MID = '<div class="ad-slot" data-slot="gallery-mid"></div>\n'
 AD_AFTER_STEPS = '<div class="ad-slot" data-slot="after-steps"></div>\n'
 COLL_JS = '<script src="/assets/js/collection.js" defer></script>\n'
 
+def _icon(paths):
+    return ('<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" '
+            'aria-hidden="true">' + paths + '</svg>')
+
+ICON_CLOCK = _icon('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>')
+ICON_DL = _icon('<path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/>')
+ICON_PRINT = _icon('<path d="M6 9V4h12v5"/><rect x="4" y="9" width="16" height="8" rx="1.5"/>'
+                   '<path d="M6 14h12v6H6z"/>')
+ICON_PENCIL = _icon('<path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="m13.5 6.5 3 3"/>')
+ICON_UNDO = _icon('<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>')
+
 def card(d):
     occ = "|".join(d["occasions"])  # pipe-joined: occasion names contain spaces
     t = d["minutes"]
@@ -118,7 +133,7 @@ def card(d):
   <a href="/designs/{d['slug']}/"><img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" loading="lazy" width="600" height="800"></a>
   <div class="card-body">
     <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
-    <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">⏱ {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
+    <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">{ICON_CLOCK} {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
     <p class="save-row"><button class="save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>"""
@@ -143,6 +158,13 @@ def home():
     dotd = ALL[datetime.date.today().toordinal() % len(ALL)]
     by_slug = {d["slug"]: d for d in ALL}
     picks = [by_slug[s] for s in TRENDING_PICKS]
+    # Hero product panel: three real designs from the gallery itself.
+    panel = [by_slug[s] for s in ("classic-bridal-front", "arabic-vine-trail",
+                                  "single-mandala-palm")]
+    panel_html = "\n".join(
+        f'    <a href="/designs/{d["slug"]}/"><img src="/assets/img/{d["slug"]}.jpg" '
+        f'alt="{esc(d["name"])} mehndi design — illustration" width="600" height="800"></a>'
+        for d in panel)
     def opts(vals):
         return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in vals)
     ld = {"@context": "https://schema.org", "@graph": [
@@ -156,20 +178,32 @@ def home():
     grid_rest = chr(10).join(all_cards[24:])
     body = HEADER + AD_TOP + f"""
 <main>
-<section class="hero">
-  <h1>Find a mehndi design you love — and learn to draw it yourself</h1>
-  <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it. Free, no sign-up, nothing to buy. Save favourites to <a href="/collection/">My Collection</a> on this device, or <a href="/bridal/#planner">plan a complete bridal set</a> in under a minute.</p>
+<section class="hero band">
+  <p class="eyebrow eyebrow-light">Mehndi Studio · Free henna designs</p>
+  <h1>Find a mehndi design you love — and learn to draw it <span class="hl">yourself.</span></h1>
+  <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it.</p>
   <p class="lede honest-note">One honest note: every picture here is an original illustration, not a photograph — your own hand-drawn result will have its own character, and that's the charm.</p>
-  <p class="hero-links"><a class="btn" href="/maker/">✎ Design your own — Mandala Maker</a> <a class="btn ghost" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn ghost" href="/bridal/">Bridal collection</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
+  <p class="hero-links"><a class="btn btn-light" href="/maker/">{ICON_PENCIL} Design your own — Mandala Maker</a> <a class="btn btn-outline-light" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn btn-outline-light" href="/bridal/">Bridal collection</a> <a class="btn btn-outline-light" href="/bridal/#planner">Plan my bridal set</a></p>
+  <div class="proof-row">
+    <div class="stat"><span class="stat-num">{len(ALL)}</span><span class="stat-label">free designs</span></div>
+    <div class="stat"><span class="stat-num">{len(diffs)}</span><span class="stat-label">difficulty levels</span></div>
+    <div class="stat"><span class="stat-num">{len(STEP_VISUAL) * 4}</span><span class="stat-label">step-by-step pictures</span></div>
+    <div class="stat"><span class="stat-num">0</span><span class="stat-label">sign-ups, ever</span></div>
+  </div>
+  <div class="hero-panel">
+{panel_html}
+  </div>
 </section>
 <section class="dotd">
+  <p class="eyebrow">Featured today</p>
   <h2>Design of the Day</h2>
   <p class="lede">One design featured each day, rotating through the whole collection — today's is the <strong>{esc(dotd['name'])}</strong> ({esc(dotd['difficulty'])}, about {dotd['minutes']} minutes).</p>
   <div class="grid">
 {card(dotd)}
   </div>
 </section>
-<section class="trending">
+<section class="trending band band-tint">
+  <p class="eyebrow">Studio picks</p>
   <h2>Trending this week — our editors' picks</h2>
   <p class="lede">Hand-picked by the studio from the newest additions and all-time favourites. Chosen by us, not by a counter.</p>
   <div class="grid">
@@ -177,6 +211,7 @@ def home():
   </div>
 </section>
 <section class="filters" id="gallery">
+  <p class="eyebrow">The gallery</p>
   <h2>Browse all {len(ALL)} designs</h2>
   <div class="filter-row">
     <label>Difficulty <select id="f-difficulty"><option value="">All levels</option>{opts(diffs)}</select></label>
@@ -194,11 +229,21 @@ def home():
   </div>
   <p class="empty" id="no-results" hidden>No design matches that mix yet — try removing one filter.</p>
 </section>
-<section class="strip">
+<section class="collections band band-tint">
+  <p class="eyebrow">Tools &amp; collections</p>
+  <div class="strip">
   <div><h2>Mandala Maker</h2><p>Draw on one wedge and watch your strokes mirror into a full mandala — henna-brown inks on paper, skin tones or a hand outline. Download it as a PNG or save it as your design in My Collection.</p><a class="btn" href="/maker/">Design your own →</a></div>
   <div><h2>Beginner Corner</h2><p>Your first five designs, in the order to learn them — from a 5-minute finger vine to a full simple palm.</p><a class="btn" href="/beginner/">Start learning →</a></div>
   <div><h2>Bridal Collection</h2><p>Full-hand classics, arms to the elbow, bridal feet — plus the modern minimal set for brides who want less.</p><a class="btn" href="/bridal/">See bridal designs →</a></div>
   <div><h2>Eid Collection</h2><p>Chaand (moon) designs, quick Eid-morning flowers and full festive palms, ready for Chaand Raat.</p><a class="btn" href="/eid/">See Eid designs →</a></div>
+  </div>
+</section>
+<section class="closing band">
+  <p class="eyebrow eyebrow-light">Mehndi Studio</p>
+  <h2>Find a mehndi design you love — and learn to draw it yourself.</h2>
+  <p class="closing-lede">Browse the full gallery, save favourites to <a href="/collection/">My Collection</a> on this device, or <a href="/bridal/#planner">plan a complete bridal set</a> in under a minute.</p>
+  <p class="closing-cta"><a class="btn btn-light" href="#gallery">Browse all {len(ALL)} designs</a> <a class="btn btn-outline-light" href="/maker/">Design your own</a></p>
+  <p class="fine">Every picture on this site is an original illustration, not a photograph — your own hand-drawn result will have its own character, and that's the charm. Free, no sign-up, nothing to buy.</p>
 </section>
 </main>
 """ + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + COLL_JS + footer()
@@ -231,10 +276,13 @@ def design_page(d):
     occ_links = " · ".join(d["occasions"])
     body = HEADER + AD_TOP + f"""
 <main>
-<nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(d['name'])}</span></nav>
 <article class="design">
+  <section class="page-hero band">
+  <nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(d['name'])}</span></nav>
+  <p class="eyebrow">{esc(d['style'])} design · {esc(d['difficulty'])}</p>
   <h1>{esc(d['name'])} — mehndi design</h1>
   <p class="lede">{esc(d['blurb'])}</p>
+  </section>
   <div class="design-main">
     <figure class="design-fig">
       <img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" width="600" height="800">
@@ -248,7 +296,7 @@ def design_page(d):
         <tr><th>Style</th><td>{esc(d['style'])}</td></tr>
         <tr><th>Placement</th><td>{esc(d['placement'])}</td></tr>
       </table>
-      <p class="dl-row"><a class="btn" href="/assets/img/{d['slug']}.jpg" download>⬇ Download printable sheet</a> <button class="btn ghost" onclick="window.print()">🖨 Print</button> <button class="btn ghost save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
+      <p class="dl-row"><a class="btn" href="/assets/img/{d['slug']}.jpg" download>{ICON_DL} Download printable sheet</a> <button class="btn ghost" onclick="window.print()">{ICON_PRINT} Print</button> <button class="btn ghost save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
       <p class="pin-note">Saving to Pinterest? The tall image above is pin-ready — pin it straight from this page. Saving here? My Collection lives on this device only — no account, nothing uploaded.</p>
       <h2>How to draw it</h2>
       <ol class="steps">{steps_html}</ol>
@@ -267,7 +315,7 @@ def design_page(d):
                f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/{d['slug']}.jpg", extra_ld=ld) + body)
 
 # ================= COLLECTION PAGES =================
-def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="", extra_scripts=""):
+def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="", extra_scripts="", eyebrow="Collection"):
     ld_items = {"@context": "https://schema.org", "@graph": [
         {"@type": "ItemList", "name": title, "numberOfItems": len(designs),
          "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -293,9 +341,12 @@ def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="
         grid_html = '<div class="grid">\n' + chr(10).join(coll_cards) + '\n</div>'
     body = HEADER + AD_TOP + f"""
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(h1)}</span></nav>
+<p class="eyebrow">{esc(eyebrow)}</p>
 <h1>{esc(h1)}</h1>
 <p class="lede">{esc(intro)}</p>
+</section>
 {extra_html}
 {grid_html}
 {faq_html}
@@ -334,9 +385,12 @@ def beginner():
             {"@type": "ListItem", "position": 2, "name": "Beginner Corner", "item": BASE + "/beginner/"}]}]}
     body = HEADER + AD_TOP + f"""
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Beginner Corner</span></nav>
+<p class="eyebrow">Learn · Start here</p>
 <h1>Beginner Corner — your first five designs</h1>
 <p class="lede">Never held a henna cone? Learn in this order. Each design teaches one new skill, and by Lesson 5 you will be drawing the paisley that sits inside almost every traditional design. All five together take under an hour of practice.</p>
+</section>
 <ol class="lessons">{steps_html}</ol>
 <section class="step-visuals"><h2>See every step — in pictures</h2>
 <p>Each lesson builds in four strokes. These pictures show the same design growing step by step, so you can copy exactly what each stage should look like before you move on.</p>
@@ -369,9 +423,12 @@ def designs_index():
                               for i, d in enumerate(ALL)]}
     body = HEADER + AD_TOP + f"""
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>All designs A–Z by level</span></nav>
+<p class="eyebrow">Full index</p>
 <h1>All {len(ALL)} mehndi designs, by level</h1>
 <p class="lede">Every design on the site, grouped from very simple to full bridal. Prefer pictures? Use the <a href="/#gallery">gallery with filters</a> instead.</p>
+</section>
 {secs}
 </main>
 """ + AD_BOTTOM + COLL_JS + footer()
@@ -394,9 +451,12 @@ def about():
     faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
     body = HEADER + AD_TOP + f"""
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>About &amp; Aftercare</span></nav>
+<p class="eyebrow">About</p>
 <h1>About mehndi — and how to look after it</h1>
 <p class="lede">Mehndi is the art of drawing with henna paste — a plant dye used across South Asia, the Middle East and East Africa for weddings, Eid, Diwali and every celebration in between. Mehndi Studio collects designs for everyone: brides, beginners, children, party guests and working artists looking for fresh layouts.</p>
+</section>
 <h2>Aftercare: the five rules of a deep stain</h2>
 <ol class="steps">
 <li>Let the paste dry fully, then leave it on — 2 hours minimum, 4–6 for events, overnight for brides.</li>
@@ -418,8 +478,11 @@ def about():
 def privacy():
     body = HEADER + f"""
 <main>
+<section class="page-hero band">
+<p class="eyebrow">Privacy</p>
 <h1>Privacy</h1>
 <p class="lede">Mehndi Studio is a static website. We run no accounts, no sign-ups, no comments and no contact forms, and we collect no personal information about you.</p>
+</section>
 <h2>What runs on this site</h2>
 <p>Pages are plain files. The gallery filters work entirely in your browser. Downloading a printable sheet simply downloads the image file — nothing is uploaded anywhere.</p>
 <h2>Advertising</h2>
@@ -436,8 +499,11 @@ def privacy():
 def notfound():
     body = HEADER + """
 <main>
+<section class="page-hero band">
+<p class="eyebrow">Page not found</p>
 <h1>That page has faded away</h1>
 <p class="lede">Like henna after three weeks, this page is gone. The designs are all still here though:</p>
+</section>
 <p><a class="btn" href="/">Browse the gallery →</a></p>
 </main>
 """ + COLL_JS + footer()
@@ -473,7 +539,7 @@ def planner_html():
   <div class="plan-controls filter-row">
     {controls}</div>
   <div class="plan-output" id="plan-output" aria-live="polite"></div>
-  <p class="plan-actions"><button class="btn" type="button" id="plan-print">🖨 Print my plan</button> <button class="btn ghost" type="button" id="plan-save">♡ Save plan to My Collection</button> <span class="plan-saved-note" id="plan-saved-note" hidden>Saved — find it any time under <a href="/collection/">My Collection</a> (this device only).</span></p>
+  <p class="plan-actions"><button class="btn" type="button" id="plan-print">{ICON_PRINT} Print my plan</button> <button class="btn ghost" type="button" id="plan-save">♡ Save plan to My Collection</button> <span class="plan-saved-note" id="plan-saved-note" hidden>Saved — find it any time under <a href="/collection/">My Collection</a> (this device only).</span></p>
   <p class="pin-note">Times are drawing time from each design's own page. Add paste-drying and stain-setting time on the day — see the bridal questions below.</p>
 </section>"""
 
@@ -485,9 +551,12 @@ def my_collection_page():
     data_json = json.dumps(data).replace("</", "<\\/")
     body = HEADER + AD_TOP + f"""
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>My Collection</span></nav>
+<p class="eyebrow">Your designs · On this device</p>
 <h1>My Collection — your saved designs</h1>
 <p class="lede">Every design you save with the ♡ button lands here, ready to build your bridal set, your Eid shortlist, or your practice list. Saved on this device only: your collection lives in this browser's local storage — no account, nothing uploaded, nothing leaves your phone or computer. Clearing your browser data clears the collection.</p>
+</section>
 <p class="count" id="collection-summary"></p>
 <div class="collection-sets" id="collection-sets"></div>
 <div class="grid" id="collection-grid"></div>
@@ -500,9 +569,9 @@ def my_collection_page():
 <div class="collection-empty" id="collection-empty" hidden>
   <h2>Nothing saved yet</h2>
   <p>Browse the gallery and tap <strong>♡ Save to My Collection</strong> on any design — it will wait for you here on this device. Or draw your own in the Mandala Maker and save it here as your design.</p>
-  <p><a class="btn" href="/#gallery">Browse all {len(ALL)} designs →</a> <a class="btn ghost" href="/maker/">✎ Design your own</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
+  <p><a class="btn" href="/#gallery">Browse all {len(ALL)} designs →</a> <a class="btn ghost" href="/maker/">{ICON_PENCIL} Design your own</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set</a></p>
 </div>
-<p class="plan-actions"><button class="btn ghost" type="button" onclick="window.print()">🖨 Print my collection</button> <a class="btn ghost" href="/maker/">✎ Design your own — Mandala Maker</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set →</a></p>
+<p class="plan-actions"><button class="btn ghost" type="button" onclick="window.print()">{ICON_PRINT} Print my collection</button> <a class="btn ghost" href="/maker/">{ICON_PENCIL} Design your own — Mandala Maker</a> <a class="btn ghost" href="/bridal/#planner">Plan my bridal set →</a></p>
 </main>
 """ + AD_BOTTOM + f'<script type="application/json" id="design-data">{data_json}</script>\n' + COLL_JS + footer()
     write("collection/index.html",
@@ -535,10 +604,13 @@ def maker_page():
             {"@type": "ListItem", "position": 2, "name": "Mandala Maker", "item": BASE + "/maker/"}]}]}
     body = HEADER + AD_TOP + f"""
 <main>
+<section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Mandala Maker</span></nav>
+<p class="eyebrow">Studio tool</p>
 <h1>Mandala Maker — design your own mehndi</h1>
 <p class="lede">Draw on one wedge of the circle and your strokes mirror live into every segment — a full mandala from a few strokes. Pick your symmetry, ink and background (paper, skin tones, or a hand outline to draw over), then download your design as a PNG or save it into <a href="/collection/">My Collection</a> as your own design.</p>
 <p class="lede honest-note">Honest note: the gallery pictures are illustrations made by the studio — but everything you make here is drawn by you. Your saved designs are your own drawings, they are labelled "your design" in My Collection, counted separately from the gallery, and stored only on this device. Nothing is uploaded.</p>
+</section>
 <div class="maker-layout">
   <div class="maker-panel">
     <h2>Symmetry</h2>
@@ -551,11 +623,11 @@ def maker_page():
     <div class="maker-btnrow" role="group" aria-label="Background">{bg_btns}</div>
     <label class="maker-check"><input type="checkbox" id="guides-toggle" checked> Show guide lines</label>
     <div class="maker-actions">
-      <button class="btn ghost" type="button" id="undo-btn">↩ Undo stroke</button>
+      <button class="btn ghost" type="button" id="undo-btn">{ICON_UNDO} Undo stroke</button>
       <button class="btn ghost" type="button" id="clear-btn">Clear</button>
     </div>
     <div class="maker-actions">
-      <button class="btn" type="button" id="download-btn">⬇ Download PNG</button>
+      <button class="btn" type="button" id="download-btn">{ICON_DL} Download PNG</button>
       <button class="btn ghost" type="button" id="save-btn">♡ Save as my design</button>
     </div>
     <p class="maker-note" id="save-note" hidden></p>
@@ -614,6 +686,7 @@ def main():
                "The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — plus a modern minimal design for brides who want less. Every design lists its real drawing time, so you can plan the day honestly.",
                bridal,
                extra_html=planner_html(),
+               eyebrow="Bridal collection",
                extra_scripts='<script src="/assets/js/planner.js" defer></script>\n',
                faq=[("When should bridal mehndi be applied?",
                      "One to two days before the wedding. Natural henna reaches its deepest colour 24–48 hours after the paste comes off."),
@@ -625,6 +698,7 @@ def main():
                "Eid Mehndi Designs",
                "For Chaand Raat and Eid morning: the crescent-moon chaand, quick flowers you can draw in minutes, and full festive palms for when there is time to celebrate properly.",
                eid,
+               eyebrow="Eid collection",
                faq=[("What is the most traditional Eid design?",
                      "The chaand — a crescent moon, often with a star — drawn for Chaand Raat, the night the Eid moon is sighted. Our Moon & Stars design takes about 8 minutes."),
                     ("I only have 10 minutes on Eid morning. What should I pick?",
