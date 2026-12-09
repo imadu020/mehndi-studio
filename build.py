@@ -4,25 +4,15 @@ Emits the whole site into the repo root. assets/js/ads.js and assets/css
 are hand-maintained and NOT touched by this script (fleet pattern)."""
 import json, os, secrets, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from designs_data import DESIGNS
-from designs_data2 import DESIGNS2
-from designs_data3 import DESIGNS3
+from photos_data import PHOTOS
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://mehndi-studio-bh9.pages.dev"
 BRAND = "#7F1D1D"  # deep henna maroon — hard colour, pure white canvas
 NAME = "Mehndi Studio"
-ALL = DESIGNS + DESIGNS2 + DESIGNS3
+ALL = PHOTOS  # the verified real-photo catalogue (photos_data.py, via tools/ingest.py)
 
-# Beginner Corner designs that carry per-step progress images
-# (assets/img/steps/<slug>-step<N>.jpg, N = 1..4)
-STEP_VISUAL = ["tiny-finger-vines", "single-mandala-palm", "dot-petal-wrist-band",
-               "one-flower-back-hand", "simple-paisley-palm"]
-
-# Editor's picks for the homepage "Trending this week" row — hand-picked by
-# the studio, honestly labelled as our picks (no view counts exist or are shown).
-TRENDING_PICKS = ["karva-chauth-moon-sieve", "indo-arabic-shaded-rose",
-                  "arabic-vine-trail", "classic-bridal-front"]
+COMPLEXITY = {"Very simple": 1, "Simple": 2, "Medium": 3, "Detailed": 4, "Bridal": 5}
 
 GSC_TOKEN = "4cG-Xgdo_r61ClE7yeh8MrbAPYSqcxFUXi9z2Y-alfo"
 BING_TOKEN = "1E87C6B7FD19545AFC1FB12AB9DDC39A"
@@ -83,9 +73,10 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 HEADER = f"""<body>
 <header class="site-head">
   <a class="logo" href="/"><img class="logo-mark" src="/logo.svg" alt="" width="36" height="36">Mehndi<em>Studio</em></a>
-  <span class="badge-free">{len(ALL)} free designs · step-by-step</span>
+  <span class="badge-free">{len(ALL)} real photo designs · step-by-step</span>
   <nav>
     <a href="/">Gallery</a>
+    <a href="/easiest/">Easiest</a>
     <a href="/collection/">My Collection <span class="coll-count" data-coll-count hidden></span></a>
     <a href="/maker/">Mandala Maker</a>
     <a href="/beginner/">Beginner Corner</a>
@@ -101,7 +92,7 @@ def footer(smartlink=""):
     if smartlink:
         sl = f' · <a href="{smartlink}" target="_blank" rel="sponsored noopener">Sponsored</a>'
     return f"""{FLEET_DIR}
-<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. All artwork is original illustration created for this site. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. Every design is a real photograph, credited to its photographer — see <a href="/credits/">Photo Credits</a>. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/privacy/">Privacy</a></footer>
 <script src="/assets/js/ads.js" defer></script>
 </body>
 </html>
@@ -130,10 +121,11 @@ def card(d):
     t = d["minutes"]
     tband = "t1" if t < 10 else ("t2" if t <= 20 else ("t3" if t <= 40 else "t4"))
     return f"""<article class="card" data-slug="{d['slug']}" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
-  <a href="/designs/{d['slug']}/"><img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" loading="lazy" width="600" height="800"></a>
+  <a href="/designs/{d['slug']}/"><img src="/assets/img/photos/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" loading="lazy" width="{d['img_w']}" height="{d['img_h']}"></a>
   <div class="card-body">
     <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
     <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">{ICON_CLOCK} {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
+    <p class="credit">Photo: {esc(d['photo_author'])} · {esc(d['photo_license'])}</p>
     <p class="save-row"><button class="save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
   </div>
 </article>"""
@@ -149,21 +141,26 @@ def write(path, content):
 def home():
     import datetime
     diffs = ["Very simple", "Simple", "Medium", "Detailed", "Bridal"]
-    occs = ["Eid", "Diwali", "Wedding", "Party", "Daily", "Kids", "Festivals",
-            "Karva Chauth", "Teej", "Baby shower", "Engagement"]
+    occs = sorted({o for d in ALL for o in d["occasions"]})
     styles = sorted({d["style"] for d in ALL})
-    places = ["Front hand", "Back hand", "Fingers", "Wrist", "Forearm", "Feet", "Legs", "Both hands"]
+    place_order = ["Front hand", "Back hand", "Both hands", "Fingers", "Wrist", "Forearm", "Full arm", "Feet", "Legs"]
+    places = [p for p in place_order if any(d["placement"] == p for d in ALL)]
     # Design of the Day: deterministic date-seeded rotation over the whole
     # catalogue — same pick all day, changes daily, no data invented.
     dotd = ALL[datetime.date.today().toordinal() % len(ALL)]
+    # Hero panel + studio picks are hand-curated from the beauty screen's
+    # top tier (beauty 3 = hero-grade), eyeballed by the coordinator from
+    # the tier-3 contact sheet — the first screen must be undeniably
+    # beautiful. The asserts keep the curation honest if data changes.
     by_slug = {d["slug"]: d for d in ALL}
-    picks = [by_slug[s] for s in TRENDING_PICKS]
-    # Hero product panel: three real designs from the gallery itself.
-    panel = [by_slug[s] for s in ("classic-bridal-front", "arabic-vine-trail",
-                                  "single-mandala-palm")]
+    panel = [by_slug[s] for s in ("mandala-ring-chain-back-hand", "rose-floral-feet",
+                                  "floral-mandala-back-hand")]
+    picks = [by_slug[s] for s in ("mandala-dotwork-back-hand-ii", "mandala-dotwork-back-hand-iii",
+                                  "mandala-jaali-lattice-forearm", "floral-leaf-both-hands-ii")]
+    assert all(d["beauty"] == 3 for d in panel + picks), "hero/picks must be beauty tier 3"
     panel_html = "\n".join(
-        f'    <a href="/designs/{d["slug"]}/"><img src="/assets/img/{d["slug"]}.jpg" '
-        f'alt="{esc(d["name"])} mehndi design — illustration" width="600" height="800"></a>'
+        f'    <a href="/designs/{d["slug"]}/"><img src="/assets/img/photos/{d["slug"]}.jpg" '
+        f'alt="{esc(d["name"])} mehndi design — real photo" width="{d["img_w"]}" height="{d["img_h"]}"></a>'
         for d in panel)
     def opts(vals):
         return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in vals)
@@ -181,13 +178,13 @@ def home():
 <section class="hero band">
   <p class="eyebrow eyebrow-light">Mehndi Studio · Free henna designs</p>
   <h1>Find a mehndi design you love — and learn to draw it <span class="hl">yourself.</span></h1>
-  <p class="lede">{len(ALL)} free henna designs — very simple first-timers, Eid favourites, full bridal sets — each with its difficulty, how long it takes, and a step-by-step guide to draw it.</p>
-  <p class="lede honest-note">One honest note: every picture here is an original illustration, not a photograph — your own hand-drawn result will have its own character, and that's the charm.</p>
+  <p class="lede">{len(ALL)} real henna designs — very simple first-timers first, then Eid favourites and full bridal sets — each a real photograph with its difficulty, how long it takes, and a step-by-step guide to copy it.</p>
+  <p class="lede honest-note">Our promise: every picture here is a <strong>real photograph</strong> of real henna on real skin — no illustrations, no AI images. And every design is <strong>halal</strong>: flowers, leaves, paisleys, mandalas and patterns only — no faces, no figures, no animals. <a href="/about/">How we choose designs →</a></p>
   <p class="hero-links"><a class="btn btn-light" href="/maker/">{ICON_PENCIL} Design your own — Mandala Maker</a> <a class="btn btn-outline-light" href="/beginner/">New to mehndi? Start in the Beginner Corner →</a> <a class="btn btn-outline-light" href="/bridal/">Bridal collection</a> <a class="btn btn-outline-light" href="/bridal/#planner">Plan my bridal set</a></p>
   <div class="proof-row">
     <div class="stat"><span class="stat-num">{len(ALL)}</span><span class="stat-label">free designs</span></div>
     <div class="stat"><span class="stat-num">{len(diffs)}</span><span class="stat-label">difficulty levels</span></div>
-    <div class="stat"><span class="stat-num">{len(STEP_VISUAL) * 4}</span><span class="stat-label">step-by-step pictures</span></div>
+    <div class="stat"><span class="stat-num">{len(ALL)}</span><span class="stat-label">step-by-step guides</span></div>
     <div class="stat"><span class="stat-num">0</span><span class="stat-label">sign-ups, ever</span></div>
   </div>
   <div class="hero-panel">
@@ -202,10 +199,21 @@ def home():
 {card(dotd)}
   </div>
 </section>
+<section class="doors">
+  <p class="eyebrow">Start where you are</p>
+  <h2>Pick your level — easiest first</h2>
+  <p class="lede">New to mehndi? Start with the easiest door: real designs a beginner can genuinely copy, most in under 20 minutes.</p>
+  <div class="door-grid">
+    <a class="door" href="/easiest/"><strong>Easiest first →</strong><span>{sum(1 for d in ALL if d['difficulty'] in ('Very simple', 'Simple'))} very simple &amp; simple designs</span></a>
+    <a class="door" href="/designs/#level-medium"><strong>Medium</strong><span>{sum(1 for d in ALL if d['difficulty'] == 'Medium')} designs — a relaxed weekend level</span></a>
+    <a class="door" href="/designs/#level-detailed"><strong>Detailed</strong><span>{sum(1 for d in ALL if d['difficulty'] == 'Detailed')} designs — fine fill work</span></a>
+    <a class="door" href="/bridal/"><strong>Bridal &amp; full sets</strong><span>{sum(1 for d in ALL if d['difficulty'] == 'Bridal')} full bridal designs</span></a>
+  </div>
+</section>
 <section class="trending band band-tint">
   <p class="eyebrow">Studio picks</p>
-  <h2>Trending this week — our editors' picks</h2>
-  <p class="lede">Hand-picked by the studio from the newest additions and all-time favourites. Chosen by us, not by a counter.</p>
+  <h2>Our editors' picks — the most beautiful</h2>
+  <p class="lede">The highest-rated photographs from our curation pass — the cleanest application and the best photography in the collection. Chosen by us, not by a counter.</p>
   <div class="grid">
 {chr(10).join(card(d) for d in picks)}
   </div>
@@ -238,17 +246,30 @@ def home():
   <div><h2>Eid Collection</h2><p>Chaand (moon) designs, quick Eid-morning flowers and full festive palms, ready for Chaand Raat.</p><a class="btn" href="/eid/">See Eid designs →</a></div>
   </div>
 </section>
+<section class="cat-tiles">
+  <p class="eyebrow">Browse by style &amp; placement</p>
+  <h2>Find your kind of design</h2>
+  <div class="tile-row">
+    <a href="/arabic/">Arabic designs · {sum(1 for d in ALL if d['style'] == 'Arabic')}</a>
+    <a href="/mandala/">Mandala designs · {sum(1 for d in ALL if d['style'] == 'Mandala')}</a>
+    <a href="/back-hand/">Back-hand designs · {sum(1 for d in ALL if d['placement'] == 'Back hand')}</a>
+    <a href="/front-hand/">Front-hand designs · {sum(1 for d in ALL if d['placement'] == 'Front hand')}</a>
+    <a href="/feet/">Feet designs · {sum(1 for d in ALL if d['placement'] == 'Feet')}</a>
+    <a href="/kids/">Simple for kids · {sum(1 for d in ALL if 'Kids' in d['occasions'])}</a>
+    <a href="/credits/">Photo credits</a>
+  </div>
+</section>
 <section class="closing band">
   <p class="eyebrow eyebrow-light">Mehndi Studio</p>
   <h2>Find a mehndi design you love — and learn to draw it yourself.</h2>
   <p class="closing-lede">Browse the full gallery, save favourites to <a href="/collection/">My Collection</a> on this device, or <a href="/bridal/#planner">plan a complete bridal set</a> in under a minute.</p>
   <p class="closing-cta"><a class="btn btn-light" href="#gallery">Browse all {len(ALL)} designs</a> <a class="btn btn-outline-light" href="/maker/">Design your own</a></p>
-  <p class="fine">Every picture on this site is an original illustration, not a photograph — your own hand-drawn result will have its own character, and that's the charm. Free, no sign-up, nothing to buy.</p>
+  <p class="fine">Every picture on this site is a real photograph of real henna, credited to its photographer on our <a href="/credits/">credits page</a> — and every design is halal: patterns and flowers only. Free, no sign-up, nothing to buy.</p>
 </section>
 </main>
 """ + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + COLL_JS + footer()
-    write("index.html", head(f"Mehndi Studio — {len(ALL)} Free Mehndi & Henna Designs with Step-by-Step Guides",
-          f"Browse {len(ALL)} free mehndi designs with difficulty, time and occasion for each — very simple beginner designs, Eid favourites and full bridal sets, every one with a step-by-step drawing guide.",
+    write("index.html", head(f"Mehndi Studio — {len(ALL)} Real Mehndi Design Photos with Step-by-Step Guides",
+          f"Browse {len(ALL)} real mehndi design photographs — halal designs only (flowers, paisleys, mandalas, patterns), easiest first, with difficulty, time and a step-by-step guide to copy each one.",
           "/", extra_ld=ld) + body)
 
 # ================= DESIGN PAGES =================
@@ -261,17 +282,16 @@ def design_page(d):
         {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": d["name"],
          "item": f"{BASE}/designs/{d['slug']}/"}]}
-    img_ld = {"@type": "ImageObject", "contentUrl": f"{BASE}/assets/img/{d['slug']}.jpg",
-              "caption": f"{d['name']} mehndi design — original illustration"}
+    img_ld = {"@type": "ImageObject", "contentUrl": f"{BASE}/assets/img/photos/{d['slug']}.jpg",
+              "caption": f"{d['name']} mehndi design — real photograph of henna on the {d['placement'].lower()}",
+              "creditText": f"Photo by {d['photo_author']}, {d['photo_license']}",
+              "creator": {"@type": "Person", "name": d["photo_author"]},
+              "license": d["photo_license_url"] or None,
+              "acquireLicensePage": d["photo_page"]}
     ld = {"@context": "https://schema.org", "@graph": [steps_ld, crumbs, img_ld]}
     rel = [x for x in ALL if x is not d and (x["style"] == d["style"] or x["difficulty"] == d["difficulty"])][:3]
     def step_li(i, s):
-        img = ""
-        if d["slug"] in STEP_VISUAL and os.path.exists(
-                os.path.join(ROOT, "assets", "img", "steps", f"{d['slug']}-step{i + 1}.jpg")):
-            img = (f'<img class="step-img" src="/assets/img/steps/{d["slug"]}-step{i + 1}.jpg" '
-                   f'alt="{esc(d["name"])} — step {i + 1} in progress, illustration" loading="lazy" width="300" height="400">')
-        return f"<li>{esc(s)}{img}</li>"
+        return f"<li>{esc(s)}</li>"
     steps_html = "\n".join(step_li(i, s) for i, s in enumerate(d["steps"]))
     occ_links = " · ".join(d["occasions"])
     body = HEADER + AD_TOP + f"""
@@ -285,8 +305,8 @@ def design_page(d):
   </section>
   <div class="design-main">
     <figure class="design-fig">
-      <img src="/assets/img/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — illustration" width="600" height="800">
-      <figcaption>Original illustration created for Mehndi Studio — your result will vary with your cone and hand, and that's the charm.</figcaption>
+      <img src="/assets/img/photos/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" width="{d['img_w']}" height="{d['img_h']}">
+      <figcaption>Real photograph by {esc(d['photo_author'])} ({esc(d['photo_license'])}) via {esc(d['photo_src'])} — <a href="{esc(d['photo_page'])}" target="_blank" rel="noopener">original photo page</a>. Your own result will vary with your cone and hand, and that's the charm.</figcaption>
     </figure>
     <div class="design-side">
       <table class="facts-table">
@@ -295,10 +315,13 @@ def design_page(d):
         <tr><th>Best for</th><td>{esc(occ_links)}</td></tr>
         <tr><th>Style</th><td>{esc(d['style'])}</td></tr>
         <tr><th>Placement</th><td>{esc(d['placement'])}</td></tr>
+        <tr><th>Photograph</th><td>Real photo · {esc(d['photo_src'])}</td></tr>
       </table>
-      <p class="dl-row"><a class="btn" href="/assets/img/{d['slug']}.jpg" download>{ICON_DL} Download printable sheet</a> <button class="btn ghost" onclick="window.print()">{ICON_PRINT} Print</button> <button class="btn ghost save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
-      <p class="pin-note">Saving to Pinterest? The tall image above is pin-ready — pin it straight from this page. Saving here? My Collection lives on this device only — no account, nothing uploaded.</p>
-      <h2>How to draw it</h2>
+      <h2>Elements in this design</h2>
+      <p class="elem-chips">{' '.join(f'<span class="chip">{esc(e.replace("-", " "))}</span>' for e in d['elements'])}</p>
+      <p class="dl-row"><a class="btn" href="/assets/img/photos/{d['slug']}.jpg" download>{ICON_DL} Download the photo</a> <button class="btn ghost" onclick="window.print()">{ICON_PRINT} Print</button> <button class="btn ghost save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
+      <p class="pin-note">Saving to Pinterest? Pin the photo straight from this page. Saving here? My Collection lives on this device only — no account, nothing uploaded.</p>
+      <h2>How to copy this design</h2>
       <ol class="steps">{steps_html}</ol>
       <p class="tip"><strong>Artist's tip:</strong> {esc(d['tip'])}</p>
 {AD_AFTER_STEPS}    </div>
@@ -311,8 +334,8 @@ def design_page(d):
 """ + AD_BOTTOM + COLL_JS + footer()
     write(f"designs/{d['slug']}/index.html",
           head(f"{d['name']} Mehndi Design — {d['difficulty']}, {d['minutes']} min | Mehndi Studio",
-               f"{d['name']}: a {d['difficulty'].lower()} {d['style'].lower()} mehndi design for {occ_links.lower()}, about {d['minutes']} minutes, with a step-by-step drawing guide and printable sheet.",
-               f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/{d['slug']}.jpg", extra_ld=ld) + body)
+               f"{d['name']}: a {d['difficulty'].lower()} {d['style'].lower()} mehndi design (real photo) for {occ_links.lower()}, about {d['minutes']} minutes, with the design's elements and a step-by-step guide to copy it.",
+               f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/photos/{d['slug']}.jpg", extra_ld=ld) + body)
 
 # ================= COLLECTION PAGES =================
 def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="", extra_scripts="", eyebrow="Collection"):
@@ -355,28 +378,15 @@ def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="
     write(f"{slugpath}/index.html", head(title, desc, "/" + slugpath + "/", extra_ld=ld_items) + body)
 
 def beginner():
-    order = ["tiny-finger-vines", "single-mandala-palm", "dot-petal-wrist-band",
-             "one-flower-back-hand", "simple-paisley-palm"]
-    by = {d["slug"]: d for d in ALL}
-    designs = [by[s] for s in order]
+    easy = sorted((d for d in ALL if COMPLEXITY[d["difficulty"]] <= 2),
+                  key=lambda d: (COMPLEXITY[d["difficulty"]], d["minutes"]))
+    designs = easy[:5]
     steps_html = "".join(
         f'<li><a href="/designs/{d["slug"]}/"><strong>Lesson {i+1}: {esc(d["name"])}</strong></a> — {esc(d["difficulty"])}, about {d["minutes"]} minutes. {esc(d["blurb"])}</li>'
         for i, d in enumerate(designs))
-    def step_strip(d):
-        figs = ""
-        for n in range(1, 5):
-            if os.path.exists(os.path.join(ROOT, "assets", "img", "steps", f"{d['slug']}-step{n}.jpg")):
-                figs += (f'<figure><img src="/assets/img/steps/{d["slug"]}-step{n}.jpg" '
-                         f'alt="{esc(d["name"])} — step {n} in progress, illustration" loading="lazy" width="300" height="400">'
-                         f'<figcaption>Step {n}</figcaption></figure>')
-        if not figs:
-            return ""
-        return (f'<h3><a href="/designs/{d["slug"]}/">{esc(d["name"])}</a> — watch it grow</h3>'
-                f'<div class="step-imgs">{figs}</div>')
-    strips_html = "".join(step_strip(d) for d in designs)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "ItemList", "name": "Beginner Corner — your first five mehndi designs",
-         "numberOfItems": 5,
+         "numberOfItems": len(designs),
          "itemListElement": [{"@type": "ListItem", "position": i + 1,
                               "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
                              for i, d in enumerate(designs)]},
@@ -388,13 +398,28 @@ def beginner():
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Beginner Corner</span></nav>
 <p class="eyebrow">Learn · Start here</p>
-<h1>Beginner Corner — your first five designs</h1>
-<p class="lede">Never held a henna cone? Learn in this order. Each design teaches one new skill, and by Lesson 5 you will be drawing the paisley that sits inside almost every traditional design. All five together take under an hour of practice.</p>
+<h1>Beginner Corner — learn mehndi with the easiest real designs</h1>
+<p class="lede">Never held a henna cone? Learn in this order. These five lessons are the simplest real designs in our photo collection — fewest elements first, judged copyable by a beginner — and each one teaches a skill the next one uses.</p>
 </section>
+<section class="howto">
+<h2>How to use this site</h2>
+<ol class="steps">
+<li><strong>Find</strong> a design you love: start with the <a href="/easiest/">easiest designs</a>, or filter the <a href="/#gallery">gallery</a> by difficulty, occasion, style, placement and time.</li>
+<li><strong>Copy</strong> it: open the design and follow its "How to copy this design" steps — they break the photo down element by element, in drawing order.</li>
+<li><strong>Save</strong> favourites with the ♡ button into <a href="/collection/">My Collection</a> (stored on this device only), <strong>download</strong> the photo to study it up close, or <strong>print</strong> the design page to trace over.</li>
+</ol>
+<h2>How to apply mehndi, step by step</h2>
+<ol class="steps">
+<li><strong>Set up:</strong> wash and dry the skin (no lotion — it blocks the stain), put a tissue under your hand, and snip the tiniest tip off the cone. A smaller hole means finer, steadier lines.</li>
+<li><strong>Hold the cone</strong> like a pen, close to the tip, and squeeze from the top of the cone — never from the middle. Rest both elbows on the table; a floating arm is a wobbly line.</li>
+<li><strong>Basic strokes first:</strong> practise on paper — straight lines, dots, teardrops (press, then lift while moving), small spirals, and leaf shapes (a teardrop with a centre line). Five minutes of paper practice shows in the real design.</li>
+<li><strong>Draw the main motif</strong> in the centre of the palm or hand first, then add the supporting elements around it, then the fill (dots and tiny lines) last — exactly the order on every design page here.</li>
+<li><strong>Let it dry</strong> flat for at least 30 minutes without touching anything, then leave the paste on 2 hours or more (overnight for the deepest colour). Scrape it off — never wash it off — and keep water away for the first 12 hours.</li>
+</ol>
+<p>Full aftercare and stain-darkening tips live on the <a href="/about/">About &amp; Aftercare</a> page.</p>
+</section>
+<h2>Your first five designs, in learning order</h2>
 <ol class="lessons">{steps_html}</ol>
-<section class="step-visuals"><h2>See every step — in pictures</h2>
-<p>Each lesson builds in four strokes. These pictures show the same design growing step by step, so you can copy exactly what each stage should look like before you move on.</p>
-{strips_html}</section>
 <section class="faq"><h2>Before you start</h2>
 <h3>What do I need?</h3><p>One henna cone (natural, brown henna — see the safety note on our <a href="/about/">About &amp; Aftercare</a> page), a tissue, and a steady table. Nothing else.</p>
 <h3>How long does the colour last?</h3><p>Natural henna stains for 1–3 weeks depending on where it is (palms last longest) and how long the paste stayed on. Leave paste on at least 2 hours; overnight gives the deepest colour.</p>
@@ -403,8 +428,8 @@ def beginner():
 </main>
 """ + AD_BOTTOM + COLL_JS + footer()
     write("beginner/index.html",
-          head("Beginner Corner — Learn Mehndi in 5 Simple Designs | Mehndi Studio",
-               "New to henna? Learn mehndi step by step with five very simple designs in the right order — finger vines, mandala palm, wrist band, first flower and the classic paisley.",
+          head("Beginner Corner — Learn Mehndi with the Easiest Real Designs | Mehndi Studio",
+               "New to henna? How to use Mehndi Studio, how to apply mehndi step by step (cone handling, basic strokes), and the five easiest real designs to learn with, in order.",
                "/beginner/", extra_ld=ld) + body)
 
 def designs_index():
@@ -415,7 +440,7 @@ def designs_index():
     secs = ""
     for g in order:
         items = "".join(f'<li><a href="/designs/{d["slug"]}/">{esc(d["name"])}</a> — {d["minutes"]} min · {esc(d["style"])} · {esc(d["placement"])}</li>' for d in groups[g])
-        secs += f'<h2>{esc(g)} designs</h2><ul class="plain-list">{items}</ul>'
+        secs += f'<h2 id="level-{g.lower().replace(" ", "-")}">{esc(g)} designs</h2><ul class="plain-list">{items}</ul>'
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "All mehndi designs",
           "numberOfItems": len(ALL),
           "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -467,7 +492,10 @@ def about():
 </ol>
 <h2>Safety, plainly</h2>
 {faq_html}
-<p>All artwork on this site is original illustration made for Mehndi Studio — designs are shown as illustrations, not photographs, so your own result will have its own character.</p>
+<h2>How we choose every design (our standards)</h2>
+<p><strong>Real photographs only.</strong> Every design on Mehndi Studio is a real photograph of real henna on real skin, sourced from Wikimedia Commons and Openverse under free licences (CC0, public domain, CC BY or CC BY-SA). There are no illustrations and no AI-generated images in the gallery. Every photograph is credited to its photographer — see the <a href="/credits/">Photo Credits</a> page.</p>
+<p><strong>Halal designs only.</strong> We keep the classic halal mehndi vocabulary: flowers, leaves and vines, paisleys, mandalas, geometric patterns, jewellery-style chains, dots and lines, crescents and stars. Designs that depict animate beings are excluded — no faces or portraits, no human figures, no animals, birds or fish, and no deity imagery. Borderline motifs are resolved conservatively: a peacock drawn as a pure feather-eye pattern is kept; anything that reads as a creature is left out.</p>
+<p><strong>Beautiful, or it doesn't ship.</strong> A real, halal design still has to earn its place: clean, skilled application and clear photography. Sloppy, stained or poorly photographed designs are rejected in our curation pass, and the first screen of the gallery shows only the highest-rated photographs.</p>
 </main>
 """ + AD_BOTTOM + COLL_JS + footer()
     write("about/index.html",
@@ -517,7 +545,8 @@ PLAN_GROUPS = [("hands-front", "Hands — front (palms)", "Front hand"),
                ("both-hands", "Both hands — one matching set", "Both hands"),
                ("arms", "Arms & forearms", "Forearm"),
                ("feet", "Feet & ankles", "Feet"),
-               ("legs", "Legs", "Legs")]
+               ("legs", "Legs", "Legs"),
+               ("full-arm", "Full arms — sleeves to the elbow", "Full arm")]
 
 def planner_html():
     bridal = [d for d in ALL if d["difficulty"] == "Bridal"]
@@ -609,7 +638,7 @@ def maker_page():
 <p class="eyebrow">Studio tool</p>
 <h1>Mandala Maker — design your own mehndi</h1>
 <p class="lede">Draw on one wedge of the circle and your strokes mirror live into every segment — a full mandala from a few strokes. Pick your symmetry, ink and background (paper, skin tones, or a hand outline to draw over), then download your design as a PNG or save it into <a href="/collection/">My Collection</a> as your own design.</p>
-<p class="lede honest-note">Honest note: the gallery pictures are illustrations made by the studio — but everything you make here is drawn by you. Your saved designs are your own drawings, they are labelled "your design" in My Collection, counted separately from the gallery, and stored only on this device. Nothing is uploaded.</p>
+<p class="lede honest-note">Honest note: the gallery is all real photographs — but everything you make here is drawn by you. Your saved designs are your own drawings, they are labelled "your design" in My Collection, counted separately from the gallery, and stored only on this device. Nothing is uploaded.</p>
 </section>
 <div class="maker-layout">
   <div class="maker-panel">
@@ -652,17 +681,48 @@ def maker_page():
                "Draw your own mehndi mandala with live mirror symmetry (4, 6, 8 or 12 segments), henna-brown inks on paper, skin-tone or hand-outline backgrounds. Download as PNG or save it as your design in My Collection.",
                "/maker/", extra_ld=ld) + body)
 
+def credits_page():
+    rows = "".join(
+        f'<li class="credit-row"><a href="/designs/{d["slug"]}/"><img src="/assets/img/photos/{d["slug"]}.jpg" alt="" loading="lazy" width="60" height="75"></a>'
+        f'<span><a href="/designs/{d["slug"]}/">{esc(d["name"])}</a> — photo by {esc(d["photo_author"])}, '
+        f'<a href="{esc(d["photo_license_url"])}" target="_blank" rel="noopener">{esc(d["photo_license"])}</a>, '
+        f'via {esc(d["photo_src"])} (<a href="{esc(d["photo_page"])}" target="_blank" rel="noopener">original</a>)</span></li>'
+        for d in ALL)
+    body = HEADER + AD_TOP + f"""
+<main>
+<section class="page-hero band">
+<nav class="crumbs"><a href="/">Gallery</a> › <span>Photo Credits</span></nav>
+<p class="eyebrow">Credits &amp; licences</p>
+<h1>Photo credits — every photograph, credited</h1>
+<p class="lede">All {len(ALL)} designs on Mehndi Studio are real photographs shared by their photographers under free licences (CC0, public domain, CC BY or CC BY-SA) via Wikimedia Commons and Openverse. Each photograph is listed here with its author, licence and original page, and the same credit appears on every design page.</p>
+</section>
+<ul class="credit-list">{rows}</ul>
+</main>
+""" + AD_BOTTOM + COLL_JS + footer()
+    write("credits/index.html",
+          head("Photo Credits & Licences | Mehndi Studio",
+               "Every Mehndi Studio photograph credited: author, licence and original source page for all real mehndi photos, from Wikimedia Commons and Openverse.",
+               "/credits/") + body)
+
 def sitemap():
     urls = [("/", "weekly", "1.0"), ("/designs/", "weekly", "0.8"),
             ("/maker/", "monthly", "0.8"),
             ("/collection/", "monthly", "0.6"),
             ("/beginner/", "monthly", "0.8"), ("/bridal/", "monthly", "0.8"),
             ("/eid/", "monthly", "0.8"), ("/about/", "monthly", "0.6"),
+            ("/easiest/", "monthly", "0.8"), ("/arabic/", "monthly", "0.7"),
+            ("/mandala/", "monthly", "0.7"), ("/back-hand/", "monthly", "0.7"),
+            ("/front-hand/", "monthly", "0.7"), ("/feet/", "monthly", "0.7"),
+            ("/kids/", "monthly", "0.7"), ("/credits/", "monthly", "0.4"),
             ("/privacy/", "yearly", "0.3")]
-    urls += [(f"/designs/{d['slug']}/", "monthly", "0.7") for d in ALL]
     items = "\n".join(f'  <url><loc>{BASE}{u}</loc><changefreq>{c}</changefreq><priority>{p}</priority></url>'
                       for u, c, p in urls)
-    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n')
+    for d in ALL:
+        lic = f"<image:license>{esc(d['photo_license_url'])}</image:license>" if d["photo_license_url"] else ""
+        items += (f'\n  <url><loc>{BASE}/designs/{d["slug"]}/</loc><changefreq>monthly</changefreq><priority>0.7</priority>'
+                  f'<image:image><image:loc>{BASE}/assets/img/photos/{d["slug"]}.jpg</image:loc>'
+                  f'<image:title>{esc(d["name"])} mehndi design — real photo</image:title>{lic}</image:image></url>')
+    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{items}\n</urlset>\n')
 
 def main():
     # IndexNow key file (kept stable across rebuilds)
@@ -683,7 +743,7 @@ def main():
     collection("bridal", "Bridal Mehndi Collection — Full-Hand & Modern Bridal Designs | Mehndi Studio",
                "Bridal mehndi designs: classic full-hand sets front and back, arms to the elbow, bridal feet, and a modern minimal bridal — each with time, steps and printable sheet.",
                "Bridal Mehndi Collection",
-               "The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — plus a modern minimal design for brides who want less. Every design lists its real drawing time, so you can plan the day honestly.",
+               "The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — every one a real photograph. Every design lists its real drawing time, so you can plan the day honestly.",
                bridal,
                extra_html=planner_html(),
                eyebrow="Bridal collection",
@@ -696,13 +756,50 @@ def main():
     collection("eid", "Eid Mehndi Designs — Chaand, Quick & Festive Henna | Mehndi Studio",
                "Eid mehndi designs from 5-minute chaand (moon) motifs to full festive palms — every design with difficulty, time and a step-by-step guide.",
                "Eid Mehndi Designs",
-               "For Chaand Raat and Eid morning: the crescent-moon chaand, quick flowers you can draw in minutes, and full festive palms for when there is time to celebrate properly.",
+               "For Chaand Raat and Eid morning: quick designs you can draw in minutes, crescent-moon motifs, and full festive palms for when there is time to celebrate properly — all real photographs.",
                eid,
                eyebrow="Eid collection",
                faq=[("What is the most traditional Eid design?",
-                     "The chaand — a crescent moon, often with a star — drawn for Chaand Raat, the night the Eid moon is sighted. Our Moon & Stars design takes about 8 minutes."),
-                    ("I only have 10 minutes on Eid morning. What should I pick?",
-                     "One-Flower Back Hand or the Simple Mandala Back Hand: both look complete in about 10–15 minutes.")])
+                     "The chaand — a crescent moon, often with a star — drawn for Chaand Raat, the night the Eid moon is sighted. Look for the designs with moon and star elements in this collection."),
+                    ("I only have a few minutes on Eid morning. What should I pick?",
+                     "Start with the simplest designs in this collection — the very simple ones take about 5–15 minutes and still look complete. The Easiest collection gathers all of them in one place.")])
+    easiest = [d for d in ALL if d["difficulty"] in ("Very simple", "Simple")]
+    collection("easiest", "Easiest Mehndi Designs — Simple Real Photos to Copy | Mehndi Studio",
+               "The easiest mehndi designs: very simple and simple real photographs a beginner can copy, most in under 20 minutes, each with elements and step-by-step copy guides.",
+               "Easiest Mehndi Designs",
+               "Start here: the simplest real designs in the collection — few bold elements, lots of bare skin, most finished in under 20 minutes. Every one was judged copyable by a beginner in our curation pass: simplest lines and fewest elements first.",
+               easiest, eyebrow="Easiest first")
+    collection("arabic", "Arabic Mehndi Designs — Real Photos | Mehndi Studio",
+               "Arabic mehndi designs in real photographs: bold flowing vines, leaves and flowers with open space, each with difficulty, time and a step-by-step copy guide.",
+               "Arabic Mehndi Designs",
+               "Arabic style: bold, flowing trails of vines, leaves and flowers with plenty of open skin — the most forgiving style to copy, and one of the fastest to draw.",
+               [d for d in ALL if d["style"] == "Arabic"], eyebrow="Style collection")
+    collection("mandala", "Mandala Mehndi Designs — Real Photos | Mehndi Studio",
+               "Mandala mehndi designs in real photographs: centred circles of petals, dots and rings for palms and hands, each with a step-by-step copy guide.",
+               "Mandala Mehndi Designs",
+               "The mandala shelf: one strong centre — a ring of petals, dots and circles — built outwards. Perfect symmetry practice, and the Mandala Maker can help you sketch your own first.",
+               [d for d in ALL if d["style"] == "Mandala"], eyebrow="Style collection")
+    collection("back-hand", "Back Hand Mehndi Designs — Real Photos | Mehndi Studio",
+               "Back-of-hand mehndi designs in real photographs, from 5-minute vines to full bridal backs, each with difficulty, time and a step-by-step copy guide.",
+               "Back Hand Mehndi Designs",
+               "Designs for the back of the hand — the most-photographed view in mehndi: trailing vines, centred mandalas, bracelet bands and full bridal coverage.",
+               [d for d in ALL if d["placement"] == "Back hand"], eyebrow="Placement collection")
+    collection("front-hand", "Front Hand (Palm) Mehndi Designs — Real Photos | Mehndi Studio",
+               "Front hand and palm mehndi designs in real photographs: centred palms, full coverage and simple first designs, each with a step-by-step copy guide.",
+               "Front Hand Mehndi Designs",
+               "Designs for the palm side: the deepest-staining skin on the hand, home of the classic centred palm design and full bridal fronts.",
+               [d for d in ALL if d["placement"] == "Front hand"], eyebrow="Placement collection")
+    collection("feet", "Feet Mehndi Designs — Real Photos | Mehndi Studio",
+               "Mehndi designs for feet and ankles in real photographs: anklets, toe designs and full bridal feet, each with difficulty, time and a step-by-step copy guide.",
+               "Feet Mehndi Designs",
+               "For feet and ankles: anklet chains, toe rings of dots, and full bridal feet — the finishing touch of a complete set.",
+               [d for d in ALL if d["placement"] == "Feet"], eyebrow="Placement collection")
+    collection("kids", "Simple Mehndi Designs for Kids — Real Photos | Mehndi Studio",
+               "Simple mehndi designs for kids: the easiest real photographs — small flowers, dots and vines a child can sit still for, each with a step-by-step copy guide.",
+               "Simple Mehndi for Kids",
+               "The smallest, quickest designs in the collection — little flowers, dot trails and simple vines that take minutes, chosen for short attention spans and small hands. Natural henna only, and always patch-test first (see About & Aftercare).",
+               [d for d in ALL if "Kids" in d["occasions"]], eyebrow="Kids collection")
+    credits_page()
     my_collection_page()
     maker_page()
     about()

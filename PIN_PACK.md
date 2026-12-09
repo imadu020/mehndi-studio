@@ -1,636 +1,2121 @@
-# Mehndi Studio — Pinterest Pack (prepared 7 Dec 2026)
-
-Status: COMPLETE — covers all 102 designs (40 original + 62 added in the
-7 Dec 2026 perfection pass, entries generated from the same template).
-
-Format per design: **Pin title** (keyword-first, ≤100 chars) · Board ·
-Description (2–3 lines, ends with the site line) · Alt text.
-Every pin links to the design's own page on mehndi-studio-bh9.pages.dev and uses
-that page's tall 600×800 illustration.
-
----
-
-## Very simple
-
-### Single Mandala Palm
-- **Pin title:** Simple Mandala Mehndi Design for Palm — Easy 10-Minute Henna for Beginners
-- **Board:** Simple Mehndi Designs
-- **Description:** One round mandala in the centre of the palm with a dot on every fingertip. Very simple, about 10 minutes, perfect first design for Daily wear and parties. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of a single round mandala mehndi design in the centre of an open palm with dots on the fingertips.
-
-### Tiny Finger Vines
-- **Pin title:** Minimal Finger Mehndi Design — Tiny Leaf Vines in 5 Minutes
-- **Board:** Finger Mehndi Designs
-- **Description:** A thin vine with tiny leaves along two fingers and bare skin everywhere else. Very simple modern minimal henna, about 5 minutes — the fastest elegant look for daily wear and parties. Full steps at Mehndi Studio.
-- **Alt text:** Illustration of a delicate vine with small leaves drawn along two fingers in dark henna.
-
-### Dot & Petal Wrist Band
-- **Pin title:** Easy Wrist Band Mehndi Design — Dots & Petals Bracelet Henna (8 Minutes)
-- **Board:** Simple Mehndi Designs
-- **Description:** A bracelet made of dots and petals that sits on the wrist and pairs beautifully with bangles. Very simple, about 8 minutes, for parties and daily wear. Step-by-step guide at Mehndi Studio.
-- **Alt text:** Illustration of a wrist band mehndi design made of a row of dots, petals and dots around the wrist.
-
-### One-Flower Back Hand
-- **Pin title:** One Flower Mehndi Design for Back Hand — Easy Eid Henna (10 Minutes)
-- **Board:** Eid Mehndi Designs
-- **Description:** One bold five-petal flower on the back of the hand with a few dots. Very simple, about 10 minutes — a favourite for Eid mornings and last-minute party plans. Draw it step by step at Mehndi Studio.
-- **Alt text:** Illustration of a single large five-petal flower mehndi design centred on the back of a hand.
-
-### Simple Paisley Palm
-- **Pin title:** Simple Paisley Mehndi Design for Palm — Traditional Mango Motif, Easy
-- **Board:** Simple Mehndi Designs
-- **Description:** One big paisley in the palm with a dotted outline — the motif behind almost every traditional design, in its simplest form. Very simple, about 12 minutes, for Eid and festivals. Full guide at Mehndi Studio.
-- **Alt text:** Illustration of a large paisley (mango) motif with a dotted inner outline filling an open palm.
-
-### Heart & Dots
-- **Pin title:** Cute Heart Mehndi Design for Girls — Easy 5-Minute Back Hand Henna
-- **Board:** Kids & Party Mehndi
-- **Description:** A small heart outline ringed with dots. Very simple, about 5 minutes — sweet for parties and a great first design for younger girls. Step-by-step at Mehndi Studio.
-- **Alt text:** Illustration of a small double-outlined heart surrounded by a ring of dots on the back of a hand.
-
-### Small Butterfly
-- **Pin title:** Butterfly Mehndi Design for Kids — Simple 8-Minute Henna for Small Hands
-- **Board:** Kids & Party Mehndi
-- **Description:** A simple butterfly with dotted antenna trails, made for small hands. Very simple, about 8 minutes, for kids and parties — children can even help with the dots. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a simple butterfly mehndi design with loop wings and curly dotted antennae on the back of a child's hand.
-
-### Moon & Stars (Chaand)
-- **Pin title:** Chaand Mehndi Design for Eid — Crescent Moon & Stars Henna (8 Minutes)
-- **Board:** Eid Mehndi Designs
-- **Description:** A crescent moon with little stars — the Chaand Raat favourite. Very simple Arabic-style back-hand design, about 8 minutes, made for Eid. Step-by-step guide at Mehndi Studio.
-- **Alt text:** Illustration of a crescent moon and small stars mehndi design on the back of a hand.
-
-### Kids' Star Sprinkle
-- **Pin title:** Kids' Star Sprinkle Mehndi Design — Modern minimal Back hand Henna (Very simple, 3 Min)
-- **Board:** Kids & Party Mehndi
-- **Description:** One friendly star with tiny dots sprinkled around it. Very simple, about 3 minutes, for kids, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Kids' Star Sprinkle mehndi design (modern minimal style) on the back hand.
-
-### Kids' Smiley Sun
-- **Pin title:** Kids' Smiley Sun Mehndi Design — Modern minimal Back hand Henna (Very simple, 3 Min)
-- **Board:** Kids & Party Mehndi
-- **Description:** A round smiling sun with triangle rays. Very simple, about 3 minutes, for kids. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Kids' Smiley Sun mehndi design (modern minimal style) on the back hand.
-
-### Kids' Tiny Heart Trail
-- **Pin title:** Kids' Tiny Heart Trail Mehndi Design — Modern minimal Fingers Henna (Very simple, 4 Min)
-- **Board:** Kids & Party Mehndi
-- **Description:** A trail of tiny hearts climbing up one finger, getting smaller as they go. Very simple, about 4 minutes, for kids, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Kids' Tiny Heart Trail mehndi design (modern minimal style) on the fingers.
-
-### Kids' Dot Flower
-- **Pin title:** Kids' Dot Flower Mehndi Design — Floral Front hand Henna (Very simple, 3 Min)
-- **Board:** Kids & Party Mehndi
-- **Description:** A flower made of nothing but dots — no lines to wobble, so it cannot go wrong. Very simple, about 3 minutes, for kids. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Kids' Dot Flower mehndi design (floral style) on the front hand.
-
-### Single Gol Tikki
-- **Pin title:** Single Gol Tikki Mehndi Design — Traditional Front hand Henna (Very simple, 6 Min)
-- **Board:** Eid Mehndi Designs
-- **Description:** The classic gol tikki: one round scalloped medallion in the palm. Very simple, about 6 minutes, for daily, eid. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Single Gol Tikki mehndi design (traditional style) on the front hand.
-
-### Teej Leaf Sprig
-- **Pin title:** Teej Leaf Sprig Mehndi Design — Floral Back hand Henna (Very simple, 7 Min)
-- **Board:** Karva Chauth & Teej Mehndi
-- **Description:** A small leafy sprig for Teej, the green monsoon festival of swings and new leaves. Very simple, about 7 minutes, for teej, festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Teej Leaf Sprig mehndi design (floral style) on the back hand.
-
-## Simple
-
-### Arabic Vine Trail
-- **Pin title:** Arabic Mehndi Design — Diagonal Vine Trail for Back Hand (Simple, 15 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** The famous Arabic diagonal: a bold vine flowing from the wrist corner to the middle finger with bare skin doing half the work. Simple, about 15 minutes, for Eid and parties. Full steps at Mehndi Studio.
-- **Alt text:** Illustration of a bold diagonal vine with large leaves flowing across the back of a hand to the middle finger.
-
-### Floral Bracelet Band
-- **Pin title:** Floral Bracelet Mehndi Design — Henna Jewellery for the Wrist
-- **Board:** Simple Mehndi Designs
-- **Description:** A bracelet of connected flowers and leaves around the wrist with one hanging drop — jewellery drawn in henna. Simple, about 12 minutes, for parties and weddings. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a floral bracelet band mehndi design with a hanging teardrop motif at the wrist.
-
-### Peacock Feather Accent
-- **Pin title:** Peacock Feather Mehndi Design — Elegant Single Motif for Diwali
-- **Board:** Festival Mehndi Designs
-- **Description:** One elegant peacock feather in the centre of the hand — a Diwali favourite that looks far harder than it is. Simple, about 15 minutes. Step-by-step at Mehndi Studio.
-- **Alt text:** Illustration of a single peacock feather eye motif with fine fanning strands on the back of a hand.
-
-### Leafy Chain Fingers
-- **Pin title:** Finger Chain Mehndi Design — Delicate Leaf Chain Across the Knuckles
-- **Board:** Finger Mehndi Designs
-- **Description:** A delicate chain of leaves linking the bases of all four fingers. Simple modern minimal henna, about 10 minutes, perfect with rings for daily wear and parties. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a curved leafy chain mehndi design linking the bases of four fingers.
-
-### Rose Cluster Back Hand
-- **Pin title:** Rose Mehndi Design for Back Hand — Three Roses, Simple & Romantic
-- **Board:** Wedding Guest Mehndi
-- **Description:** Three roses with leaves in the centre of the hand. Simple, forgiving to draw, about 18 minutes — right for weddings and parties. Full steps at Mehndi Studio.
-- **Alt text:** Illustration of a cluster of three roses with leaves in the centre of the back of a hand.
-
-### Toe Rings & Anklet Feet
-- **Pin title:** Feet Mehndi Design — Toe Rings & Anklet Henna for Beginners
-- **Board:** Feet Mehndi Designs
-- **Description:** Small floral dots on the toes and a fine anklet band around each ankle — the gentle introduction to feet mehndi. Simple, about 15 minutes, for weddings and Eid. Guide at Mehndi Studio.
-- **Alt text:** Illustration of feet with small toe flower motifs and a fine double-line anklet mehndi design.
-
-### Simple Mandala Back Hand
-- **Pin title:** Simple Mandala Mehndi Design for Back Hand — Eid & Diwali Henna
-- **Board:** Simple Mehndi Designs
-- **Description:** A neat mandala on the back of the hand with slim lines running to two fingers. Simple, balanced, about 15 minutes, for Eid and Diwali. Step-by-step at Mehndi Studio.
-- **Alt text:** Illustration of a neat mandala with petal and dot rings on the back of a hand, with slim lines to two fingers.
-
-### Moroccan Diamond Grid
-- **Pin title:** Moroccan Mehndi Design — Diamond Grid Henna for Back Hand
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A grid of small diamonds and dots in Moroccan style — geometric and striking, very different from floral designs. Simple, about 15 minutes, for parties. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a Moroccan-style grid of diamonds each centred with a dot on the back of a hand.
-
-### Sun Face Palm
-- **Pin title:** Sun Mehndi Design for Palm — Cheerful Festival Henna for Beginners
-- **Board:** Festival Mehndi Designs
-- **Description:** A cheerful round sun with triangular rays in the palm. Simple traditional design, about 12 minutes, loved at Diwali and festivals — and by children. Steps at Mehndi Studio.
-- **Alt text:** Illustration of a round sun face with triangular rays and dots drawn in the centre of a palm.
-
-### Kids' Flower Garden
-- **Pin title:** Kids Mehndi Design — Flower Garden Henna for Little Hands (10 Minutes)
-- **Board:** Kids & Party Mehndi
-- **Description:** Three simple flowers, a butterfly and dots across a child's palm — a whole garden in ten minutes. Simple floral design for kids and parties. Guide at Mehndi Studio.
-- **Alt text:** Illustration of three simple flowers joined by a stem with a small butterfly across a child's palm.
-
-### Karva Chauth Thali Band
-- **Pin title:** Karva Chauth Thali Band Mehndi Design — Traditional Wrist Henna (Simple, 12 Min)
-- **Board:** Karva Chauth & Teej Mehndi
-- **Description:** A wrist band inspired by the decorated Karva Chauth thali: lamp flames, dots, and a tiny crescent moon for the moonrise the fast waits for. Simple, about 12 minutes, for karva chauth. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Karva Chauth Thali Band mehndi design (traditional style) on the wrist.
-
-### Teej Leaf Trail
-- **Pin title:** Teej Leaf Trail Mehndi Design — Floral Back hand Henna (Simple, 15 Min)
-- **Board:** Karva Chauth & Teej Mehndi
-- **Description:** A diagonal trail of big monsoon leaves flowing from wrist to middle finger — Teej green in henna brown. Simple, about 15 minutes, for teej, festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Teej Leaf Trail mehndi design (floral style) on the back hand.
-
-### Baby Shower Tiny Feet
-- **Pin title:** Baby Shower Tiny Feet Mehndi Design — Modern minimal Back hand Henna (Simple, 12 Min)
-- **Board:** Baby Shower Mehndi
-- **Description:** Two tiny baby footprints with a little heart — the sweetest design for a baby shower guest or a new auntie. Simple, about 12 minutes, for baby shower, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Baby Shower Tiny Feet mehndi design (modern minimal style) on the back hand.
-
-### Engagement Ring-Finger Vine
-- **Pin title:** Engagement Ring-Finger Vine Mehndi Design — Modern minimal Fingers Henna (Simple, 10 Min)
-- **Board:** Engagement Mehndi
-- **Description:** A henna ring drawn where the real one will sit: a dotted band at the ring finger's base with a slim vine to the tip. Simple, about 10 minutes, for engagement, wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Engagement Ring-Finger Vine mehndi design (modern minimal style) on the fingers.
-
-### Gol Tikki Pair & Wrist Band
-- **Pin title:** Gol Tikki Pair & Wrist Band Mehndi Design — Traditional Front hand Henna (Simple, 12 Min)
-- **Board:** Eid Mehndi Designs
-- **Description:** Two gol tikkis — one in the palm, one at the wrist — joined by a dotted line. Simple, about 12 minutes, for eid, daily. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Gol Tikki Pair & Wrist Band mehndi design (traditional style) on the front hand.
-
-### Single-Chain Hathphool
-- **Pin title:** Single-Chain Hathphool Mehndi Design — Jewellery Back hand Henna (Simple, 15 Min)
-- **Board:** Alphabet & Jewellery Mehndi
-- **Description:** Jewellery drawn in henna: one flower on the hand, a chain line to a ring band on the ring finger — the classic hathphool, simplified. Simple, about 15 minutes, for wedding, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Single-Chain Hathphool mehndi design (jewellery style) on the back hand.
-
-### Simple Leg Chain Anklet
-- **Pin title:** Simple Leg Chain Anklet Mehndi Design — Modern minimal Legs Henna (Simple, 12 Min)
-- **Board:** Leg Mehndi Designs
-- **Description:** A fine henna anklet for the lower leg: two lines, hanging triangles and dots, and one small flower at the front. Simple, about 12 minutes, for party, daily. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Simple Leg Chain Anklet mehndi design (modern minimal style) on the legs.
-
-### Diwali Diya Motif
-- **Pin title:** Diwali Diya Motif Mehndi Design — Traditional Back hand Henna (Simple, 12 Min)
-- **Board:** Festival Mehndi Designs
-- **Description:** A little oil lamp with its flame, drawn for Diwali — the festival of lights in one small, hopeful motif. Simple, about 12 minutes, for diwali, festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Diwali Diya Motif mehndi design (traditional style) on the back hand.
-
-### Arabic Fingertip Caps
-- **Pin title:** Arabic Fingertip Caps Mehndi Design — Arabic Fingers Henna (Simple, 12 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** Bold Arabic style reduced to its boldest statement: solid caps on every fingertip and one strong wrist band. Simple, about 12 minutes, for party, daily. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Fingertip Caps mehndi design (arabic style) on the fingers.
-
-### Floral Wrist Corsage
-- **Pin title:** Floral Wrist Corsage Mehndi Design — Floral Wrist Henna (Simple, 14 Min)
-- **Board:** Simple Mehndi Designs
-- **Description:** A cluster of flowers worn at the wrist like a prom corsage, with the hand left bare. Simple, about 14 minutes, for party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Floral Wrist Corsage mehndi design (floral style) on the wrist.
-
-### Half-Mandala Wrist Cuff
-- **Pin title:** Half-Mandala Wrist Cuff Mehndi Design — Mandala Wrist Henna (Simple, 15 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A half-mandala fanning up from the wrist like a cuff. Simple, about 15 minutes, for party, eid. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Half-Mandala Wrist Cuff mehndi design (mandala style) on the wrist.
-
-### Moroccan Triangle Band
-- **Pin title:** Moroccan Triangle Band Mehndi Design — Moroccan Wrist Henna (Simple, 12 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A crisp geometric wrist band of alternating triangles — Moroccan style at its cleanest. Simple, about 12 minutes, for party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Moroccan Triangle Band mehndi design (moroccan style) on the wrist.
-
-### Baby Shower Cradle Floral
-- **Pin title:** Baby Shower Cradle Floral Mehndi Design — Floral Back hand Henna (Simple, 16 Min)
-- **Board:** Baby Shower Mehndi
-- **Description:** A little cradle of flowers with stars hanging above it like a mobile — a tender design for the mum-to-be's celebration. Simple, about 16 minutes, for baby shower. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Baby Shower Cradle Floral mehndi design (floral style) on the back hand.
-
-### Couple's Initial Heart
-- **Pin title:** Couple's Initial Heart Mehndi Design — Modern minimal Back hand Henna (Simple, 14 Min)
-- **Board:** Engagement Mehndi
-- **Description:** A big heart outline holding two interlocked rings — and, if you like, the couple's initials written inside with the cone. Simple, about 14 minutes, for engagement, wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Couple's Initial Heart mehndi design (modern minimal style) on the back hand.
-
-## Medium
-
-### Paisley Garden Palm
-- **Pin title:** Full Palm Mehndi Design — Traditional Paisley Garden Henna
-- **Board:** Front Hand Mehndi Designs
-- **Description:** A palm full of paisleys, small flowers and dots in traditional Pakistani style — the step up to a real full palm. Medium difficulty, about 30 minutes, for Eid and weddings. Steps at Mehndi Studio.
-- **Alt text:** Illustration of a palm filled with layered paisleys, small flowers and dots in traditional style.
-
-### Peacock Pair Back Hand
-- **Pin title:** Peacock Mehndi Design — Two Peacocks for Weddings & Diwali
-- **Board:** Wedding Guest Mehndi
-- **Description:** Two peacocks facing each other, tails flowing into flowers. A showpiece for weddings and Diwali that still leaves some skin bare. Medium, about 35 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of two facing peacocks with long eye-spotted tail feathers flowing across the back of a hand.
-
-### Arabic Bridal Trail
-- **Pin title:** Arabic Bridal Mehndi — Bold Floral Trail from Forearm to Finger
-- **Board:** Arabic Mehndi Designs
-- **Description:** A bold trail of big leaves and flowers flowing from the forearm down to one finger — the wedding-guest version of Arabic bridal style. Medium, about 30 minutes. Steps at Mehndi Studio.
-- **Alt text:** Illustration of a bold Arabic-style vine with large leaves and flowers flowing from forearm to ring finger.
-
-### Mandala Web Back Hand
-- **Pin title:** Mandala Net Mehndi Design — Intricate-Looking Jaal for Back Hand
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A central mandala joined to all five fingers by a delicate net. Intricate-looking, but the net is just patient cross-lines. Medium, about 30 minutes, for festivals and weddings. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a layered mandala connected to all five fingers by a fine net of crossing lines.
-
-### Floral Cascade
-- **Pin title:** Floral Cascade Mehndi Design — Garland of Flowers, Wrist to Fingers
-- **Board:** Front Hand Mehndi Designs
-- **Description:** Flowers and leaves cascading from the fingers down to the wrist, like a garland sliding off the hand. Medium, about 25 minutes, for parties and Eid. Steps at Mehndi Studio.
-- **Alt text:** Illustration of flowers of alternating sizes cascading down the centre of the back of a hand with leaves and tendrils.
-
-### Elephant Motif Palm
-- **Pin title:** Elephant Mehndi Design — Good-Luck Motif for Diwali & Festivals
-- **Board:** Festival Mehndi Designs
-- **Description:** A small decorated elephant in the palm, ringed with paisleys — a beloved Indian festival motif symbolising good luck. Medium, about 30 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a small decorated elephant with a checked blanket motif in the centre of a palm, ringed by paisleys.
-
-### Lattice & Rose Feet
-- **Pin title:** Feet Mehndi Design — Lattice Jaal with Roses for Wedding Guests
-- **Board:** Feet Mehndi Designs
-- **Description:** A criss-cross lattice over the feet with a rose on each big toe. Elegant with sandals and a wedding-guest favourite. Medium, about 25 minutes. Steps at Mehndi Studio.
-- **Alt text:** Illustration of feet covered in a dotted diamond lattice with a rose on each big toe.
-
-### Geometric Half-Hand
-- **Pin title:** Modern Geometric Mehndi Design — Clean Triangles, Half-Hand Style
-- **Board:** Modern & Geometric Mehndi
-- **Description:** Clean triangles, straight lines and dots covering half the hand on a diagonal — for people who find flowers too fussy. Medium modern minimal, about 20 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a diagonal half-hand design of triangle rows, parallel lines and dots on the back of a hand.
-
-### Vine & Bud Bridal Guest
-- **Pin title:** Elegant Palm Mehndi — Rosebud Vine for Wedding Guests
-- **Board:** Wedding Guest Mehndi
-- **Description:** An elegant vine of rosebuds curling across the palm — dressy enough for the wedding party, light enough to wear all week. Medium Arabic style, about 30 minutes. Steps at Mehndi Studio.
-- **Alt text:** Illustration of an S-curve vine with rosebuds and leaf pairs across an open palm with open bare spaces.
-
-### Butterfly Garden
-- **Pin title:** Butterfly Mehndi Design — Two Butterflies & Flowers for Parties
-- **Board:** Kids & Party Mehndi
-- **Description:** Two butterflies among flowers and leafy swirls — the grown-up version of the kids' favourite, for birthdays and parties. Medium modern minimal, about 25 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of two butterflies at different angles among simple flowers and swirls on the back of a hand.
-
-### Karva Chauth Moon & Sieve
-- **Pin title:** Karva Chauth Moon & Sieve Mehndi Design — Traditional Back hand Henna (Medium, 25 Min)
-- **Board:** Karva Chauth & Teej Mehndi
-- **Description:** The moment of Karva Chauth itself: the moon seen through the sieve, with a little lamp below. Medium, about 25 minutes, for karva chauth. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Karva Chauth Moon & Sieve mehndi design (traditional style) on the back hand.
-
-### Gol Tikki Lattice Palm
-- **Pin title:** Gol Tikki Lattice Palm Mehndi Design — Traditional Front hand Henna (Medium, 25 Min)
-- **Board:** Eid Mehndi Designs
-- **Description:** A proud gol tikki in the centre of a full jaali net palm — the traditional everyday design, dressed up. Medium, about 25 minutes, for eid, festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Gol Tikki Lattice Palm mehndi design (traditional style) on the front hand.
-
-### Hathphool with Ring Chain
-- **Pin title:** Hathphool with Ring Chain Mehndi Design — Jewellery Back hand Henna (Medium, 25 Min)
-- **Board:** Alphabet & Jewellery Mehndi
-- **Description:** A mandala centrepiece with three delicate chains running to ring bands on three fingers — bridal jewellery, drawn. Medium, about 25 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Hathphool with Ring Chain mehndi design (jewellery style) on the back hand.
-
-### Indo-Arabic Shaded Rose
-- **Pin title:** Indo-Arabic Shaded Rose Mehndi Design — Indo-Arabic Back hand Henna (Medium, 30 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** One huge rose with petals shaded in fine lines, Indo-Arabic style. Medium, about 30 minutes, for wedding, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Indo-Arabic Shaded Rose mehndi design (indo-arabic style) on the back hand.
-
-### Indo-Arabic Shaded Paisley Trail
-- **Pin title:** Indo-Arabic Shaded Paisley Trail Mehndi Design — Indo-Arabic Forearm Henna (Medium, 30 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** Three big shaded paisleys flowing down the forearm — the Indo-Arabic answer to the full-arm trail. Medium, about 30 minutes, for eid, wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Indo-Arabic Shaded Paisley Trail mehndi design (indo-arabic style) on the forearm.
-
-### Leg Floral Ankle Trail
-- **Pin title:** Leg Floral Ankle Trail Mehndi Design — Floral Legs Henna (Medium, 25 Min)
-- **Board:** Leg Mehndi Designs
-- **Description:** An anklet that grows: a band at the ankle, then flowers and tendrils climbing the side of the calf. Medium, about 25 minutes, for party, wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Leg Floral Ankle Trail mehndi design (floral style) on the legs.
-
-### Arabic Full-Arm Bloom
-- **Pin title:** Arabic Full-Arm Bloom Mehndi Design — Arabic Forearm Henna (Medium, 35 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** The full Arabic sweep: giant flowers and leaves in one bold trail from elbow to fingertip, bare skin gleaming between. Medium, about 35 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Full-Arm Bloom mehndi design (arabic style) on the forearm.
-
-### Diwali Rangoli Mandala
-- **Pin title:** Diwali Rangoli Mandala Mehndi Design — Mandala Front hand Henna (Medium, 28 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A rangoli drawn in henna: perfect geometric rings of diamonds and petals, with four tiny lamps at its edge. Medium, about 28 minutes, for diwali, festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Diwali Rangoli Mandala mehndi design (mandala style) on the front hand.
-
-### Lakshmi Feet Blessings
-- **Pin title:** Lakshmi Feet Blessings Mehndi Design — Traditional Feet Henna (Medium, 22 Min)
-- **Board:** Feet Mehndi Designs
-- **Description:** Small footprints and lotuses for Lakshmi, goddess of prosperity, whose footprints are drawn at Diwali to welcome her in. Medium, about 22 minutes, for diwali. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Lakshmi Feet Blessings mehndi design (traditional style) on the feet.
-
-### Floral Vine to the Elbow
-- **Pin title:** Floral Vine to the Elbow Mehndi Design — Floral Forearm Henna (Medium, 30 Min)
-- **Board:** Wedding Guest Mehndi
-- **Description:** Roses and buds on one long vine from elbow to wrist, ending in a spray on the hand. Medium, about 30 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Floral Vine to the Elbow mehndi design (floral style) on the forearm.
-
-### Mandala Finger Fan
-- **Pin title:** Mandala Finger Fan Mehndi Design — Mandala Back hand Henna (Medium, 25 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A half-mandala blooming across the knuckles, its lines fanning up every finger. Medium, about 25 minutes, for party, festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Mandala Finger Fan mehndi design (mandala style) on the back hand.
-
-### Moroccan Full Grid
-- **Pin title:** Moroccan Full Grid Mehndi Design — Moroccan Back hand Henna (Medium, 30 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** The whole back of the hand in strict Moroccan geometry: diamonds, triangles and dots in perfect rows. Medium, about 30 minutes, for party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Moroccan Full Grid mehndi design (moroccan style) on the back hand.
-
-### Arabic Rose Diagonal
-- **Pin title:** Arabic Rose Diagonal Mehndi Design — Arabic Back hand Henna (Medium, 25 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** Two bold roses on a strong diagonal with big leaves — the Arabic trail, concentrated into one confident sweep. Medium, about 25 minutes, for eid, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Rose Diagonal mehndi design (arabic style) on the back hand.
-
-### Floral Mirror Palms
-- **Pin title:** Floral Mirror Palms Mehndi Design — Floral Both hands Henna (Medium, 30 Min)
-- **Board:** Wedding Guest Mehndi
-- **Description:** Matching floral sprays on both palms that mirror into one picture when the hands are held together. Medium, about 30 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Floral Mirror Palms mehndi design (floral style) on the both hands.
-
-### Sun & Moon Mandala
-- **Pin title:** Sun & Moon Mandala Mehndi Design — Mandala Front hand Henna (Medium, 25 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** Half sun, half moon in one mandala: straight rays on one side, a crescent and stars on the other. Medium, about 25 minutes, for festivals. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Sun & Moon Mandala mehndi design (mandala style) on the front hand.
-
-### Moroccan Eye Motif
-- **Pin title:** Moroccan Eye Motif Mehndi Design — Moroccan Back hand Henna (Medium, 22 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A bold geometric eye in Moroccan style: almond outline, dotted pupil, triangles standing guard above and below. Medium, about 22 minutes, for party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Moroccan Eye Motif mehndi design (moroccan style) on the back hand.
-
-### Arabic Leaf Half-Glove
-- **Pin title:** Arabic Leaf Half-Glove Mehndi Design — Arabic Back hand Henna (Medium, 28 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** One diagonal half of the hand dense with overlapping leaves, the other half bare. Medium, about 28 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Leaf Half-Glove mehndi design (arabic style) on the back hand.
-
-### Floral Butterfly Trail
-- **Pin title:** Floral Butterfly Trail Mehndi Design — Floral Back hand Henna (Medium, 25 Min)
-- **Board:** Kids & Party Mehndi
-- **Description:** A butterfly near the fingers and a winding trail of flowers showing the path it flew. Medium, about 25 minutes, for party, kids. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Floral Butterfly Trail mehndi design (floral style) on the back hand.
-
-## Detailed
-
-### Royal Peacock Full Back Hand
-- **Pin title:** Royal Peacock Mehndi Design — Full Back Hand, Detailed Bridal-Style
-- **Board:** Bridal Mehndi Designs
-- **Description:** A full peacock with flowing tail feathers covering the whole back of the hand, fine fillers in every gap. Detailed traditional design, about 50 minutes, for weddings. Steps at Mehndi Studio.
-- **Alt text:** Illustration of a full peacock with five eye-spotted tail feathers covering the entire back of a hand.
-
-### Dulhan Paisley Full Palm
-- **Pin title:** Dulhan Mehndi Design — Full Palm Paisleys, Checks & Capped Fingertips
-- **Board:** Bridal Mehndi Designs
-- **Description:** The palm completely filled with layered paisleys, checks and dots, fingertips capped — the traditional look bridesmaids and Eid lovers ask for. Detailed, about 45 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a palm completely filled with layered paisleys, checks and dots, fingertips capped solid.
-
-### Mandala Lace Glove
-- **Pin title:** Lace Glove Mehndi Design — Mandala & Net Full-Hand Henna
-- **Board:** Bridal Mehndi Designs
-- **Description:** The whole hand dressed like a lace glove: mandalas, net and scalloped edges. Detailed mandala design, about 45 minutes, for weddings and festivals. Steps at Mehndi Studio.
-- **Alt text:** Illustration of a hand covered in a lace-glove effect of mandalas, fine net and scalloped finger edging.
-
-### Garden of Roses Arm Trail
-- **Pin title:** Arm Mehndi Design — Garden of Roses Trail, Elbow to Hand
-- **Board:** Wedding Guest Mehndi
-- **Description:** Roses, leaves and swirls flowing the length of the forearm onto the hand — made to be seen with short sleeves and bangles. Detailed floral, about 40 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of three roses joined by leaves and tendrils along an S-curve from elbow to hand.
-
-### Festive Feet, Fully Covered
-- **Pin title:** Full Feet Mehndi Design — Paisleys, Flowers & Henna Anklets
-- **Board:** Feet Mehndi Designs
-- **Description:** Feet fully dressed: paisleys, flowers and dots over the tops, henna anklets above. Detailed traditional design, about 40 minutes, for weddings and Eid. Steps at Mehndi Studio.
-- **Alt text:** Illustration of feet fully covered with paisleys, flowers and dots, with petal anklets above each ankle.
-
-### Bride & Groom Motif Palm
-- **Pin title:** Bride & Groom Mehndi Design — Dulha-Dulhan Motif in the Palm
-- **Board:** Bridal Mehndi Designs
-- **Description:** The classic dulha-dulhan: a tiny bride and groom drawn in line style in the palm, ringed with paisleys. Detailed, about 60 minutes — the design wedding guests always ask to see up close. Guide at Mehndi Studio.
-- **Alt text:** Illustration of a small bride and groom figure pair in the centre of a palm surrounded by paisleys and flowers.
-
-### Indo-Arabic Shaded Peacock
-- **Pin title:** Indo-Arabic Shaded Peacock Mehndi Design — Indo-Arabic Back hand Henna (Detailed, 45 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** A peacock whose tail feathers are shaded with hundreds of fine lines — the Indo-Arabic showpiece. Detailed, about 45 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Indo-Arabic Shaded Peacock mehndi design (indo-arabic style) on the back hand.
-
-### Detailed Leg Paisleys
-- **Pin title:** Detailed Leg Paisleys Mehndi Design — Traditional Legs Henna (Detailed, 40 Min)
-- **Board:** Leg Mehndi Designs
-- **Description:** Paisley trails climbing both calves with layered anklets — the leg counterpart of a full bridal palm. Detailed, about 40 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Detailed Leg Paisleys mehndi design (traditional style) on the legs.
-
-### Arabic Full-Arm Grandeur
-- **Pin title:** Arabic Full-Arm Grandeur Mehndi Design — Arabic Forearm Henna (Detailed, 50 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** The grandest Arabic trail: huge shaded roses and leaves from elbow to fingertip caps, dense and dramatic. Detailed, about 50 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Full-Arm Grandeur mehndi design (arabic style) on the forearm.
-
-### Cathedral Mandala
-- **Pin title:** Cathedral Mandala Mehndi Design — Mandala Back hand Henna (Detailed, 50 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A mandala built like a cathedral window: pointed arches in ring after ring. Detailed, about 50 minutes, for festivals, wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Cathedral Mandala mehndi design (mandala style) on the back hand.
-
-### Floral Jungle Arm
-- **Pin title:** Floral Jungle Arm Mehndi Design — Floral Forearm Henna (Detailed, 45 Min)
-- **Board:** Wedding Guest Mehndi
-- **Description:** A whole garden up the arm: layered roses, tropical leaves, buds and tendrils packed from elbow to fingers. Detailed, about 45 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Floral Jungle Arm mehndi design (floral style) on the forearm.
-
-### Moroccan Royal Grid
-- **Pin title:** Moroccan Royal Grid Mehndi Design — Moroccan Back hand Henna (Detailed, 45 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** Moroccan geometry at full richness: diamonds inside diamonds, eight-point stars, and not a curve in sight. Detailed, about 45 minutes, for wedding, party. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Moroccan Royal Grid mehndi design (moroccan style) on the back hand.
-
-### Arabic Mughal Arch Palm
-- **Pin title:** Arabic Mughal Arch Palm Mehndi Design — Arabic Front hand Henna (Detailed, 48 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** A palace doorway in the palm: a pointed Mughal arch framing flowers and fine net, fit for a bride's grandmother and a bride alike. Detailed, about 48 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Mughal Arch Palm mehndi design (arabic style) on the front hand.
-
-### Peacock in the Flower Garden
-- **Pin title:** Peacock in the Flower Garden Mehndi Design — Floral Front hand Henna (Detailed, 55 Min)
-- **Board:** Festival Mehndi Designs
-- **Description:** A peacock with fanned tail standing in a full palm garden of roses and leaves. Detailed, about 55 minutes, for wedding, diwali. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Peacock in the Flower Garden mehndi design (floral style) on the front hand.
-
-### Double Mandala Lace
-- **Pin title:** Double Mandala Lace Mehndi Design — Mandala Both hands Henna (Detailed, 48 Min)
-- **Board:** Modern & Geometric Mehndi
-- **Description:** A mandala on each hand joined in spirit by lace netting along every finger — the pair photographs like one artwork. Detailed, about 48 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Double Mandala Lace mehndi design (mandala style) on the both hands.
-
-### Traditional Jaali Net Palm
-- **Pin title:** Traditional Jaali Net Palm Mehndi Design — Traditional Front hand Henna (Detailed, 45 Min)
-- **Board:** Eid Mehndi Designs
-- **Description:** The full traditional jaali: a fine diamond net over the whole palm, a flower at every crossing, paisley caps on the fingers. Detailed, about 45 minutes, for wedding, eid. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Traditional Jaali Net Palm mehndi design (traditional style) on the front hand.
-
-### Moroccan Lattice Feet
-- **Pin title:** Moroccan Lattice Feet Mehndi Design — Moroccan Feet Henna (Detailed, 40 Min)
-- **Board:** Feet Mehndi Designs
-- **Description:** Geometric lattice across both feet with banded toes and straight-line anklets — Moroccan order from ankle to toe. Detailed, about 40 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Moroccan Lattice Feet mehndi design (moroccan style) on the feet.
-
-### Arabic Swirl Symphony
-- **Pin title:** Arabic Swirl Symphony Mehndi Design — Arabic Back hand Henna (Detailed, 42 Min)
-- **Board:** Arabic Mehndi Designs
-- **Description:** Great curling swirls sweeping the whole hand, with bold flowers riding the curves. Detailed, about 42 minutes, for eid, wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Swirl Symphony mehndi design (arabic style) on the back hand.
-
-## Bridal
-
-### Classic Full-Hand Bridal — Front
-- **Pin title:** Classic Bridal Mehndi Design — Full Hand Front, Fingertip to Wrist
-- **Board:** Bridal Mehndi Designs
-- **Description:** The full classic: palm and fingers covered fingertip to wrist in paisleys, peacocks, flowers and fine checks. About 90 minutes — the front half of the traditional bridal set. Steps and timing advice at Mehndi Studio.
-- **Alt text:** Illustration of a palm and fingers completely covered in dense traditional bridal mehndi with paisleys, peacocks and checks.
-
-### Classic Full-Hand Bridal — Back
-- **Pin title:** Bridal Mehndi Back Hand — Full Coverage Mandala & Paisley Set
-- **Board:** Bridal Mehndi Designs
-- **Description:** The back half of the classic bridal set: a large central mandala with paisleys and detailed finger work, fingertip to wrist. About 90 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of the back of a hand fully covered in bridal mehndi with a large central mandala and radiating paisleys.
-
-### Bridal Arms to the Elbow
-- **Pin title:** Bridal Mehndi Arms to Elbow — Full Arabic-Pakistani Dulhan Design
-- **Board:** Bridal Mehndi Designs
-- **Description:** The full bridal statement: dense Arabic-Pakistani fusion work from elbow to fingertips, with big flowers and fine fillers. About 120 minutes — book the afternoon. Planning guide at Mehndi Studio.
-- **Alt text:** Illustration of a forearm and hand covered elbow-to-fingertip in dense bridal mehndi with big flowers and fine fillers.
-
-### Bridal Feet & Ankles
-- **Pin title:** Bridal Feet Mehndi Design — Full Feet, Anklets & Decorated Toes
-- **Board:** Bridal Mehndi Designs
-- **Description:** Rich bridal work for the feet: dense florals and paisleys, henna anklets and decorated toes to match the hands. About 60 minutes. Steps at Mehndi Studio.
-- **Alt text:** Illustration of feet fully covered in dense bridal florals and paisleys with layered petal anklets and decorated toes.
-
-### Modern Minimal Bridal
-- **Pin title:** Minimal Bridal Mehndi — One Mandala, Clean Lines, Bare Skin
-- **Board:** Bridal Mehndi Designs
-- **Description:** For the bride who wants less: one elegant mandala, clean finger lines, lots of bare skin. Contemporary, refined, photographs beautifully. About 45 minutes. Guide at Mehndi Studio.
-- **Alt text:** Illustration of one layered mandala on the back of a hand with slim lines up two fingers and a fine wrist bracelet line.
-
-### Dulhan Palms — The Matching Pair
-- **Pin title:** Dulhan Mehndi Design — Matching Pair Palms That Mirror Into One Picture
-- **Board:** Bridal Mehndi Designs
-- **Description:** Both palms designed as one picture: press them together and the paisleys and flowers mirror into a single pattern — the photograph every bride takes. About 100 minutes. Planning steps at Mehndi Studio.
-- **Alt text:** Illustration of two palms side by side whose paisley and flower patterns mirror into a single design when pressed together.
-
----
-
-### Back-Hand Bridal Lace
-- **Pin title:** Back-Hand Bridal Lace Mehndi Design — Mandala Back hand Henna (Bridal, 75 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** The back of the hand dressed as lace: mandalas, net and scallops from fingertip to wrist. Bridal, about 75 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Back-Hand Bridal Lace mehndi design (mandala style) on the back hand.
-
-### Back-Hand Bridal Peacock Pair
-- **Pin title:** Back-Hand Bridal Peacock Pair Mehndi Design — Traditional Back hand Henna (Bridal, 80 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Two peacocks facing across the back of the hand, tails flowing to fingers and wrist, every gap filled. Bridal, about 80 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Back-Hand Bridal Peacock Pair mehndi design (traditional style) on the back hand.
-
-### Royal Bridal Feet
-- **Pin title:** Royal Bridal Feet Mehndi Design — Traditional Feet Henna (Bridal, 55 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Feet worthy of the hands: dense paisleys and flowers, layered anklets with hanging petals, every toe decorated. Bridal, about 55 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Royal Bridal Feet mehndi design (traditional style) on the feet.
-
-### Bridal Feet Lattice & Roses
-- **Pin title:** Bridal Feet Lattice & Roses Mehndi Design — Floral Feet Henna (Bridal, 60 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** A fine lattice over both feet with a rose on each big toe — elegance that shows beautifully in open bridal sandals. Bridal, about 60 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Bridal Feet Lattice & Roses mehndi design (floral style) on the feet.
-
-### Full Bridal Legs
-- **Pin title:** Full Bridal Legs Mehndi Design — Traditional Legs Henna (Bridal, 70 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** The complete bridal leg: rich traditional work from the ankles to below the knees, for lehengas and photographs alike. Bridal, about 70 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Full Bridal Legs mehndi design (traditional style) on the legs.
-
-### Indo-Arabic Bridal Set
-- **Pin title:** Indo-Arabic Bridal Set Mehndi Design — Indo-Arabic Both hands Henna (Bridal, 95 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Both palms in full Indo-Arabic splendour: giant shaded paisleys and roses, fingertip to wrist, no bare skin spared. Bridal, about 95 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Indo-Arabic Bridal Set mehndi design (indo-arabic style) on the both hands.
-
-### Moroccan Bridal Set
-- **Pin title:** Moroccan Bridal Set Mehndi Design — Moroccan Both hands Henna (Bridal, 85 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Both hands in perfect Moroccan symmetry: ornate diamond grids and stars covering every finger. Bridal, about 85 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Moroccan Bridal Set mehndi design (moroccan style) on the both hands.
-
-### Bridal Floral Waterfall
-- **Pin title:** Bridal Floral Waterfall Mehndi Design — Floral Forearm Henna (Bridal, 90 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Roses cascading from elbow to fingertips in one continuous fall of flowers, leaves and tendrils. Bridal, about 90 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Bridal Floral Waterfall mehndi design (floral style) on the forearm.
-
-### Mandala Royale Bridal
-- **Pin title:** Mandala Royale Bridal Mehndi Design — Mandala Front hand Henna (Bridal, 100 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** One enormous mandala ruling the palm, ring upon ring of petals, dots and arches, with a wrist border deep enough to balance it. Bridal, about 100 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Mandala Royale Bridal mehndi design (mandala style) on the front hand.
-
-### Arabic Royale Bridal
-- **Pin title:** Arabic Royale Bridal Mehndi Design — Arabic Both hands Henna (Bridal, 95 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Arabic boldness at bridal scale: huge flowers and shaded leaves sweeping both hands, fingertip caps like punctuation. Bridal, about 95 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Arabic Royale Bridal mehndi design (arabic style) on the both hands.
-
-### Rose Vine Bridal Full Set
-- **Pin title:** Rose Vine Bridal Full Set Mehndi Design — Floral Both hands Henna (Bridal, 105 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Both palms completely grown over with one rose vine: roses, buds, leaves and fine dots with no bare skin anywhere. Bridal, about 105 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Rose Vine Bridal Full Set mehndi design (floral style) on the both hands.
-
-### Bridal Jaali Hathphool Set
-- **Pin title:** Bridal Jaali Hathphool Set Mehndi Design — Jewellery Back hand Henna (Bridal, 80 Min)
-- **Board:** Bridal Mehndi Designs
-- **Description:** Fine jaali net, a mandala heart, and chains to all five fingers — the hathphool grown into a full bridal glove. Bridal, about 80 minutes, for wedding. Step-by-step guide and printable sheet at Mehndi Studio.
-- **Alt text:** Illustration of the Bridal Jaali Hathphool Set mehndi design (jewellery style) on the back hand.
-
+# Mehndi Studio — Pinterest Pack (regenerated 9 Dec 2026, real-photo rebuild)
+
+Covers all 353 real-photo designs. One pin per design: pin the photo from its page.
+
+## Line Dotwork Both Hands
+- **Pin title:** Line Dotwork Both Hands Mehndi Design — Very simple, about 15 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a very simple modern minimal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/line-dotwork-both-hands/ (Photo: Rawan Rayef, CC BY-SA 4.0)
+- **Alt text:** Line Dotwork Both Hands mehndi design — real photo of henna on the both hands
+
+## Dotwork Floral Back Hand
+- **Pin title:** Dotwork Floral Back Hand Mehndi Design — Very simple, about 10 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a very simple modern minimal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/dotwork-floral-back-hand/ (Photo: Dahlia pinnata, CC BY-SA 4.0)
+- **Alt text:** Dotwork Floral Back Hand mehndi design — real photo of henna on the back hand
+
+## Bracelet Band Dotwork Wrist
+- **Pin title:** Bracelet Band Dotwork Wrist Mehndi Design — Very simple, about 5 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a very simple modern minimal mehndi design for the wrist — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bracelet-band-dotwork-wrist/ (Photo: Stephen and Helen Jones, CC BY-SA 2.0)
+- **Alt text:** Bracelet Band Dotwork Wrist mehndi design — real photo of henna on the wrist
+
+## Mandala Dotwork Palm
+- **Pin title:** Mandala Dotwork Palm Mehndi Design — Very simple, about 10 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a very simple mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-palm/ (Photo: Gitakart, CC BY-SA 3.0)
+- **Alt text:** Mandala Dotwork Palm mehndi design — real photo of henna on the front hand
+
+## Arabic Floral Leaf Feet
+- **Pin title:** Arabic Floral Leaf Feet Mehndi Design — Very simple, about 5 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a very simple arabic mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-leaf-feet/ (Photo: Kamala L, CC BY-SA 2.0)
+- **Alt text:** Arabic Floral Leaf Feet mehndi design — real photo of henna on the feet
+
+## Vine Leaf Both Hands
+- **Pin title:** Vine Leaf Both Hands Mehndi Design — Very simple, about 15 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a very simple modern minimal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/vine-leaf-both-hands/ (Photo: Hoda Elhariri, CC BY-SA 4.0)
+- **Alt text:** Vine Leaf Both Hands mehndi design — real photo of henna on the both hands
+
+## Arabic Floral Leaf Back Hand
+- **Pin title:** Arabic Floral Leaf Back Hand Mehndi Design — Very simple, about 10 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a very simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-leaf-back-hand/ (Photo: Randa107, CC BY-SA 4.0)
+- **Alt text:** Arabic Floral Leaf Back Hand mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Palm
+- **Pin title:** Floral Leaf Palm Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-palm/ (Photo: The open draft, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Palm mehndi design — real photo of henna on the front hand
+
+## Floral Leaf Back Hand
+- **Pin title:** Floral Leaf Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand/ (Photo: Graham Poulter from Cape Town, South Africa, CC BY 2.0)
+- **Alt text:** Floral Leaf Back Hand mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Both Hands
+- **Pin title:** Floral Leaf Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-both-hands/ (Photo: Tish Madesh, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Both Hands mehndi design — real photo of henna on the both hands
+
+## Mandala Ring Chain Back Hand
+- **Pin title:** Mandala Ring Chain Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-ring-chain-back-hand/ (Photo: Ajmer0927, CC BY-SA 4.0)
+- **Alt text:** Mandala Ring Chain Back Hand mehndi design — real photo of henna on the back hand
+
+## Arabic Paisley Vine Both Hands
+- **Pin title:** Arabic Paisley Vine Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-paisley-vine-both-hands/ (Photo: Koshyk, CC BY 2.0)
+- **Alt text:** Arabic Paisley Vine Both Hands mehndi design — real photo of henna on the both hands
+
+## Arabic Floral Leaf Back Hand II
+- **Pin title:** Arabic Floral Leaf Back Hand II Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-leaf-back-hand-ii/ (Photo: Moomna Khurashid, CC BY-SA 4.0)
+- **Alt text:** Arabic Floral Leaf Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Forearm
+- **Pin title:** Floral Leaf Forearm Mehndi Design — Simple, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-forearm/ (Photo: marsupium photography, CC BY-SA 2.0)
+- **Alt text:** Floral Leaf Forearm mehndi design — real photo of henna on the forearm
+
+## Heart Leaf Palm
+- **Pin title:** Heart Leaf Palm Mehndi Design — Simple, about 15 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a simple modern minimal mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/heart-leaf-palm/ (Photo: Gálffy Nóra, CC BY-SA 3.0)
+- **Alt text:** Heart Leaf Palm mehndi design — real photo of henna on the front hand
+
+## Mandala Dotwork Both Hands
+- **Pin title:** Mandala Dotwork Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-both-hands/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Mandala Dotwork Both Hands mehndi design — real photo of henna on the both hands
+
+## Mandala Dotwork Both Hands II
+- **Pin title:** Mandala Dotwork Both Hands II Mehndi Design — Simple, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-both-hands-ii/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Mandala Dotwork Both Hands II mehndi design — real photo of henna on the both hands
+
+## Floral Leaf Forearm II
+- **Pin title:** Floral Leaf Forearm II Mehndi Design — Simple, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-forearm-ii/ (Photo: Rebeccananonof, CC0)
+- **Alt text:** Floral Leaf Forearm II mehndi design — real photo of henna on the forearm
+
+## Floral Leaf Back Hand II
+- **Pin title:** Floral Leaf Back Hand II Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand-ii/ (Photo: Rebeccananonof, CC0)
+- **Alt text:** Floral Leaf Back Hand II mehndi design — real photo of henna on the back hand
+
+## Moroccan Grid Bracelet Band Fingers
+- **Pin title:** Moroccan Grid Bracelet Band Fingers Mehndi Design — Simple, about 10 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a simple moroccan mehndi design for the fingers — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-grid-bracelet-band-fingers/ (Photo: Fatimahzahra, CC BY-SA 4.0)
+- **Alt text:** Moroccan Grid Bracelet Band Fingers mehndi design — real photo of henna on the fingers
+
+## Arabic Vine Floral Back Hand
+- **Pin title:** Arabic Vine Floral Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-floral-back-hand/ (Photo: Brahim FARAJI, CC BY-SA 4.0)
+- **Alt text:** Arabic Vine Floral Back Hand mehndi design — real photo of henna on the back hand
+
+## Mandala Ring Chain Back Hand II
+- **Pin title:** Mandala Ring Chain Back Hand II Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-ring-chain-back-hand-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Ring Chain Back Hand II mehndi design — real photo of henna on the back hand
+
+## Arabic Floral Leaf Back Hand III
+- **Pin title:** Arabic Floral Leaf Back Hand III Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-leaf-back-hand-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Arabic Floral Leaf Back Hand III mehndi design — real photo of henna on the back hand
+
+## Mandala Ring Chain Palm
+- **Pin title:** Mandala Ring Chain Palm Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-ring-chain-palm/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Ring Chain Palm mehndi design — real photo of henna on the front hand
+
+## Mandala Ring Chain Back Hand III
+- **Pin title:** Mandala Ring Chain Back Hand III Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-ring-chain-back-hand-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Ring Chain Back Hand III mehndi design — real photo of henna on the back hand
+
+## Mandala Ring Chain Back Hand IV
+- **Pin title:** Mandala Ring Chain Back Hand IV Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-ring-chain-back-hand-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Ring Chain Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Mandala Fingertip Both Hands
+- **Pin title:** Mandala Fingertip Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-fingertip-both-hands/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Fingertip Both Hands mehndi design — real photo of henna on the both hands
+
+## Mandala Fingertip Both Hands II
+- **Pin title:** Mandala Fingertip Both Hands II Mehndi Design — Simple, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-fingertip-both-hands-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Fingertip Both Hands II mehndi design — real photo of henna on the both hands
+
+## Mandala Paisley Both Hands
+- **Pin title:** Mandala Paisley Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-both-hands/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Paisley Both Hands mehndi design — real photo of henna on the both hands
+
+## Arabic Floral Leaf Back Hand IV
+- **Pin title:** Arabic Floral Leaf Back Hand IV Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-leaf-back-hand-iv/ (Photo: Terroristcats, CC BY 3.0)
+- **Alt text:** Arabic Floral Leaf Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Mandala Dotwork Back Hand
+- **Pin title:** Mandala Dotwork Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand/ (Photo: Manju Thilagavathi, CC0)
+- **Alt text:** Mandala Dotwork Back Hand mehndi design — real photo of henna on the back hand
+
+## Mandala Ring Chain Back Hand V
+- **Pin title:** Mandala Ring Chain Back Hand V Mehndi Design — Simple, about 15 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-ring-chain-back-hand-v/ (Photo: Lalturadipur, CC BY-SA 4.0)
+- **Alt text:** Mandala Ring Chain Back Hand V mehndi design — real photo of henna on the back hand
+
+## Arabic Floral Vine Palm
+- **Pin title:** Arabic Floral Vine Palm Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-vine-palm/ (Photo: Jyothis, CC BY-SA 3.0)
+- **Alt text:** Arabic Floral Vine Palm mehndi design — real photo of henna on the front hand
+
+## Bracelet Band Diamond Forearm
+- **Pin title:** Bracelet Band Diamond Forearm Mehndi Design — Simple, about 20 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a simple modern minimal mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bracelet-band-diamond-forearm/ (Photo: Ijon, CC BY-SA 4.0)
+- **Alt text:** Bracelet Band Diamond Forearm mehndi design — real photo of henna on the forearm
+
+## Floral Vine Back Hand
+- **Pin title:** Floral Vine Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-back-hand/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Floral Vine Back Hand mehndi design — real photo of henna on the back hand
+
+## Arabic Ring Chain Bracelet Band Back Hand
+- **Pin title:** Arabic Ring Chain Bracelet Band Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-ring-chain-bracelet-band-back-hand/ (Photo: Bhakti Henna, CC BY 2.0)
+- **Alt text:** Arabic Ring Chain Bracelet Band Back Hand mehndi design — real photo of henna on the back hand
+
+## Arabic Vine Leaf Back Hand
+- **Pin title:** Arabic Vine Leaf Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-leaf-back-hand/ (Photo: zorilla, CC BY 2.0)
+- **Alt text:** Arabic Vine Leaf Back Hand mehndi design — real photo of henna on the back hand
+
+## Arabic Vine Leaf Back Hand II
+- **Pin title:** Arabic Vine Leaf Back Hand II Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-leaf-back-hand-ii/ (Photo: Teresa Trimm, CC BY-SA 2.0)
+- **Alt text:** Arabic Vine Leaf Back Hand II mehndi design — real photo of henna on the back hand
+
+## Arabic Floral Paisley Back Hand
+- **Pin title:** Arabic Floral Paisley Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-paisley-back-hand/ (Photo: annulla, CC BY-SA 2.0)
+- **Alt text:** Arabic Floral Paisley Back Hand mehndi design — real photo of henna on the back hand
+
+## Vine Floral Feet
+- **Pin title:** Vine Floral Feet Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/vine-floral-feet/ (Photo: Bhakti Henna, CC BY 2.0)
+- **Alt text:** Vine Floral Feet mehndi design — real photo of henna on the feet
+
+## Vine Leaf Forearm
+- **Pin title:** Vine Leaf Forearm Mehndi Design — Simple, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/vine-leaf-forearm/ (Photo: InfoMofo, CC BY-SA 2.0)
+- **Alt text:** Vine Leaf Forearm mehndi design — real photo of henna on the forearm
+
+## Vine Leaf Forearm II
+- **Pin title:** Vine Leaf Forearm II Mehndi Design — Simple, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/vine-leaf-forearm-ii/ (Photo: InfoMofo, CC BY-SA 2.0)
+- **Alt text:** Vine Leaf Forearm II mehndi design — real photo of henna on the forearm
+
+## Floral Leaf Back Hand III
+- **Pin title:** Floral Leaf Back Hand III Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand-iii/ (Photo: marsupium photography, CC BY-SA 2.0)
+- **Alt text:** Floral Leaf Back Hand III mehndi design — real photo of henna on the back hand
+
+## Mandala Vine Both Hands
+- **Pin title:** Mandala Vine Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a simple mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-vine-both-hands/ (Photo: Sonaart, CC BY-SA 4.0)
+- **Alt text:** Mandala Vine Both Hands mehndi design — real photo of henna on the both hands
+
+## Bracelet Band Jaali Lattice Wrist
+- **Pin title:** Bracelet Band Jaali Lattice Wrist Mehndi Design — Simple, about 10 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a simple traditional mehndi design for the wrist — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bracelet-band-jaali-lattice-wrist/ (Photo: Alex Gaylon, CC BY-SA 2.0)
+- **Alt text:** Bracelet Band Jaali Lattice Wrist mehndi design — real photo of henna on the wrist
+
+## Arabic Vine Floral Back Hand II
+- **Pin title:** Arabic Vine Floral Back Hand II Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-floral-back-hand-ii/ (Photo: Mike from Vancouver, Canada, CC BY-SA 2.0)
+- **Alt text:** Arabic Vine Floral Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Dotwork Back Hand
+- **Pin title:** Floral Dotwork Back Hand Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-dotwork-back-hand/ (Photo: peter klashorst, CC BY 2.0)
+- **Alt text:** Floral Dotwork Back Hand mehndi design — real photo of henna on the back hand
+
+## Line Swirl Feet
+- **Pin title:** Line Swirl Feet Mehndi Design — Simple, about 15 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a simple modern minimal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/line-swirl-feet/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Line Swirl Feet mehndi design — real photo of henna on the feet
+
+## Arabic Vine Floral Back Hand III
+- **Pin title:** Arabic Vine Floral Back Hand III Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-floral-back-hand-iii/ (Photo: Ndharm7, CC BY-SA 4.0)
+- **Alt text:** Arabic Vine Floral Back Hand III mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Back Hand IV
+- **Pin title:** Floral Leaf Back Hand IV Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand-iv/ (Photo: JLTphotos, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Paisley Vine Palm
+- **Pin title:** Paisley Vine Palm Mehndi Design — Simple, about 15 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a simple traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-vine-palm/ (Photo: TWAS, CC BY-SA 2.0)
+- **Alt text:** Paisley Vine Palm mehndi design — real photo of henna on the front hand
+
+## Arabic Floral Leaf Both Hands
+- **Pin title:** Arabic Floral Leaf Both Hands Mehndi Design — Simple, about 25 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-leaf-both-hands/ (Photo: Dappasolomon001, CC BY-SA 4.0)
+- **Alt text:** Arabic Floral Leaf Both Hands mehndi design — real photo of henna on the both hands
+
+## Floral Swirl Palm
+- **Pin title:** Floral Swirl Palm Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-swirl-palm/ (Photo: Vinayaraj, CC BY-SA 4.0)
+- **Alt text:** Floral Swirl Palm mehndi design — real photo of henna on the front hand
+
+## Floral Swirl Palm II
+- **Pin title:** Floral Swirl Palm II Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-swirl-palm-ii/ (Photo: Vinayaraj, CC BY-SA 4.0)
+- **Alt text:** Floral Swirl Palm II mehndi design — real photo of henna on the front hand
+
+## Arabic Vine Leaf Back Hand III
+- **Pin title:** Arabic Vine Leaf Back Hand III Mehndi Design — Simple, about 15 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a simple arabic mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-leaf-back-hand-iii/ (Photo: Teresa Trimm, CC BY-SA 2.0)
+- **Alt text:** Arabic Vine Leaf Back Hand III mehndi design — real photo of henna on the back hand
+
+## Floral Vine Back Hand II
+- **Pin title:** Floral Vine Back Hand II Mehndi Design — Simple, about 15 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a simple floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-back-hand-ii/ (Photo: Fred Hsu, CC BY 2.0)
+- **Alt text:** Floral Vine Back Hand II mehndi design — real photo of henna on the back hand
+
+## Mandala Dotwork Back Hand II
+- **Pin title:** Mandala Dotwork Back Hand II Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand-ii/ (Photo: Jonny, CC BY 2.0)
+- **Alt text:** Mandala Dotwork Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Mandala Back Hand
+- **Pin title:** Floral Mandala Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-mandala-back-hand/ (Photo: Safafa, CC BY-SA 4.0)
+- **Alt text:** Floral Mandala Back Hand mehndi design — real photo of henna on the back hand
+
+## Rose Floral Feet
+- **Pin title:** Rose Floral Feet Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet mehndi design — real photo of henna on the feet
+
+## Rose Floral Forearm
+- **Pin title:** Rose Floral Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-forearm/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Forearm mehndi design — real photo of henna on the forearm
+
+## Mandala Paisley Back Hand
+- **Pin title:** Mandala Paisley Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-back-hand/ (Photo: ChiK, CC BY-SA 4.0)
+- **Alt text:** Mandala Paisley Back Hand mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Both Hands II
+- **Pin title:** Floral Leaf Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-both-hands-ii/ (Photo: Ajmer0927, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Both Hands II mehndi design — real photo of henna on the both hands
+
+## Arabic Paisley Floral Palm
+- **Pin title:** Arabic Paisley Floral Palm Mehndi Design — Medium, about 25 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-paisley-floral-palm/ (Photo: Vaishnavi chandak, CC BY-SA 3.0)
+- **Alt text:** Arabic Paisley Floral Palm mehndi design — real photo of henna on the front hand
+
+## Mandala Dotwork Back Hand III
+- **Pin title:** Mandala Dotwork Back Hand III Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand-iii/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Mandala Dotwork Back Hand III mehndi design — real photo of henna on the back hand
+
+## Mandala Dotwork Back Hand IV
+- **Pin title:** Mandala Dotwork Back Hand IV Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand-iv/ (Photo: marsupium photography, CC BY-SA 2.0)
+- **Alt text:** Mandala Dotwork Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Mandala Jaali Lattice Forearm
+- **Pin title:** Mandala Jaali Lattice Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-jaali-lattice-forearm/ (Photo: theilr, CC BY-SA 2.0)
+- **Alt text:** Mandala Jaali Lattice Forearm mehndi design — real photo of henna on the forearm
+
+## Mandala Jaali Lattice Back Hand
+- **Pin title:** Mandala Jaali Lattice Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-jaali-lattice-back-hand/ (Photo: theilr, CC BY-SA 2.0)
+- **Alt text:** Mandala Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
+
+## Mandala Feather Forearm
+- **Pin title:** Mandala Feather Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-feather-forearm/ (Photo: ashleyt, CC BY 2.0)
+- **Alt text:** Mandala Feather Forearm mehndi design — real photo of henna on the forearm
+
+## Mandala Floral Palm
+- **Pin title:** Mandala Floral Palm Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-floral-palm/ (Photo: grace_kat, CC BY-SA 2.0)
+- **Alt text:** Mandala Floral Palm mehndi design — real photo of henna on the front hand
+
+## Floral Vine Both Hands
+- **Pin title:** Floral Vine Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-both-hands/ (Photo: Ebiojo, CC BY-SA 4.0)
+- **Alt text:** Floral Vine Both Hands mehndi design — real photo of henna on the both hands
+
+## Mandala Paisley Back Hand II
+- **Pin title:** Mandala Paisley Back Hand II Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-back-hand-ii/ (Photo: Ajmer0927, CC BY-SA 4.0)
+- **Alt text:** Mandala Paisley Back Hand II mehndi design — real photo of henna on the back hand
+
+## Mandala Jaali Lattice Back Hand II
+- **Pin title:** Mandala Jaali Lattice Back Hand II Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-jaali-lattice-back-hand-ii/ (Photo: Sumaiya fathina, CC BY-SA 4.0)
+- **Alt text:** Mandala Jaali Lattice Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Swirl Forearm
+- **Pin title:** Floral Swirl Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-swirl-forearm/ (Photo: Daniel Msirikale, CC BY-SA 4.0)
+- **Alt text:** Floral Swirl Forearm mehndi design — real photo of henna on the forearm
+
+## Paisley Floral Both Hands
+- **Pin title:** Paisley Floral Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Both Hands mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Both Hands II
+- **Pin title:** Paisley Floral Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-ii/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Both Hands II mehndi design — real photo of henna on the both hands
+
+## Arabic Floral Vine Both Hands
+- **Pin title:** Arabic Floral Vine Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-vine-both-hands/ (Photo: FaithMwanyolo, CC BY-SA 4.0)
+- **Alt text:** Arabic Floral Vine Both Hands mehndi design — real photo of henna on the both hands
+
+## Mandala Paisley Back Hand III
+- **Pin title:** Mandala Paisley Back Hand III Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-back-hand-iii/ (Photo: Peroli Udhayakumar, CC BY-SA 4.0)
+- **Alt text:** Mandala Paisley Back Hand III mehndi design — real photo of henna on the back hand
+
+## Floral Swirl Feet
+- **Pin title:** Floral Swirl Feet Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-swirl-feet/ (Photo: Maryam Bello Shafi'i, CC0)
+- **Alt text:** Floral Swirl Feet mehndi design — real photo of henna on the feet
+
+## Floral Swirl Feet II
+- **Pin title:** Floral Swirl Feet II Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-swirl-feet-ii/ (Photo: Maryam Bello Shafi'i, CC0)
+- **Alt text:** Floral Swirl Feet II mehndi design — real photo of henna on the feet
+
+## Paisley Floral Back Hand
+- **Pin title:** Paisley Floral Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand/ (Photo: Zainubrazvi at English Wikipedia, Public domain)
+- **Alt text:** Paisley Floral Back Hand mehndi design — real photo of henna on the back hand
+
+## Mandala Floral Both Hands
+- **Pin title:** Mandala Floral Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-floral-both-hands/ (Photo: Ishan Mittal, CC BY-SA 4.0)
+- **Alt text:** Mandala Floral Both Hands mehndi design — real photo of henna on the both hands
+
+## Mandala Dotwork Back Hand V
+- **Pin title:** Mandala Dotwork Back Hand V Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Dotwork Back Hand V mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Feet
+- **Pin title:** Floral Leaf Feet Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet/ (Photo: Bjørn Christian Tørrissen, CC BY-SA 3.0)
+- **Alt text:** Floral Leaf Feet mehndi design — real photo of henna on the feet
+
+## Jaali Lattice Paisley Both Hands
+- **Pin title:** Jaali Lattice Paisley Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-both-hands/ (Photo: FaithMwanyolo, CC BY-SA 4.0)
+- **Alt text:** Jaali Lattice Paisley Both Hands mehndi design — real photo of henna on the both hands
+
+## Bridal Floral Paisley Both Hands
+- **Pin title:** Bridal Floral Paisley Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a medium bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-floral-paisley-both-hands/ (Photo: Kritzolina, CC BY-SA 4.0)
+- **Alt text:** Bridal Floral Paisley Both Hands mehndi design — real photo of henna on the both hands
+
+## Floral Mandala Back Hand II
+- **Pin title:** Floral Mandala Back Hand II Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-mandala-back-hand-ii/ (Photo: Kritzolina, CC BY-SA 4.0)
+- **Alt text:** Floral Mandala Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Paisley Both Hands
+- **Pin title:** Floral Paisley Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-both-hands/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Both Hands mehndi design — real photo of henna on the both hands
+
+## Floral Paisley Both Hands II
+- **Pin title:** Floral Paisley Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-both-hands-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Both Hands II mehndi design — real photo of henna on the both hands
+
+## Floral Leaf Feet II
+- **Pin title:** Floral Leaf Feet II Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Feet II mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet II
+- **Pin title:** Rose Floral Feet II Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet II mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet III
+- **Pin title:** Rose Floral Feet III Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet III mehndi design — real photo of henna on the feet
+
+## Rose Floral Palm
+- **Pin title:** Rose Floral Palm Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-palm/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Palm mehndi design — real photo of henna on the front hand
+
+## Floral Leaf Feet III
+- **Pin title:** Floral Leaf Feet III Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Feet III mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet IV
+- **Pin title:** Rose Floral Feet IV Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet IV mehndi design — real photo of henna on the feet
+
+## Rose Floral Palm II
+- **Pin title:** Rose Floral Palm II Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-palm-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Palm II mehndi design — real photo of henna on the front hand
+
+## Rose Floral Palm III
+- **Pin title:** Rose Floral Palm III Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-palm-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Palm III mehndi design — real photo of henna on the front hand
+
+## Rose Floral Back Hand
+- **Pin title:** Rose Floral Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-back-hand/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Back Hand mehndi design — real photo of henna on the back hand
+
+## Rose Floral Back Hand II
+- **Pin title:** Rose Floral Back Hand II Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-back-hand-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Back Hand II mehndi design — real photo of henna on the back hand
+
+## Rose Floral Feet V
+- **Pin title:** Rose Floral Feet V Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet V mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet VI
+- **Pin title:** Rose Floral Feet VI Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet VI mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet VII
+- **Pin title:** Rose Floral Feet VII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet VII mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet VIII
+- **Pin title:** Rose Floral Feet VIII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-viii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet VIII mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet IX
+- **Pin title:** Rose Floral Feet IX Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-ix/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet IX mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet X
+- **Pin title:** Rose Floral Feet X Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-x/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet X mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XI
+- **Pin title:** Rose Floral Feet XI Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XI mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XII
+- **Pin title:** Rose Floral Feet XII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XII mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XIII
+- **Pin title:** Rose Floral Feet XIII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xiii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XIII mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XIV
+- **Pin title:** Rose Floral Feet XIV Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xiv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XIV mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XV
+- **Pin title:** Rose Floral Feet XV Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XV mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XVI
+- **Pin title:** Rose Floral Feet XVI Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xvi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XVI mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XVII
+- **Pin title:** Rose Floral Feet XVII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xvii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XVII mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XVIII
+- **Pin title:** Rose Floral Feet XVIII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xviii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XVIII mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XIX
+- **Pin title:** Rose Floral Feet XIX Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xix/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XIX mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet XX
+- **Pin title:** Rose Floral Feet XX Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-xx/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet XX mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet 21
+- **Pin title:** Rose Floral Feet 21 Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-21/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet 21 mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet 22
+- **Pin title:** Rose Floral Feet 22 Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-22/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet 22 mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet 23
+- **Pin title:** Rose Floral Feet 23 Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-23/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet 23 mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet 24
+- **Pin title:** Rose Floral Feet 24 Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-24/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet 24 mehndi design — real photo of henna on the feet
+
+## Rose Floral Feet 25
+- **Pin title:** Rose Floral Feet 25 Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-feet-25/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Feet 25 mehndi design — real photo of henna on the feet
+
+## Mandala Fingertip Palm
+- **Pin title:** Mandala Fingertip Palm Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-fingertip-palm/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Fingertip Palm mehndi design — real photo of henna on the front hand
+
+## Mandala Fingertip Palm II
+- **Pin title:** Mandala Fingertip Palm II Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-fingertip-palm-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Fingertip Palm II mehndi design — real photo of henna on the front hand
+
+## Mandala Fingertip Palm III
+- **Pin title:** Mandala Fingertip Palm III Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-fingertip-palm-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Fingertip Palm III mehndi design — real photo of henna on the front hand
+
+## Mandala Fingertip Palm IV
+- **Pin title:** Mandala Fingertip Palm IV Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-fingertip-palm-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Mandala Fingertip Palm IV mehndi design — real photo of henna on the front hand
+
+## Floral Paisley Both Hands III
+- **Pin title:** Floral Paisley Both Hands III Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-both-hands-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Both Hands III mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Back Hand II
+- **Pin title:** Paisley Floral Back Hand II Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Paisley Both Hands IV
+- **Pin title:** Floral Paisley Both Hands IV Mehndi Design — Medium, about 40 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-both-hands-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Both Hands IV mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Both Hands III
+- **Pin title:** Paisley Floral Both Hands III Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-iii/ (Photo: Tish Madesh, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Both Hands III mehndi design — real photo of henna on the both hands
+
+## Floral Paisley Feet
+- **Pin title:** Floral Paisley Feet Mehndi Design — Medium, about 20 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-feet/ (Photo: Noranina, CC BY-SA 3.0)
+- **Alt text:** Floral Paisley Feet mehndi design — real photo of henna on the feet
+
+## Moroccan Geometric Floral Forearm
+- **Pin title:** Moroccan Geometric Floral Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a medium moroccan mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-geometric-floral-forearm/ (Photo: Aman Agrahari, CC BY-SA 4.0)
+- **Alt text:** Moroccan Geometric Floral Forearm mehndi design — real photo of henna on the forearm
+
+## Floral Mandala Palm
+- **Pin title:** Floral Mandala Palm Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-mandala-palm/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Floral Mandala Palm mehndi design — real photo of henna on the front hand
+
+## Floral Leaf Both Hands III
+- **Pin title:** Floral Leaf Both Hands III Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-both-hands-iii/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Both Hands III mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Palm
+- **Pin title:** Paisley Floral Palm Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-palm/ (Photo: Nileshkongere491, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Palm mehndi design — real photo of henna on the front hand
+
+## Mandala Jaali Lattice Back Hand III
+- **Pin title:** Mandala Jaali Lattice Back Hand III Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-jaali-lattice-back-hand-iii/ (Photo: RonRubs, CC BY 4.0)
+- **Alt text:** Mandala Jaali Lattice Back Hand III mehndi design — real photo of henna on the back hand
+
+## Paisley Jaali Lattice Back Hand
+- **Pin title:** Paisley Jaali Lattice Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-back-hand/ (Photo: Manojkumar Subramani, CC BY-SA 4.0)
+- **Alt text:** Paisley Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
+
+## Moroccan Jaali Lattice Grid Feet
+- **Pin title:** Moroccan Jaali Lattice Grid Feet Mehndi Design — Medium, about 20 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a medium moroccan mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-jaali-lattice-grid-feet/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Moroccan Jaali Lattice Grid Feet mehndi design — real photo of henna on the feet
+
+## Mandala Dotwork Both Hands III
+- **Pin title:** Mandala Dotwork Both Hands III Mehndi Design — Medium, about 40 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-both-hands-iii/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Mandala Dotwork Both Hands III mehndi design — real photo of henna on the both hands
+
+## Jaali Lattice Grid Feet
+- **Pin title:** Jaali Lattice Grid Feet Mehndi Design — Medium, about 20 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-grid-feet/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Jaali Lattice Grid Feet mehndi design — real photo of henna on the feet
+
+## Moroccan Jaali Lattice Grid Forearm
+- **Pin title:** Moroccan Jaali Lattice Grid Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a medium moroccan mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-jaali-lattice-grid-forearm/ (Photo: Santhosh annakili, CC0)
+- **Alt text:** Moroccan Jaali Lattice Grid Forearm mehndi design — real photo of henna on the forearm
+
+## Arabic Paisley Vine Both Hands II
+- **Pin title:** Arabic Paisley Vine Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-paisley-vine-both-hands-ii/ (Photo: AKS.9955, CC BY-SA 4.0)
+- **Alt text:** Arabic Paisley Vine Both Hands II mehndi design — real photo of henna on the both hands
+
+## Floral Paisley Forearm
+- **Pin title:** Floral Paisley Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-forearm/ (Photo: Ilona's Henna 'n' Stuff, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Forearm mehndi design — real photo of henna on the forearm
+
+## Mandala Dotwork Back Hand VI
+- **Pin title:** Mandala Dotwork Back Hand VI Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand-vi/ (Photo: Msansari4011, CC BY-SA 4.0)
+- **Alt text:** Mandala Dotwork Back Hand VI mehndi design — real photo of henna on the back hand
+
+## Mandala Bracelet Band Forearm
+- **Pin title:** Mandala Bracelet Band Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-bracelet-band-forearm/ (Photo: Obusaranya sekar, CC0)
+- **Alt text:** Mandala Bracelet Band Forearm mehndi design — real photo of henna on the forearm
+
+## Jaali Lattice Dotwork Both Hands
+- **Pin title:** Jaali Lattice Dotwork Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-dotwork-both-hands/ (Photo: AKS.9955, CC BY-SA 4.0)
+- **Alt text:** Jaali Lattice Dotwork Both Hands mehndi design — real photo of henna on the both hands
+
+## Floral Paisley Both Hands V
+- **Pin title:** Floral Paisley Both Hands V Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-both-hands-v/ (Photo: Sutha Kamal, CC BY-SA 2.0)
+- **Alt text:** Floral Paisley Both Hands V mehndi design — real photo of henna on the both hands
+
+## Floral Paisley Back Hand
+- **Pin title:** Floral Paisley Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-back-hand/ (Photo: Norababa, CC BY-SA 3.0)
+- **Alt text:** Floral Paisley Back Hand mehndi design — real photo of henna on the back hand
+
+## Leaf Vine Back Hand
+- **Pin title:** Leaf Vine Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/leaf-vine-back-hand/ (Photo: Sujit kumar, CC BY-SA 4.0)
+- **Alt text:** Leaf Vine Back Hand mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Palm II
+- **Pin title:** Paisley Floral Palm II Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-palm-ii/ (Photo: Manju Thilagavathi, CC0)
+- **Alt text:** Paisley Floral Palm II mehndi design — real photo of henna on the front hand
+
+## Arabic Paisley Swirl Forearm
+- **Pin title:** Arabic Paisley Swirl Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-paisley-swirl-forearm/ (Photo: Deeshini14, CC BY 4.0)
+- **Alt text:** Arabic Paisley Swirl Forearm mehndi design — real photo of henna on the forearm
+
+## Floral Paisley Legs
+- **Pin title:** Floral Paisley Legs Mehndi Design — Medium, about 30 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the legs — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-legs/ (Photo: Yann Forget, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Legs mehndi design — real photo of henna on the legs
+
+## Floral Vine Both Hands II
+- **Pin title:** Floral Vine Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-both-hands-ii/ (Photo: Bhakti Henna, CC BY 2.0)
+- **Alt text:** Floral Vine Both Hands II mehndi design — real photo of henna on the both hands
+
+## Floral Mandala Palm II
+- **Pin title:** Floral Mandala Palm II Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-mandala-palm-ii/ (Photo: nupurbarua, CC BY 2.0)
+- **Alt text:** Floral Mandala Palm II mehndi design — real photo of henna on the front hand
+
+## Mandala Floral Both Hands II
+- **Pin title:** Mandala Floral Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-floral-both-hands-ii/ (Photo: Nishant Kapadiya, CC0 1.0)
+- **Alt text:** Mandala Floral Both Hands II mehndi design — real photo of henna on the both hands
+
+## Mandala Bracelet Band Back Hand
+- **Pin title:** Mandala Bracelet Band Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-bracelet-band-back-hand/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Mandala Bracelet Band Back Hand mehndi design — real photo of henna on the back hand
+
+## Moroccan Geometric Grid Palm
+- **Pin title:** Moroccan Geometric Grid Palm Mehndi Design — Medium, about 25 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a medium moroccan mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-geometric-grid-palm/ (Photo: CasparGirl, CC BY 2.0)
+- **Alt text:** Moroccan Geometric Grid Palm mehndi design — real photo of henna on the front hand
+
+## Mandala Dotwork Back Hand VII
+- **Pin title:** Mandala Dotwork Back Hand VII Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-dotwork-back-hand-vii/ (Photo: Asiya Qureshi, CC BY 2.0)
+- **Alt text:** Mandala Dotwork Back Hand VII mehndi design — real photo of henna on the back hand
+
+## Floral Vine Both Hands III
+- **Pin title:** Floral Vine Both Hands III Mehndi Design — Medium, about 40 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-both-hands-iii/ (Photo: hydro-xy, CC BY-SA 2.0)
+- **Alt text:** Floral Vine Both Hands III mehndi design — real photo of henna on the both hands
+
+## Floral Leaf Back Hand V
+- **Pin title:** Floral Leaf Back Hand V Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand-v/ (Photo: mikecogh, CC BY-SA 2.0)
+- **Alt text:** Floral Leaf Back Hand V mehndi design — real photo of henna on the back hand
+
+## Vine Leaf Feet
+- **Pin title:** Vine Leaf Feet Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/vine-leaf-feet/ (Photo: Woodlouse, CC BY-SA 2.0)
+- **Alt text:** Vine Leaf Feet mehndi design — real photo of henna on the feet
+
+## Anklet Toe Feet
+- **Pin title:** Anklet Toe Feet Mehndi Design — Medium, about 20 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/anklet-toe-feet/ (Photo: Bhakti Henna, CC BY 2.0)
+- **Alt text:** Anklet Toe Feet mehndi design — real photo of henna on the feet
+
+## Jaali Lattice Paisley Feet
+- **Pin title:** Jaali Lattice Paisley Feet Mehndi Design — Medium, about 20 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-feet/ (Photo: Hiral Henna, CC BY 2.0)
+- **Alt text:** Jaali Lattice Paisley Feet mehndi design — real photo of henna on the feet
+
+## Paisley Floral Palm III
+- **Pin title:** Paisley Floral Palm III Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-palm-iii/ (Photo: 4nitsirk, CC BY-SA 2.0)
+- **Alt text:** Paisley Floral Palm III mehndi design — real photo of henna on the front hand
+
+## Floral Vine Wrist
+- **Pin title:** Floral Vine Wrist Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the wrist — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-wrist/ (Photo: InfoMofo, CC BY-SA 2.0)
+- **Alt text:** Floral Vine Wrist mehndi design — real photo of henna on the wrist
+
+## Bracelet Band Anklet Feet
+- **Pin title:** Bracelet Band Anklet Feet Mehndi Design — Medium, about 20 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bracelet-band-anklet-feet/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Bracelet Band Anklet Feet mehndi design — real photo of henna on the feet
+
+## Paisley Floral Both Hands IV
+- **Pin title:** Paisley Floral Both Hands IV Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-iv/ (Photo: Hrish 'dhempe' Thota, CC BY 2.0)
+- **Alt text:** Paisley Floral Both Hands IV mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Back Hand III
+- **Pin title:** Paisley Floral Back Hand III Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-iii/ (Photo: Jonashtand, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand III mehndi design — real photo of henna on the back hand
+
+## Jaali Lattice Dotwork Feet
+- **Pin title:** Jaali Lattice Dotwork Feet Mehndi Design — Medium, about 20 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-dotwork-feet/ (Photo: kunjan detroja from Mumbai, Maharastra, India, CC BY-SA 2.0)
+- **Alt text:** Jaali Lattice Dotwork Feet mehndi design — real photo of henna on the feet
+
+## Arabic Floral Vine Both Hands II
+- **Pin title:** Arabic Floral Vine Both Hands II Mehndi Design — Medium, about 40 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-floral-vine-both-hands-ii/ (Photo: McKay Savage from Chennai, India, CC BY 2.0)
+- **Alt text:** Arabic Floral Vine Both Hands II mehndi design — real photo of henna on the both hands
+
+## Paisley Swirl Palm
+- **Pin title:** Paisley Swirl Palm Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-swirl-palm/ (Photo: Sumaiya fathina, CC BY-SA 4.0)
+- **Alt text:** Paisley Swirl Palm mehndi design — real photo of henna on the front hand
+
+## Paisley Floral Back Hand IV
+- **Pin title:** Paisley Floral Back Hand IV Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-iv/ (Photo: Lahoucine Amgour, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand V
+- **Pin title:** Paisley Floral Back Hand V Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-v/ (Photo: Gambar indonesia, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand V mehndi design — real photo of henna on the back hand
+
+## Floral Paisley Palm
+- **Pin title:** Floral Paisley Palm Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-palm/ (Photo: Rajettan, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Palm mehndi design — real photo of henna on the front hand
+
+## Floral Leaf Back Hand VI
+- **Pin title:** Floral Leaf Back Hand VI Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand-vi/ (Photo: Tish Madesh, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Back Hand VI mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand VI
+- **Pin title:** Paisley Floral Back Hand VI Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-vi/ (Photo: Sutha Kamal, CC BY-SA 2.0)
+- **Alt text:** Paisley Floral Back Hand VI mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand VII
+- **Pin title:** Paisley Floral Back Hand VII Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-vii/ (Photo: TWAS, CC BY-SA 2.0)
+- **Alt text:** Paisley Floral Back Hand VII mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Both Hands V
+- **Pin title:** Paisley Floral Both Hands V Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-v/ (Photo: Sistak, CC BY-SA 2.0)
+- **Alt text:** Paisley Floral Both Hands V mehndi design — real photo of henna on the both hands
+
+## Floral Leaf Feet IV
+- **Pin title:** Floral Leaf Feet IV Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Feet IV mehndi design — real photo of henna on the feet
+
+## Floral Leaf Feet V
+- **Pin title:** Floral Leaf Feet V Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Feet V mehndi design — real photo of henna on the feet
+
+## Floral Leaf Feet VI
+- **Pin title:** Floral Leaf Feet VI Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Feet VI mehndi design — real photo of henna on the feet
+
+## Floral Leaf Feet VII
+- **Pin title:** Floral Leaf Feet VII Mehndi Design — Medium, about 20 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-feet-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Feet VII mehndi design — real photo of henna on the feet
+
+## Paisley Floral Back Hand VIII
+- **Pin title:** Paisley Floral Back Hand VIII Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-viii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand VIII mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand IX
+- **Pin title:** Paisley Floral Back Hand IX Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-ix/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand IX mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand X
+- **Pin title:** Paisley Floral Back Hand X Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-x/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand X mehndi design — real photo of henna on the back hand
+
+## Arabic Vine Leaf Both Hands
+- **Pin title:** Arabic Vine Leaf Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-vine-leaf-both-hands/ (Photo: Almaddy2022, CC BY-SA 4.0)
+- **Alt text:** Arabic Vine Leaf Both Hands mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Both Hands VI
+- **Pin title:** Paisley Floral Both Hands VI Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-vi/ (Photo: Sonal bhosale, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Both Hands VI mehndi design — real photo of henna on the both hands
+
+## Paisley Jaali Lattice Forearm
+- **Pin title:** Paisley Jaali Lattice Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-forearm/ (Photo: Mahusumi3883, CC BY-SA 4.0)
+- **Alt text:** Paisley Jaali Lattice Forearm mehndi design — real photo of henna on the forearm
+
+## Bracelet Band Geometric Forearm
+- **Pin title:** Bracelet Band Geometric Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bracelet-band-geometric-forearm/ (Photo: Shalini krishnan, CC0)
+- **Alt text:** Bracelet Band Geometric Forearm mehndi design — real photo of henna on the forearm
+
+## Jaali Lattice Paisley Forearm
+- **Pin title:** Jaali Lattice Paisley Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-forearm/ (Photo: Nickispeaki, CC BY-SA 4.0)
+- **Alt text:** Jaali Lattice Paisley Forearm mehndi design — real photo of henna on the forearm
+
+## Floral Vine Both Hands IV
+- **Pin title:** Floral Vine Both Hands IV Mehndi Design — Medium, about 40 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-vine-both-hands-iv/ (Photo: dlisbona, CC BY 2.0)
+- **Alt text:** Floral Vine Both Hands IV mehndi design — real photo of henna on the both hands
+
+## Anklet Jaali Lattice Feet
+- **Pin title:** Anklet Jaali Lattice Feet Mehndi Design — Medium, about 20 min
+- **Board:** Modern minimal mehndi designs
+- **Description:** Real photo of a medium modern minimal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/anklet-jaali-lattice-feet/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Anklet Jaali Lattice Feet mehndi design — real photo of henna on the feet
+
+## Jaali Lattice Border Band Back Hand
+- **Pin title:** Jaali Lattice Border Band Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-border-band-back-hand/ (Photo: codersquid, CC BY-SA 2.0)
+- **Alt text:** Jaali Lattice Border Band Back Hand mehndi design — real photo of henna on the back hand
+
+## Floral Swirl Back Hand
+- **Pin title:** Floral Swirl Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-swirl-back-hand/ (Photo: sLENGfJES, CC BY 2.0)
+- **Alt text:** Floral Swirl Back Hand mehndi design — real photo of henna on the back hand
+
+## Jaali Lattice Paisley Palm
+- **Pin title:** Jaali Lattice Paisley Palm Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-palm/ (Photo: slgckgc, CC BY 2.0)
+- **Alt text:** Jaali Lattice Paisley Palm mehndi design — real photo of henna on the front hand
+
+## Arabic Paisley Swirl Full Arm
+- **Pin title:** Arabic Paisley Swirl Full Arm Mehndi Design — Medium, about 35 min
+- **Board:** Arabic mehndi designs
+- **Description:** Real photo of a medium arabic mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/arabic-paisley-swirl-full-arm/ (Photo: annulla, CC BY-SA 2.0)
+- **Alt text:** Arabic Paisley Swirl Full Arm mehndi design — real photo of henna on the full arm
+
+## Paisley Swirl Back Hand
+- **Pin title:** Paisley Swirl Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-swirl-back-hand/ (Photo: Tim Pierce, CC BY 2.0)
+- **Alt text:** Paisley Swirl Back Hand mehndi design — real photo of henna on the back hand
+
+## Jaali Lattice Floral Forearm
+- **Pin title:** Jaali Lattice Floral Forearm Mehndi Design — Medium, about 30 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-floral-forearm/ (Photo: Franklin Park Library, CC BY 2.0)
+- **Alt text:** Jaali Lattice Floral Forearm mehndi design — real photo of henna on the forearm
+
+## Mandala Floral Back Hand
+- **Pin title:** Mandala Floral Back Hand Mehndi Design — Medium, about 25 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a medium mandala mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-floral-back-hand/ (Photo: Franklin Park Library, CC BY 2.0)
+- **Alt text:** Mandala Floral Back Hand mehndi design — real photo of henna on the back hand
+
+## Paisley Vine Both Hands
+- **Pin title:** Paisley Vine Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-vine-both-hands/ (Photo: Fred Hsu, CC BY 2.0)
+- **Alt text:** Paisley Vine Both Hands mehndi design — real photo of henna on the both hands
+
+## Jaali Lattice Bracelet Band Both Hands
+- **Pin title:** Jaali Lattice Bracelet Band Both Hands Mehndi Design — Medium, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a medium traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-bracelet-band-both-hands/ (Photo: nparekhcards, CC BY-SA 2.0)
+- **Alt text:** Jaali Lattice Bracelet Band Both Hands mehndi design — real photo of henna on the both hands
+
+## Moroccan Geometric Diamond Palm
+- **Pin title:** Moroccan Geometric Diamond Palm Mehndi Design — Medium, about 25 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a medium moroccan mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-geometric-diamond-palm/ (Photo: Kamala L, CC BY-SA 2.0)
+- **Alt text:** Moroccan Geometric Diamond Palm mehndi design — real photo of henna on the front hand
+
+## Rose Floral Back Hand III
+- **Pin title:** Rose Floral Back Hand III Mehndi Design — Medium, about 25 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a medium floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-back-hand-iii/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Rose Floral Back Hand III mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Back Hand
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Back Hand II
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand II Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand-ii/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand II mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Both Hands
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands/ (Photo: Sonaart, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands mehndi design — real photo of henna on the both hands
+
+## Peacock Feather Jaali Lattice Back Hand
+- **Pin title:** Peacock Feather Jaali Lattice Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-jaali-lattice-back-hand/ (Photo: Thamizhpparithi Maari, CC BY-SA 4.0)
+- **Alt text:** Peacock Feather Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
+
+## Bridal Jaali Lattice Paisley Back Hand
+- **Pin title:** Bridal Jaali Lattice Paisley Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-back-hand/ (Photo: Apurv013, CC0)
+- **Alt text:** Bridal Jaali Lattice Paisley Back Hand mehndi design — real photo of henna on the back hand
+
+## Bridal Mandala Floral Full Arm
+- **Pin title:** Bridal Mandala Floral Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-floral-full-arm/ (Photo: Jugni, CC BY-SA 3.0)
+- **Alt text:** Bridal Mandala Floral Full Arm mehndi design — real photo of henna on the full arm
+
+## Paisley Floral Both Hands VII
+- **Pin title:** Paisley Floral Both Hands VII Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-vii/ (Photo: Sameer Goyal Jaipur, CC BY-SA 2.0)
+- **Alt text:** Paisley Floral Both Hands VII mehndi design — real photo of henna on the both hands
+
+## Paisley Jaali Lattice Palm
+- **Pin title:** Paisley Jaali Lattice Palm Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-palm/ (Photo: sakeeb, CC BY 2.0)
+- **Alt text:** Paisley Jaali Lattice Palm mehndi design — real photo of henna on the front hand
+
+## Jaali Lattice Floral Back Hand
+- **Pin title:** Jaali Lattice Floral Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-floral-back-hand/ (Photo: marsupium photography, CC BY-SA 2.0)
+- **Alt text:** Jaali Lattice Floral Back Hand mehndi design — real photo of henna on the back hand
+
+## Paisley Jaali Lattice Back Hand II
+- **Pin title:** Paisley Jaali Lattice Back Hand II Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-back-hand-ii/ (Photo: josh-rodriguez, CC BY-SA 2.0)
+- **Alt text:** Paisley Jaali Lattice Back Hand II mehndi design — real photo of henna on the back hand
+
+## Paisley Jaali Lattice Both Hands
+- **Pin title:** Paisley Jaali Lattice Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-both-hands/ (Photo: divya_, CC BY-SA 2.0)
+- **Alt text:** Paisley Jaali Lattice Both Hands mehndi design — real photo of henna on the both hands
+
+## Jaali Lattice Checker Feet
+- **Pin title:** Jaali Lattice Checker Feet Mehndi Design — Detailed, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-checker-feet/ (Photo: videek, Public Domain Mark 1.0)
+- **Alt text:** Jaali Lattice Checker Feet mehndi design — real photo of henna on the feet
+
+## Mandala Floral Both Hands III
+- **Pin title:** Mandala Floral Both Hands III Mehndi Design — Detailed, about 70 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a detailed mandala mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-floral-both-hands-iii/ (Photo: gauravnemade, CC BY-SA 2.0)
+- **Alt text:** Mandala Floral Both Hands III mehndi design — real photo of henna on the both hands
+
+## Paisley Mandala Back Hand
+- **Pin title:** Paisley Mandala Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-mandala-back-hand/ (Photo: Kazarelth, CC BY-SA 2.0)
+- **Alt text:** Paisley Mandala Back Hand mehndi design — real photo of henna on the back hand
+
+## Paisley Jaali Lattice Palm II
+- **Pin title:** Paisley Jaali Lattice Palm II Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-palm-ii/ (Photo: Thamizhpparithi Maari, CC BY-SA 3.0)
+- **Alt text:** Paisley Jaali Lattice Palm II mehndi design — real photo of henna on the front hand
+
+## Mandala Paisley Palm
+- **Pin title:** Mandala Paisley Palm Mehndi Design — Detailed, about 45 min
+- **Board:** Mandala mehndi designs
+- **Description:** Real photo of a detailed mandala mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-palm/ (Photo: Thamizhpparithi Maari, CC BY-SA 3.0)
+- **Alt text:** Mandala Paisley Palm mehndi design — real photo of henna on the front hand
+
+## Floral Leaf Full Arm
+- **Pin title:** Floral Leaf Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-full-arm/ (Photo: Praveenapraviii, CC0)
+- **Alt text:** Floral Leaf Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm/ (Photo: Phadke09, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Back Hand III
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand III Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand-iii/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand III mehndi design — real photo of henna on the back hand
+
+## Bridal Mandala Paisley Back Hand
+- **Pin title:** Bridal Mandala Paisley Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-paisley-back-hand/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Mandala Paisley Back Hand mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Back Hand IV
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand IV Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand-iv/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Floral Paisley Both Hands VI
+- **Pin title:** Floral Paisley Both Hands VI Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-both-hands-vi/ (Photo: Iramuthusamy, CC BY-SA 3.0)
+- **Alt text:** Floral Paisley Both Hands VI mehndi design — real photo of henna on the both hands
+
+## Rose Floral Back Hand IV
+- **Pin title:** Rose Floral Back Hand IV Mehndi Design — Detailed, about 45 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-back-hand-iv/ (Photo: Praveenapraviii, CC0)
+- **Alt text:** Rose Floral Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Both Hands II
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands II Mehndi Design — Detailed, about 70 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-ii/ (Photo: Gayu Subramani, CC BY 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands II mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Both Hands VIII
+- **Pin title:** Paisley Floral Both Hands VIII Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-viii/ (Photo: Rainer Halama, CC BY-SA 3.0)
+- **Alt text:** Paisley Floral Both Hands VIII mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Paisley Back Hand II
+- **Pin title:** Bridal Jaali Lattice Paisley Back Hand II Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-back-hand-ii/ (Photo: Thamizhpparithi Maari, CC BY-SA 3.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Back Hand II mehndi design — real photo of henna on the back hand
+
+## Floral Leaf Back Hand VII
+- **Pin title:** Floral Leaf Back Hand VII Mehndi Design — Detailed, about 45 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-leaf-back-hand-vii/ (Photo: Tish Madesh, CC BY-SA 4.0)
+- **Alt text:** Floral Leaf Back Hand VII mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Both Hands III
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands III Mehndi Design — Detailed, about 70 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-iii/ (Photo: Ishan Mittal, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands III mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Anklet Feet
+- **Pin title:** Bridal Jaali Lattice Anklet Feet Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-anklet-feet/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Anklet Feet mehndi design — real photo of henna on the feet
+
+## Bridal Paisley Jaali Lattice Back Hand V
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand V Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand-v/ (Photo: Noranina, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand V mehndi design — real photo of henna on the back hand
+
+## Floral Lotus Both Hands
+- **Pin title:** Floral Lotus Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-lotus-both-hands/ (Photo: Almaddy2022, CC BY-SA 4.0)
+- **Alt text:** Floral Lotus Both Hands mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Floral Feet
+- **Pin title:** Bridal Jaali Lattice Floral Feet Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet II
+- **Pin title:** Bridal Jaali Lattice Floral Feet II Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet II mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet III
+- **Pin title:** Bridal Jaali Lattice Floral Feet III Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet III mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet IV
+- **Pin title:** Bridal Jaali Lattice Floral Feet IV Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet IV mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet V
+- **Pin title:** Bridal Jaali Lattice Floral Feet V Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet V mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet VI
+- **Pin title:** Bridal Jaali Lattice Floral Feet VI Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet VI mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet VII
+- **Pin title:** Bridal Jaali Lattice Floral Feet VII Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet VII mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Floral Feet VIII
+- **Pin title:** Bridal Jaali Lattice Floral Feet VIII Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-feet-viii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Floral Feet VIII mehndi design — real photo of henna on the feet
+
+## Rose Floral Full Arm
+- **Pin title:** Rose Floral Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-full-arm/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Full Arm mehndi design — real photo of henna on the full arm
+
+## Rose Floral Full Arm II
+- **Pin title:** Rose Floral Full Arm II Mehndi Design — Detailed, about 65 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-full-arm-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Full Arm II mehndi design — real photo of henna on the full arm
+
+## Rose Floral Both Hands
+- **Pin title:** Rose Floral Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands mehndi design — real photo of henna on the both hands
+
+## Rose Floral Both Hands II
+- **Pin title:** Rose Floral Both Hands II Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands II mehndi design — real photo of henna on the both hands
+
+## Rose Floral Both Hands III
+- **Pin title:** Rose Floral Both Hands III Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands III mehndi design — real photo of henna on the both hands
+
+## Rose Floral Both Hands IV
+- **Pin title:** Rose Floral Both Hands IV Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands IV mehndi design — real photo of henna on the both hands
+
+## Rose Floral Both Hands V
+- **Pin title:** Rose Floral Both Hands V Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands V mehndi design — real photo of henna on the both hands
+
+## Rose Floral Both Hands VI
+- **Pin title:** Rose Floral Both Hands VI Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands VI mehndi design — real photo of henna on the both hands
+
+## Rose Floral Both Hands VII
+- **Pin title:** Rose Floral Both Hands VII Mehndi Design — Detailed, about 70 min
+- **Board:** Floral mehndi designs
+- **Description:** Real photo of a detailed floral mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/rose-floral-both-hands-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Rose Floral Both Hands VII mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Back Hand VI
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand VI Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand VI mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Jaali Lattice Back Hand VII
+- **Pin title:** Bridal Paisley Jaali Lattice Back Hand VII Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-back-hand-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Back Hand VII mehndi design — real photo of henna on the back hand
+
+## Paisley Swirl Both Hands
+- **Pin title:** Paisley Swirl Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-swirl-both-hands/ (Photo: Jahanzaib Ali karachi, CC BY-SA 4.0)
+- **Alt text:** Paisley Swirl Both Hands mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Both Hands IX
+- **Pin title:** Paisley Floral Both Hands IX Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-ix/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Both Hands IX mehndi design — real photo of henna on the both hands
+
+## Peacock Feather Mandala Full Arm
+- **Pin title:** Peacock Feather Mandala Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-mandala-full-arm/ (Photo: रोहित साव27, CC BY-SA 4.0)
+- **Alt text:** Peacock Feather Mandala Full Arm mehndi design — real photo of henna on the full arm
+
+## Peacock Feather Jaali Lattice Back Hand II
+- **Pin title:** Peacock Feather Jaali Lattice Back Hand II Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-jaali-lattice-back-hand-ii/ (Photo: Nikhita Prabakaran, CC0)
+- **Alt text:** Peacock Feather Jaali Lattice Back Hand II mehndi design — real photo of henna on the back hand
+
+## Bridal Paisley Floral Both Hands
+- **Pin title:** Bridal Paisley Floral Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-both-hands/ (Photo: Unknown photographer, Public domain)
+- **Alt text:** Bridal Paisley Floral Both Hands mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Palm IV
+- **Pin title:** Paisley Floral Palm IV Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-palm-iv/ (Photo: Nikhita Prabakaran, CC0)
+- **Alt text:** Paisley Floral Palm IV mehndi design — real photo of henna on the front hand
+
+## Paisley Floral Full Arm
+- **Pin title:** Paisley Floral Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-full-arm/ (Photo: Thamizhpparithi Maari, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Floral Feet
+- **Pin title:** Bridal Paisley Floral Feet Mehndi Design — Detailed, about 40 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-feet/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Feet mehndi design — real photo of henna on the feet
+
+## Peacock Feather Paisley Feet
+- **Pin title:** Peacock Feather Paisley Feet Mehndi Design — Detailed, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-paisley-feet/ (Photo: Madhu ghorawat, CC BY-SA 4.0)
+- **Alt text:** Peacock Feather Paisley Feet mehndi design — real photo of henna on the feet
+
+## Paisley Floral Both Hands X
+- **Pin title:** Paisley Floral Both Hands X Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-x/ (Photo: 6tann, CC BY-SA 3.0)
+- **Alt text:** Paisley Floral Both Hands X mehndi design — real photo of henna on the both hands
+
+## Mandala Paisley Forearm
+- **Pin title:** Mandala Paisley Forearm Mehndi Design — Detailed, about 55 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-forearm/ (Photo: Akshaya Soundararajan, CC BY-SA 4.0)
+- **Alt text:** Mandala Paisley Forearm mehndi design — real photo of henna on the forearm
+
+## Paisley Jaali Lattice Both Hands II
+- **Pin title:** Paisley Jaali Lattice Both Hands II Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-both-hands-ii/ (Photo: Phadke09, CC BY-SA 4.0)
+- **Alt text:** Paisley Jaali Lattice Both Hands II mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Both Hands XI
+- **Pin title:** Paisley Floral Both Hands XI Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-xi/ (Photo: Hari Prasad Nadig, CC BY-SA 2.0)
+- **Alt text:** Paisley Floral Both Hands XI mehndi design — real photo of henna on the both hands
+
+## Mandala Paisley Back Hand IV
+- **Pin title:** Mandala Paisley Back Hand IV Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-back-hand-iv/ (Photo: Obusaranya sekar, CC0)
+- **Alt text:** Mandala Paisley Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand XI
+- **Pin title:** Paisley Floral Back Hand XI Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-xi/ (Photo: Krish Dulal, CC BY-SA 3.0)
+- **Alt text:** Paisley Floral Back Hand XI mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Both Hands XII
+- **Pin title:** Paisley Floral Both Hands XII Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-xii/ (Photo: Ajmer0927, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Both Hands XII mehndi design — real photo of henna on the both hands
+
+## Paisley Swirl Both Hands II
+- **Pin title:** Paisley Swirl Both Hands II Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-swirl-both-hands-ii/ (Photo: James Douglas jamesdouglas, CC0)
+- **Alt text:** Paisley Swirl Both Hands II mehndi design — real photo of henna on the both hands
+
+## Floral Paisley Forearm II
+- **Pin title:** Floral Paisley Forearm II Mehndi Design — Detailed, about 55 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/floral-paisley-forearm-ii/ (Photo: Yann Forget, CC BY-SA 4.0)
+- **Alt text:** Floral Paisley Forearm II mehndi design — real photo of henna on the forearm
+
+## Paisley Jaali Lattice Palm III
+- **Pin title:** Paisley Jaali Lattice Palm III Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-palm-iii/ (Photo: रोहित साव27, CC BY-SA 4.0)
+- **Alt text:** Paisley Jaali Lattice Palm III mehndi design — real photo of henna on the front hand
+
+## Mandala Paisley Palm II
+- **Pin title:** Mandala Paisley Palm II Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-palm-ii/ (Photo: আদিত্য প্রামানিক, CC BY-SA 4.0)
+- **Alt text:** Mandala Paisley Palm II mehndi design — real photo of henna on the front hand
+
+## Bridal Paisley Floral Full Arm
+- **Pin title:** Bridal Paisley Floral Full Arm Mehndi Design — Detailed, about 65 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-full-arm/ (Photo: Anish nellickal, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Floral Palm
+- **Pin title:** Bridal Paisley Floral Palm Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-palm/ (Photo: Anish nellickal, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Palm mehndi design — real photo of henna on the front hand
+
+## Paisley Mandala Both Hands
+- **Pin title:** Paisley Mandala Both Hands Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-mandala-both-hands/ (Photo: Anish nellickal, CC BY-SA 4.0)
+- **Alt text:** Paisley Mandala Both Hands mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Back Hand XII
+- **Pin title:** Paisley Floral Back Hand XII Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-xii/ (Photo: Bhakti Henna, CC BY 2.0)
+- **Alt text:** Paisley Floral Back Hand XII mehndi design — real photo of henna on the back hand
+
+## Jaali Lattice Paisley Feet II
+- **Pin title:** Jaali Lattice Paisley Feet II Mehndi Design — Detailed, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-feet-ii/ (Photo: Hiral Henna, CC BY 2.0)
+- **Alt text:** Jaali Lattice Paisley Feet II mehndi design — real photo of henna on the feet
+
+## Jaali Lattice Paisley Feet III
+- **Pin title:** Jaali Lattice Paisley Feet III Mehndi Design — Detailed, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-feet-iii/ (Photo: Hiral Henna, CC BY 2.0)
+- **Alt text:** Jaali Lattice Paisley Feet III mehndi design — real photo of henna on the feet
+
+## Mandala Jaali Lattice Back Hand IV
+- **Pin title:** Mandala Jaali Lattice Back Hand IV Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-jaali-lattice-back-hand-iv/ (Photo: outscribe, CC BY 2.0)
+- **Alt text:** Mandala Jaali Lattice Back Hand IV mehndi design — real photo of henna on the back hand
+
+## Checker Jaali Lattice Back Hand
+- **Pin title:** Checker Jaali Lattice Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/checker-jaali-lattice-back-hand/ (Photo: InfoMofo, CC BY-SA 2.0)
+- **Alt text:** Checker Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
+
+## Paisley Jaali Lattice Both Hands III
+- **Pin title:** Paisley Jaali Lattice Both Hands III Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-jaali-lattice-both-hands-iii/ (Photo: josh-rodriguez, CC BY-SA 2.0)
+- **Alt text:** Paisley Jaali Lattice Both Hands III mehndi design — real photo of henna on the both hands
+
+## Jaali Lattice Paisley Back Hand
+- **Pin title:** Jaali Lattice Paisley Back Hand Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/jaali-lattice-paisley-back-hand/ (Photo: josh-rodriguez, CC BY-SA 2.0)
+- **Alt text:** Jaali Lattice Paisley Back Hand mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Back Hand XIII
+- **Pin title:** Paisley Floral Back Hand XIII Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-xiii/ (Photo: Bhakti Henna, CC BY 2.0)
+- **Alt text:** Paisley Floral Back Hand XIII mehndi design — real photo of henna on the back hand
+
+## Mandala Paisley Forearm II
+- **Pin title:** Mandala Paisley Forearm II Mehndi Design — Detailed, about 55 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/mandala-paisley-forearm-ii/ (Photo: Henna Kauai, CC BY 2.0)
+- **Alt text:** Mandala Paisley Forearm II mehndi design — real photo of henna on the forearm
+
+## Bridal Paisley Jaali Lattice Full Arm II
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm II Mehndi Design — Detailed, about 65 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-ii/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm II mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm III
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm III Mehndi Design — Detailed, about 65 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-iii/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm III mehndi design — real photo of henna on the full arm
+
+## Paisley Floral Both Hands XIII
+- **Pin title:** Paisley Floral Both Hands XIII Mehndi Design — Detailed, about 70 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-xiii/ (Photo: Whitney Lauren, CC BY 2.0)
+- **Alt text:** Paisley Floral Both Hands XIII mehndi design — real photo of henna on the both hands
+
+## Paisley Floral Back Hand XIV
+- **Pin title:** Paisley Floral Back Hand XIV Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-xiv/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Back Hand XIV mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Full Arm II
+- **Pin title:** Paisley Floral Full Arm II Mehndi Design — Detailed, about 65 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-full-arm-ii/ (Photo: Bhagyapics, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Full Arm II mehndi design — real photo of henna on the full arm
+
+## Paisley Floral Back Hand XV
+- **Pin title:** Paisley Floral Back Hand XV Mehndi Design — Detailed, about 45 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-back-hand-xv/ (Photo: Krish Dulal, CC BY-SA 3.0)
+- **Alt text:** Paisley Floral Back Hand XV mehndi design — real photo of henna on the back hand
+
+## Paisley Floral Forearm
+- **Pin title:** Paisley Floral Forearm Mehndi Design — Detailed, about 55 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the forearm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-forearm/ (Photo: Yann Forget, CC BY-SA 4.0)
+- **Alt text:** Paisley Floral Forearm mehndi design — real photo of henna on the forearm
+
+## Paisley Swirl Feet
+- **Pin title:** Paisley Swirl Feet Mehndi Design — Detailed, about 40 min
+- **Board:** Traditional mehndi designs
+- **Description:** Real photo of a detailed traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-swirl-feet/ (Photo: Los albertanos, CC BY-SA 3.0)
+- **Alt text:** Paisley Swirl Feet mehndi design — real photo of henna on the feet
+
+## Bridal Paisley Swirl Palm
+- **Pin title:** Bridal Paisley Swirl Palm Mehndi Design — Detailed, about 45 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a detailed bridal mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-swirl-palm/ (Photo: YAGYBHOOSHAN AWASTHI, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Swirl Palm mehndi design — real photo of henna on the front hand
+
+## Bridal Mandala Jaali Lattice Back Hand
+- **Pin title:** Bridal Mandala Jaali Lattice Back Hand Mehndi Design — Bridal, about 90 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-jaali-lattice-back-hand/ (Photo: Praveenapraviii, CC0)
+- **Alt text:** Bridal Mandala Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
+
+## Bridal Mandala Border Band Full Arm
+- **Pin title:** Bridal Mandala Border Band Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-border-band-full-arm/ (Photo: Gayu Subramani, CC BY 4.0)
+- **Alt text:** Bridal Mandala Border Band Full Arm mehndi design — real photo of henna on the full arm
+
+## Moroccan Geometric Diamond Full Arm
+- **Pin title:** Moroccan Geometric Diamond Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Moroccan mehndi designs
+- **Description:** Real photo of a bridal moroccan mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/moroccan-geometric-diamond-full-arm/ (Photo: Manju Thilagavathi, CC0)
+- **Alt text:** Moroccan Geometric Diamond Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Floral Palm II
+- **Pin title:** Bridal Paisley Floral Palm II Mehndi Design — Bridal, about 90 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-palm-ii/ (Photo: Archies2804, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Palm II mehndi design — real photo of henna on the front hand
+
+## Bridal Mandala Paisley Both Hands
+- **Pin title:** Bridal Mandala Paisley Both Hands Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-paisley-both-hands/ (Photo: DADEVAL, CC0)
+- **Alt text:** Bridal Mandala Paisley Both Hands mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Floral Full Arm II
+- **Pin title:** Bridal Paisley Floral Full Arm II Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-full-arm-ii/ (Photo: Yann Forget, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Full Arm II mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm IV
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm IV Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-iv/ (Photo: Yann Forget, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm IV mehndi design — real photo of henna on the full arm
+
+## Bridal Ring Chain Jaali Lattice Both Hands
+- **Pin title:** Bridal Ring Chain Jaali Lattice Both Hands Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-ring-chain-jaali-lattice-both-hands/ (Photo: russteaches, CC BY-SA 2.0)
+- **Alt text:** Bridal Ring Chain Jaali Lattice Both Hands mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Paisley Both Hands
+- **Pin title:** Bridal Jaali Lattice Paisley Both Hands Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-both-hands/ (Photo: aaronstrout, CC BY 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Both Hands mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Paisley Full Arm
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm/ (Photo: videek, Public Domain Mark 1.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Floral Full Arm
+- **Pin title:** Bridal Jaali Lattice Floral Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-full-arm/ (Photo: videek, Public Domain Mark 1.0)
+- **Alt text:** Bridal Jaali Lattice Floral Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Full Arm II
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm II Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-ii/ (Photo: Hrish 'dhempe' Thota, CC BY 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm II mehndi design — real photo of henna on the full arm
+
+## Bridal Mandala Checker Full Arm
+- **Pin title:** Bridal Mandala Checker Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-checker-full-arm/ (Photo: Obusaranya sekar, CC0)
+- **Alt text:** Bridal Mandala Checker Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm V
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm V Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-v/ (Photo: Goutam1962, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm V mehndi design — real photo of henna on the full arm
+
+## Bridal Mandala Paisley Palm
+- **Pin title:** Bridal Mandala Paisley Palm Mehndi Design — Bridal, about 90 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the front hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-mandala-paisley-palm/ (Photo: Apurv013, CC0)
+- **Alt text:** Bridal Mandala Paisley Palm mehndi design — real photo of henna on the front hand
+
+## Bridal Jaali Lattice Paisley Full Arm III
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm III Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-iii/ (Photo: Manju Thilagavathi, CC0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm III mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Both Hands IV
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands IV Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands IV mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Both Hands V
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands V Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands V mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Both Hands VI
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands VI Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands VI mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Both Hands VII
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands VII Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands VII mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Floral Both Hands II
+- **Pin title:** Bridal Paisley Floral Both Hands II Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-both-hands-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Both Hands II mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Floral Both Hands III
+- **Pin title:** Bridal Paisley Floral Both Hands III Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-both-hands-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Both Hands III mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Floral Both Hands IV
+- **Pin title:** Bridal Paisley Floral Both Hands IV Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-both-hands-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Floral Both Hands IV mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Full Arm VI
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm VI Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm VI mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm VII
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm VII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-vii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm VII mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm VIII
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm VIII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-viii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm VIII mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm IX
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm IX Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-ix/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm IX mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm X
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm X Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-x/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm X mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm XI
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XI Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XI mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm XII
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XII mehndi design — real photo of henna on the full arm
+
+## Bridal Rose Floral Full Arm
+- **Pin title:** Bridal Rose Floral Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-rose-floral-full-arm/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Rose Floral Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Rose Floral Full Arm II
+- **Pin title:** Bridal Rose Floral Full Arm II Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-rose-floral-full-arm-ii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Rose Floral Full Arm II mehndi design — real photo of henna on the full arm
+
+## Bridal Rose Floral Full Arm III
+- **Pin title:** Bridal Rose Floral Full Arm III Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-rose-floral-full-arm-iii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Rose Floral Full Arm III mehndi design — real photo of henna on the full arm
+
+## Bridal Rose Floral Full Arm IV
+- **Pin title:** Bridal Rose Floral Full Arm IV Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-rose-floral-full-arm-iv/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Rose Floral Full Arm IV mehndi design — real photo of henna on the full arm
+
+## Bridal Rose Floral Full Arm V
+- **Pin title:** Bridal Rose Floral Full Arm V Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-rose-floral-full-arm-v/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Rose Floral Full Arm V mehndi design — real photo of henna on the full arm
+
+## Bridal Rose Floral Full Arm VI
+- **Pin title:** Bridal Rose Floral Full Arm VI Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-rose-floral-full-arm-vi/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Rose Floral Full Arm VI mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Both Hands VIII
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands VIII Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-viii/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands VIII mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Paisley Feet
+- **Pin title:** Bridal Jaali Lattice Paisley Feet Mehndi Design — Bridal, about 80 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-feet/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Feet mehndi design — real photo of henna on the feet
+
+## Bridal Paisley Jaali Lattice Both Hands IX
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands IX Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-ix/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands IX mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Both Hands X
+- **Pin title:** Bridal Paisley Jaali Lattice Both Hands X Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands-x/ (Photo: Saloni bhargava, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Both Hands X mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Full Arm XIII
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XIII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xiii/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XIII mehndi design — real photo of henna on the full arm
+
+## Bridal Floral Paisley Full Arm
+- **Pin title:** Bridal Floral Paisley Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-floral-paisley-full-arm/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Bridal Floral Paisley Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Geometric Paisley Full Arm
+- **Pin title:** Bridal Geometric Paisley Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-geometric-paisley-full-arm/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Bridal Geometric Paisley Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Checker Full Arm
+- **Pin title:** Bridal Jaali Lattice Checker Full Arm Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-checker-full-arm/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Checker Full Arm mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm XIV
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XIV Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xiv/ (Photo: Santhosh annakili, CC0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XIV mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Legs
+- **Pin title:** Bridal Jaali Lattice Paisley Legs Mehndi Design — Bridal, about 110 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the legs — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-legs/ (Photo: Divya dsc, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Legs mehndi design — real photo of henna on the legs
+
+## Bridal Paisley Jaali Lattice Full Arm XV
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XV Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xv/ (Photo: Satish090, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XV mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm XVI
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XVI Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xvi/ (Photo: ஜீவா சீனிவாசன், CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XVI mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm XVII
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XVII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xvii/ (Photo: An4shubam, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XVII mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Feet
+- **Pin title:** Bridal Paisley Jaali Lattice Feet Mehndi Design — Bridal, about 80 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-feet/ (Photo: कल्याणी कोतकर, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Feet mehndi design — real photo of henna on the feet
+
+## Bridal Jaali Lattice Paisley Full Arm IV
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm IV Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-iv/ (Photo: nparekhcards, CC BY-SA 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm IV mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Both Hands II
+- **Pin title:** Bridal Jaali Lattice Paisley Both Hands II Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-both-hands-ii/ (Photo: marian_spiers, CC BY-SA 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Both Hands II mehndi design — real photo of henna on the both hands
+
+## Bridal Paisley Jaali Lattice Full Arm XVIII
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XVIII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xviii/ (Photo: hydro-xy, CC BY-SA 2.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XVIII mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Full Arm V
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm V Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-v/ (Photo: Thejas, CC BY 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm V mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Full Arm VI
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm VI Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-vi/ (Photo: josh-rodriguez, CC BY-SA 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm VI mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Floral Both Hands
+- **Pin title:** Bridal Jaali Lattice Floral Both Hands Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-both-hands/ (Photo: videek, Public Domain Mark 1.0)
+- **Alt text:** Bridal Jaali Lattice Floral Both Hands mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Floral Both Hands II
+- **Pin title:** Bridal Jaali Lattice Floral Both Hands II Mehndi Design — Bridal, about 145 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-floral-both-hands-ii/ (Photo: Hrish 'dhempe' Thota, CC BY 2.0)
+- **Alt text:** Bridal Jaali Lattice Floral Both Hands II mehndi design — real photo of henna on the both hands
+
+## Bridal Jaali Lattice Paisley Full Arm VII
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm VII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-vii/ (Photo: Deeshini14, CC BY 4.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm VII mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Legs II
+- **Pin title:** Bridal Jaali Lattice Paisley Legs II Mehndi Design — Bridal, about 110 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the legs — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-legs-ii/ (Photo: Daniel Msirikale, CC BY-SA 4.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Legs II mehndi design — real photo of henna on the legs
+
+## Bridal Paisley Jaali Lattice Full Arm XIX
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XIX Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xix/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XIX mehndi design — real photo of henna on the full arm
+
+## Bridal Paisley Jaali Lattice Full Arm XX
+- **Pin title:** Bridal Paisley Jaali Lattice Full Arm XX Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-full-arm-xx/ (Photo: Antony Trivet, CC BY-SA 4.0)
+- **Alt text:** Bridal Paisley Jaali Lattice Full Arm XX mehndi design — real photo of henna on the full arm
+
+## Bridal Jaali Lattice Paisley Full Arm VIII
+- **Pin title:** Bridal Jaali Lattice Paisley Full Arm VIII Mehndi Design — Bridal, about 125 min
+- **Board:** Bridal mehndi designs
+- **Description:** Real photo of a bridal bridal mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-jaali-lattice-paisley-full-arm-viii/ (Photo: josh-rodriguez, CC BY-SA 2.0)
+- **Alt text:** Bridal Jaali Lattice Paisley Full Arm VIII mehndi design — real photo of henna on the full arm

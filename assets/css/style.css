@@ -232,3 +232,20 @@ a.save-btn.own-dl { text-decoration: none; display: inline-block; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .card:hover, .btn:hover { transform: none; }
 }
+
+/* ---- real-photo rebuild (9 Dec): doors, tiles, credits, elements ---- */
+.card .credit { color: var(--mut); font-size: .78rem; margin: .35rem 0 0; }
+.doors { padding: var(--s5) 0 var(--s2); }
+.door-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--s2); margin-top: var(--s3); }
+.door { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--r-l); padding: var(--s3); text-decoration: none; color: var(--ink); box-shadow: var(--sh-1); }
+.door strong { display: block; color: var(--brand); font-size: 1.08rem; margin-bottom: .3rem; }
+.door span { color: var(--mut); font-size: .92rem; }
+.door:hover { border-color: var(--brand); }
+.tile-row { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
+.tile-row a { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: .6rem 1.1rem; text-decoration: none; color: var(--ink); font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
+.tile-row a:hover { border-color: var(--brand); color: var(--brand); }
+.elem-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.credit-list { list-style: none; padding: 0; margin: var(--s3) 0; display: grid; gap: .55rem; }
+.credit-row { display: flex; gap: .8rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: var(--r-m); padding: .5rem .8rem; font-size: .92rem; }
+.credit-row img { width: 60px; height: 75px; object-fit: cover; border-radius: var(--r-s); display: block; }
+.howto h2 { margin-top: var(--s4); }

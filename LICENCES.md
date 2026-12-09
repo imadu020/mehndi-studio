@@ -1,10 +1,15 @@
 # Licences & credits
 
-- **Design artwork (assets/img/*.jpg):** original illustrations generated
-  in-house for Mehndi Studio with an AI image tool, 7 Dec 2026. They are
-  illustrations, not photographs, and are labelled as such on every page.
-- **All text** (design facts, step-by-step guides, FAQs, aftercare and safety
-  guidance): written in-house for this site.
-- **Fonts:** system serif stack only — no external font files.
-- No third-party images, stock photos or scraped designs are used anywhere
-  on this site.
+- **Design photographs (assets/img/photos/*.jpg):** real photographs of real
+  henna, sourced 9 Dec 2026 from Wikimedia Commons (279) and Openverse (74)
+  under free licences only — CC0, public domain, CC BY and CC BY-SA
+  (NC and ND material was rejected at the licence gate). Every photograph's
+  author, licence and original page are recorded in `photos_licences.json`
+  (committed to this repo), credited on its design page, and listed in full
+  on the site's `/credits/` page. Photographs are optimised (max 1000px,
+  JPEG) and self-hosted; no hotlinking.
+- **All text** (design facts, step-by-step copy guides, FAQs, aftercare and
+  safety guidance): written in-house for this site.
+- **Fonts:** Inter via Google Fonts.
+- The previous catalogue's AI-generated illustrations were removed entirely
+  in the 9 Dec 2026 rebuild — no AI images remain in the gallery.
