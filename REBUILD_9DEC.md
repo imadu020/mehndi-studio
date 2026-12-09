@@ -139,9 +139,11 @@ screen → quality/beauty gates → ingest.
   every collection page's card count equals the data count; no page still
   claims illustrations; sitemap carries every design URL + image.
 - `node tests/maker.test.js` — **8/8 pass** (Mandala Maker untouched).
-- Live verification at https://mehndi-studio-bh9.pages.dev — see the
-  commit history; homepage, /easiest/, /credits/, a design page and photo
-  files probed after deploy.
+- Live verification at https://mehndi-studio-bh9.pages.dev (post-deploy,
+  9 Dec): homepage 200 with the new real-photo copy and true count;
+  /easiest/ and /credits/ 200; a design page 200 showing its live credit
+  line; 13 sampled photo files all 200 image/jpeg; a removed old-design
+  URL correctly returns 404.
 
 ## Deferrals (honest)
 
