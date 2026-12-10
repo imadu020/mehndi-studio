@@ -1,24 +1,21 @@
 /* Mehndi Studio — ad loader (fleet standard).
-   Adsterra wiring is OWED: site not yet registered (chain step pending
-   owner Chrome session — see CHAIN_OWED.md). Slots ship EMPTY on purpose —
-   the loader removes any slot with no code, so no blank box ever shows.
-   Slot structures in place: page-top (every page), page-bottom (every
-   page), gallery-mid (in-flow inside the homepage gallery grid and inside
-   collection-page grids — bridal, Eid), after-steps (design pages, in the
-   content column right after the step-by-step guide). When the Adsterra
-   keys are issued, fill ADS_CONFIG.slots (page-top = 728x90,
-   page-bottom = 300x250 + Native, gallery-mid = 300x250 or Native,
-   after-steps = 300x250) exactly like the other fleet sites.
-   NO popunder, NO social bar (fleet rule). No Smartlink is wired: the
-   site's genuine download is the printable design sheet on every design
-   page, and no real Smartlink URL exists yet — owed with keys, see
-   CHAIN_OWED.md. */
+   Adsterra website 6268057 (registered 10 Dec 2026, Approved) — slots are
+   filled with the site's own keys: page-top = 728x90 (every page),
+   page-bottom = 300x250 + Native (every page), gallery-mid = 300x250
+   (in-flow inside the homepage gallery grid and inside collection-page
+   grids — bridal, Eid), after-steps = 300x250 (design pages, in the
+   content column right after the step-by-step guide). The loader removes
+   any slot with no code, so no blank box ever shows.
+   NO popunder, NO social bar (fleet rule). Smartlink (placement 32774668)
+   is wired the fleet way: a clearly labelled "Sponsored" link in the
+   footer — see build.py's SMARTLINK constant. The site's genuine
+   downloads (printable design sheets, Mandala Maker PNG) stay clean. */
 window.ADS_CONFIG = {
   slots: {
-    "page-top": "",
-    "page-bottom": "",
-    "gallery-mid": "",
-    "after-steps": ""
+    "page-top": "<script>atOptions={'key':'a4e7f8f227c35d01d20964f3cf3e68e1','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/a4e7f8f227c35d01d20964f3cf3e68e1/invoke.js\"></script>",
+    "page-bottom": "<script>atOptions={'key':'82bf1ec4487f69b23e53ec42cf6367c8','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/82bf1ec4487f69b23e53ec42cf6367c8/invoke.js\"></script><script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/32eb8e6af04475317558799178da9b23/invoke.js\"></script><div id=\"container-32eb8e6af04475317558799178da9b23\"></div>",
+    "gallery-mid": "<script>atOptions={'key':'82bf1ec4487f69b23e53ec42cf6367c8','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/82bf1ec4487f69b23e53ec42cf6367c8/invoke.js\"></script>",
+    "after-steps": "<script>atOptions={'key':'82bf1ec4487f69b23e53ec42cf6367c8','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/82bf1ec4487f69b23e53ec42cf6367c8/invoke.js\"></script>"
   }
 };
 (function () {

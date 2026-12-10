@@ -87,7 +87,12 @@ HEADER = f"""<body>
 </header>
 """
 
-def footer(smartlink=""):
+# Adsterra Smartlink (website 6268057, placement 32774668) — rendered in the
+# footer as the labelled "Sponsored" link (fleet pattern).
+SMARTLINK = "https://araplhn.org/4/be889b0948586a4db83cfc37d38bd4b3"
+
+
+def footer(smartlink=SMARTLINK):
     sl = ""
     if smartlink:
         sl = f' · <a href="{smartlink}" target="_blank" rel="sponsored noopener">Sponsored</a>'

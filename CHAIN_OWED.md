@@ -8,12 +8,13 @@ or an external account step; nothing here was invented or faked in the repo.
       (target URL https://mehndi-studio-bh9.pages.dev). Repo is complete and
       builds clean with `python3 build.py`.
 
-## Ads (Adsterra) — registration + keys owed
-- [ ] Register the site with Adsterra (not yet registered; no website ID,
-      no keys exist). `assets/js/ads.js` ships with all slot codes EMPTY on
-      purpose — the loader removes unfilled slots, so no blank box shows.
-- [ ] Units owed once registered, matching the slot structures already in
-      the pages:
+## Ads (Adsterra) — ✅ DONE 10 Dec 2026 (website 6268057; keys wired per
+   ADS_WIRE_10DEC.md; Smartlink wired as the labelled footer "Sponsored"
+   link via build.py's SMARTLINK constant)
+- [x] Register the site with Adsterra (website ID 6268057, Approved).
+      `assets/js/ads.js` shipped with all slot codes EMPTY on purpose —
+      the loader removes unfilled slots, so no blank box showed.
+- [x] Units wired, matching the slot structures already in the pages:
   - `page-top` — 728×90 banner (every page, below the header)
   - `page-bottom` — 300×250 banner + Native (every page, above the footer)
   - `gallery-mid` — 300×250 or Native (in-flow inside the homepage gallery
@@ -22,7 +23,9 @@ or an external account step; nothing here was invented or faked in the repo.
     covering content)
   - `after-steps` — 300×250 (design pages, in the content column directly
     after the step-by-step guide and artist's tip)
-- [ ] Smartlink — NOT wired. The site's genuine download is the printable
+- [x] Smartlink — wired 10 Dec 2026 as the labelled footer "Sponsored" link
+      only (placement 32774668); the genuine downloads stay clean, exactly
+      as planned below. (Was: NOT wired. The site's genuine download is the printable
       design sheet on every design page ("⬇ Download printable sheet" =
       the design's own image file) plus the Print button. The Mandala Maker
       (Wave D, /maker/) adds a second genuine download — the visitor's own
