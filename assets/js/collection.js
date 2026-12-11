@@ -140,8 +140,8 @@
       var a = document.createElement("a");
       a.href = "/designs/" + d.slug + "/";
       var img = document.createElement("img");
-      img.src = "/assets/img/" + d.slug + ".jpg";
-      img.alt = d.name + " mehndi design — illustration";
+      img.src = "/assets/img/cards/" + d.slug + ".webp";
+      img.alt = d.name + " mehndi design — real photo";
       img.loading = "lazy";
       img.width = 600; img.height = 800;
       a.appendChild(img);

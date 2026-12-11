@@ -39,6 +39,27 @@ for p in PHOTOS:
     check(im.format == "JPEG" and im.size == (p["img_w"], p["img_h"]),
           f"photo mismatch {p['slug']}: {im.format} {im.size}")
 
+# 1b. derivatives (tools/make_derivatives.py): cards <=600w, thumbs <=160w,
+# WebP, same aspect as the original; homepage must not reference full-size
+# photos in <img> at all (grids/hero use derivatives, detail keeps original)
+for p in PHOTOS:
+    for kind, cap in (("cards", 600), ("thumbs", 160)):
+        f = os.path.join(ROOT, "assets", "img", kind, p["slug"] + ".webp")
+        if not check(os.path.exists(f), f"missing {kind} derivative {p['slug']}"):
+            continue
+        im = Image.open(f)
+        want_w = min(cap, p["img_w"])
+        want_h = round(p["img_h"] * want_w / p["img_w"])
+        check(im.format == "WEBP" and im.size == (want_w, want_h),
+              f"{kind} derivative mismatch {p['slug']}: {im.format} {im.size} "
+              f"!= {(want_w, want_h)}")
+_home_full = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+check(not re.search(r'<img[^>]+src="/assets/img/photos/', _home_full),
+      "homepage <img> still references a full-size photo")
+check(len(re.findall(r'<img[^>]+src="/assets/img/cards/[^"]+\.webp"',
+                     _home_full)) >= len(PHOTOS),
+      "homepage card derivatives missing")
+
 # 2. homepage cards + filter truth
 home = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 # gallery.js filters only the cards inside the .filters section (the Design
@@ -75,6 +96,8 @@ for p in PHOTOS:
         continue
     html = open(f, encoding="utf-8").read()
     check(f"/assets/img/photos/{p['slug']}.jpg" in html, f"design page lacks photo {p['slug']}")
+    check(f'href="/assets/img/photos/{p["slug"]}.jpg" download' in html,
+          f"design page download is not the full original {p['slug']}")
     check(p["photo_author"] in html, f"design page lacks credit {p['slug']}")
 
 # 4. collection counts

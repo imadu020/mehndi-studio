@@ -146,12 +146,22 @@ ICON_PRINT = _icon('<path d="M6 9V4h12v5"/><rect x="4" y="9" width="16" height="
 ICON_PENCIL = _icon('<path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="m13.5 6.5 3 3"/>')
 ICON_UNDO = _icon('<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>')
 
+# Card/thumb derivatives (tools/make_derivatives.py): grids, hero panel and
+# credits rows use small WebP copies; design pages, downloads, OG tags and
+# the sitemap keep the full originals in assets/img/photos/. Dimensions here
+# must match the generator: cap width, never upscale, proportional height.
+def deriv(d, kind="cards", max_w=600):
+    w = min(max_w, d["img_w"])
+    h = round(d["img_h"] * w / d["img_w"])
+    return f"/assets/img/{kind}/{d['slug']}.webp", w, h
+
 def card(d):
     occ = "|".join(d["occasions"])  # pipe-joined: occasion names contain spaces
     t = d["minutes"]
     tband = "t1" if t < 10 else ("t2" if t <= 20 else ("t3" if t <= 40 else "t4"))
+    src, w, h = deriv(d)
     return f"""<article class="card" data-slug="{d['slug']}" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
-  <a href="/designs/{d['slug']}/"><img src="/assets/img/photos/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" loading="lazy" width="{d['img_w']}" height="{d['img_h']}"></a>
+  <a href="/designs/{d['slug']}/"><img src="{src}" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" loading="lazy" decoding="async" width="{w}" height="{h}"></a>
   <div class="card-body">
     <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
     <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">{ICON_CLOCK} {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
@@ -189,8 +199,8 @@ def home():
                                   "mandala-jaali-lattice-forearm", "floral-leaf-both-hands-ii")]
     assert all(d["beauty"] == 3 for d in panel + picks), "hero/picks must be beauty tier 3"
     panel_html = "\n".join(
-        f'    <a href="/designs/{d["slug"]}/"><img src="/assets/img/photos/{d["slug"]}.jpg" '
-        f'alt="{esc(d["name"])} mehndi design — real photo" width="{d["img_w"]}" height="{d["img_h"]}"'
+        f'    <a href="/designs/{d["slug"]}/"><img src="{deriv(d)[0]}" '
+        f'alt="{esc(d["name"])} mehndi design — real photo" width="{deriv(d)[1]}" height="{deriv(d)[2]}"'
         f'{" fetchpriority=\"high\"" if i == 0 else " loading=\"lazy\""}></a>'
         for i, d in enumerate(panel))
     def opts(vals):
@@ -361,7 +371,7 @@ def design_page(d):
   </section>
   <div class="design-main">
     <figure class="design-fig">
-      <img src="/assets/img/photos/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" width="{d['img_w']}" height="{d['img_h']}">
+      <img src="/assets/img/photos/{d['slug']}.jpg" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" width="{d['img_w']}" height="{d['img_h']}" fetchpriority="high">
       <figcaption>Real photograph by {esc(d['photo_author'])} ({esc(d['photo_license'])}) via {esc(d['photo_src'])} — <a href="{esc(d['photo_page'])}" target="_blank" rel="noopener">original photo page</a>. Your own result will vary with your cone and hand, and that's the charm.</figcaption>
     </figure>
     <div class="design-side">
@@ -847,7 +857,7 @@ def cone_guide():
 
 def credits_page():
     rows = "".join(
-        f'<li class="credit-row"><a href="/designs/{d["slug"]}/"><img src="/assets/img/photos/{d["slug"]}.jpg" alt="" loading="lazy" width="60" height="75"></a>'
+        f'<li class="credit-row"><a href="/designs/{d["slug"]}/"><img src="{deriv(d, "thumbs", 160)[0]}" alt="" loading="lazy" decoding="async" width="60" height="75"></a>'
         f'<span><a href="/designs/{d["slug"]}/">{esc(d["name"])}</a> — photo by {esc(d["photo_author"])}, '
         f'<a href="{esc(d["photo_license_url"])}" target="_blank" rel="noopener">{esc(d["photo_license"])}</a>, '
         f'via {esc(d["photo_src"])} (<a href="{esc(d["photo_page"])}" target="_blank" rel="noopener">original</a>)</span></li>'
