@@ -96,6 +96,7 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 """
 
 HEADER = f"""<body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-head">
   <a class="logo" href="/"><img class="logo-mark" src="/logo.svg" alt="" width="36" height="36">Mehndi<em>Studio</em></a>
   <span class="badge-free">{len(ALL)} real photo designs · step-by-step</span>
@@ -163,7 +164,7 @@ def card(d):
     return f"""<article class="card" data-slug="{d['slug']}" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
   <a href="/designs/{d['slug']}/"><img src="{src}" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" loading="lazy" decoding="async" width="{w}" height="{h}"></a>
   <div class="card-body">
-    <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
+    <h2><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h2>
     <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">{ICON_CLOCK} {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
     <p class="credit">Photo: {esc(d['photo_author'])} · {esc(d['photo_license'])}</p>
     <p class="save-row"><button class="save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
@@ -215,7 +216,7 @@ def home():
     grid_first = chr(10).join(all_cards[:24])
     grid_rest = chr(10).join(all_cards[24:])
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="hero band">
   <p class="eyebrow eyebrow-light">Mehndi Studio · Free henna designs</p>
   <h1>Find a mehndi design you love — and learn to draw it <span class="hl">yourself.</span></h1>
@@ -361,7 +362,7 @@ def design_page(d):
     place_html = (f'<a href="{_place_url[d["placement"]]}">{esc(d["placement"])}</a>'
                   if d["placement"] in _place_url else esc(d["placement"]))
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <article class="design">
   <section class="page-hero band">
   <nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(d['name'])}</span></nav>
@@ -438,7 +439,7 @@ def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="
     else:
         grid_html = '<div class="grid">\n' + chr(10).join(coll_cards) + '\n</div>'
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(h1)}</span></nav>
 <p class="eyebrow">{esc(eyebrow)}</p>
@@ -471,7 +472,7 @@ def beginner():
             {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Beginner Corner", "item": BASE + "/beginner/"}]}]}
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Beginner Corner</span></nav>
 <p class="eyebrow">Learn · Start here</p>
@@ -534,7 +535,7 @@ def designs_index():
                                "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
                               for i, d in enumerate(ALL)]}
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>All designs A–Z by level</span></nav>
 <p class="eyebrow">Full index</p>
@@ -564,7 +565,7 @@ def about():
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
     faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>About &amp; Aftercare</span></nav>
 <p class="eyebrow">About</p>
@@ -594,7 +595,7 @@ def about():
 
 def privacy():
     body = HEADER + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <p class="eyebrow">Privacy</p>
 <h1>Privacy</h1>
@@ -615,7 +616,7 @@ def privacy():
 
 def notfound():
     body = HEADER + """
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <p class="eyebrow">Page not found</p>
 <h1>That page has faded away</h1>
@@ -668,7 +669,7 @@ def my_collection_page():
              "occasions": d["occasions"]} for d in ALL]
     data_json = json.dumps(data).replace("</", "<\\/")
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>My Collection</span></nav>
 <p class="eyebrow">Your designs · On this device</p>
@@ -721,7 +722,7 @@ def maker_page():
             {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Mandala Maker", "item": BASE + "/maker/"}]}]}
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Mandala Maker</span></nav>
 <p class="eyebrow">Studio tool</p>
@@ -813,7 +814,7 @@ def cone_guide():
     easy = sorted((d for d in ALL if d["difficulty"] in ("Very simple", "Simple")),
                   key=lambda d: (COMPLEXITY[d["difficulty"]], d["minutes"], d["slug"]))[:4]
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>How to make a mehndi cone</span></nav>
 <p class="eyebrow">Guide · Start here</p>
@@ -863,7 +864,7 @@ def credits_page():
         f'via {esc(d["photo_src"])} (<a href="{esc(d["photo_page"])}" target="_blank" rel="noopener">original</a>)</span></li>'
         for d in ALL)
     body = HEADER + AD_TOP + f"""
-<main>
+<main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Photo Credits</span></nav>
 <p class="eyebrow">Credits &amp; licences</p>
