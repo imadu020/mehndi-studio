@@ -101,7 +101,7 @@ HEADER = f"""<body>
   <span class="badge-free">{len(ALL)} real photo designs · step-by-step</span>
   <nav>
     <a href="/">Gallery</a>
-    <a href="/easiest/">Easiest</a>
+    <a href="/easiest/">Simple designs</a>
     <a href="/collection/">My Collection <span class="coll-count" data-coll-count hidden></span></a>
     <a href="/maker/">Mandala Maker</a>
     <a href="/beginner/">Beginner Corner</a>
@@ -122,7 +122,7 @@ def footer(smartlink=SMARTLINK):
     if smartlink:
         sl = f' · <a href="{smartlink}" target="_blank" rel="sponsored noopener">Sponsored</a>'
     return f"""{FLEET_DIR}
-<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. Every design is a real photograph, credited to its photographer — see <a href="/credits/">Photo Credits</a>. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. Every design is a real photograph, credited to its photographer — see <a href="/credits/">Photo Credits</a>. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/how-to-make-mehndi-cone/">How to make a mehndi cone</a> · <a href="/privacy/">Privacy</a></footer>
 <script src="/assets/js/ads.js" defer></script>
 </body>
 </html>
@@ -287,6 +287,13 @@ def home():
     <a href="/front-hand/">Front-hand designs · {sum(1 for d in ALL if d['placement'] == 'Front hand')}</a>
     <a href="/feet/">Feet designs · {sum(1 for d in ALL if d['placement'] == 'Feet')}</a>
     <a href="/kids/">Simple for kids · {sum(1 for d in ALL if 'Kids' in d['occasions'])}</a>
+    <a href="/floral/">Floral designs · {sum(1 for d in ALL if d['style'] == 'Floral')}</a>
+    <a href="/traditional/">Traditional designs · {sum(1 for d in ALL if d['style'] == 'Traditional')}</a>
+    <a href="/full-hand/">Full-hand &amp; both-hands sets · {sum(1 for d in ALL if d['placement'] == 'Both hands')}</a>
+    <a href="/arm/">Arm &amp; forearm designs · {sum(1 for d in ALL if d['placement'] in ('Forearm', 'Full arm'))}</a>
+    <a href="/finger/">Finger designs · {sum(1 for d in ALL if 'fingertips' in d['elements'])}</a>
+    <a href="/wedding-guest/">Wedding-guest designs · {sum(1 for d in ALL if 'Wedding' in d['occasions'] and d['difficulty'] != 'Bridal')}</a>
+    <a href="/how-to-make-mehndi-cone/">How to make a mehndi cone at home</a>
     <a href="/credits/">Photo credits</a>
   </div>
 </section>
@@ -330,7 +337,19 @@ def design_page(d):
     def step_li(i, s):
         return f"<li>{esc(s)}</li>"
     steps_html = "\n".join(step_li(i, s) for i, s in enumerate(d["steps"]))
-    occ_links = " · ".join(d["occasions"])
+    _occ_url = {"Eid": "/eid/", "Kids": "/kids/", "Wedding": "/wedding-guest/"}
+    occ_links = " · ".join(
+        f'<a href="{_occ_url[o]}">{esc(o)}</a>' if o in _occ_url else esc(o)
+        for o in d["occasions"])
+    _style_url = {"Arabic": "/arabic/", "Mandala": "/mandala/", "Floral": "/floral/",
+                  "Traditional": "/traditional/", "Bridal": "/bridal/"}
+    _place_url = {"Back hand": "/back-hand/", "Front hand": "/front-hand/",
+                  "Both hands": "/full-hand/", "Feet": "/feet/",
+                  "Forearm": "/arm/", "Full arm": "/arm/", "Fingers": "/finger/"}
+    style_html = (f'<a href="{_style_url[d["style"]]}">{esc(d["style"])}</a>'
+                  if d["style"] in _style_url else esc(d["style"]))
+    place_html = (f'<a href="{_place_url[d["placement"]]}">{esc(d["placement"])}</a>'
+                  if d["placement"] in _place_url else esc(d["placement"]))
     body = HEADER + AD_TOP + f"""
 <main>
 <article class="design">
@@ -349,9 +368,9 @@ def design_page(d):
       <table class="facts-table">
         <tr><th>Difficulty</th><td>{esc(d['difficulty'])}</td></tr>
         <tr><th>Time to draw</th><td>About {d['minutes']} minutes</td></tr>
-        <tr><th>Best for</th><td>{esc(occ_links)}</td></tr>
-        <tr><th>Style</th><td>{esc(d['style'])}</td></tr>
-        <tr><th>Placement</th><td>{esc(d['placement'])}</td></tr>
+        <tr><th>Best for</th><td>{occ_links}</td></tr>
+        <tr><th>Style</th><td>{style_html}</td></tr>
+        <tr><th>Placement</th><td>{place_html}</td></tr>
         <tr><th>Photograph</th><td>Real photo · {esc(d['photo_src'])}</td></tr>
       </table>
       <h2>Elements in this design</h2>
@@ -375,7 +394,16 @@ def design_page(d):
                f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/photos/{d['slug']}.jpg", extra_ld=ld) + body)
 
 # ================= COLLECTION PAGES =================
+RELATED = [("easiest", "Simple & easiest designs"), ("arabic", "Arabic designs"),
+           ("floral", "Floral designs"), ("traditional", "Traditional designs"),
+           ("mandala", "Mandala designs"), ("back-hand", "Back-hand designs"),
+           ("front-hand", "Front-hand & palm designs"), ("full-hand", "Full-hand sets"),
+           ("arm", "Arm designs"), ("finger", "Finger designs"), ("feet", "Feet designs"),
+           ("bridal", "Bridal designs"), ("wedding-guest", "Wedding-guest designs"),
+           ("eid", "Eid designs"), ("kids", "Simple designs for kids")]
+
 def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="", extra_scripts="", eyebrow="Collection"):
+    designs = sorted(designs, key=lambda d: (COMPLEXITY[d["difficulty"]], d["minutes"], d["slug"]))
     ld_items = {"@context": "https://schema.org", "@graph": [
         {"@type": "ItemList", "name": title, "numberOfItems": len(designs),
          "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -408,8 +436,10 @@ def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="
 <p class="lede">{esc(intro)}</p>
 </section>
 {extra_html}
+<p class="count">{len(designs)} real designs, easiest first — every card shows its difficulty and honest drawing time. New to henna? Read <a href="/how-to-make-mehndi-cone/">how to make a mehndi cone at home</a>, then start in the <a href="/beginner/">Beginner Corner</a>.</p>
 {grid_html}
 {faq_html}
+<section class="cat-tiles"><h2>Browse more mehndi designs</h2><div class="tile-row">{''.join(f'<a href="/{p}/">{label}</a>' for p, label in RELATED if p != slugpath)}</div></section>
 </main>
 """ + AD_BOTTOM + extra_scripts + COLL_JS + footer()
     write(f"{slugpath}/index.html", head(title, desc, "/" + slugpath + "/", extra_ld=ld_items) + body)
@@ -455,6 +485,16 @@ def beginner():
 </ol>
 <p>Full aftercare and stain-darkening tips live on the <a href="/about/">About &amp; Aftercare</a> page.</p>
 </section>
+<h2>The classic beginner shapes (learn these names)</h2>
+<p>Almost every simple mehndi design is built from a few named shapes. Learn to draw these five and you can read — and copy — most beginner designs:</p>
+<ul class="plain-list">
+<li><strong>Gol tikki</strong> — a round motif in the centre of the palm: a small circle, a ring of petals, dots around it. The classic first palm design; our <a href="/mandala/">mandala designs</a> are its grown-up form.</li>
+<li><strong>Arabic bail</strong> — a diagonal vine (bail) of leaves and flowers flowing from wrist to finger with open skin around it. See the <a href="/arabic/">Arabic collection</a>.</li>
+<li><strong>Fingertip caps</strong> — the tips of the fingers filled solid or with tiny lines; they finish almost any hand design. See <a href="/finger/">finger designs</a>.</li>
+<li><strong>Bracelet band (kangan)</strong> — a band around the wrist like a bangle, often with a chain up the back of the hand. Look in <a href="/back-hand/">back-hand designs</a>.</li>
+<li><strong>Payal border</strong> — an anklet-style band for the foot with toe details. See <a href="/feet/">feet designs</a>.</li>
+</ul>
+<p>Before your first design you need paste and a cone: our <a href="/how-to-make-mehndi-cone/">step-by-step guide to making a mehndi cone at home</a> covers the recipe, dye-release timing and safety.</p>
 <h2>Your first five designs, in learning order</h2>
 <ol class="lessons">{steps_html}</ol>
 <section class="faq"><h2>Before you start</h2>
@@ -506,6 +546,8 @@ def about():
             "Leave the paste on longer (4–6 hours or overnight), keep the design warm, and avoid water for the first 12 hours after removing the paste. The stain darkens over the following 24–48 hours."),
            ("How long does a design last?",
             "Typically 1–3 weeks. Palms and soles stain darkest and last longest; the backs of hands fade sooner."),
+           ("How do I remove mehndi faster?",
+            "There is no safe instant remover — natural henna fades as skin renews, usually over 1–3 weeks. Gentle exfoliation, warm water soaks and moisturising oil speed fading a little. Never use bleach or harsh chemicals on stained skin."),
            ("Can children use henna?",
             "Natural henna is traditionally used for children at festivals, but always patch-test a small dot first, use only natural (never 'black') henna, and supervise application.")]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -718,6 +760,91 @@ def maker_page():
                "Draw your own mehndi mandala with live mirror symmetry (4, 6, 8 or 12 segments), henna-brown inks on paper, skin-tone or hand-outline backgrounds. Download as PNG or save it as your design in My Collection.",
                "/maker/", extra_ld=ld) + body)
 
+
+# ================= GUIDE: HOW TO MAKE A MEHNDI CONE =================
+def cone_guide():
+    steps = [
+        ("Sift the henna powder", "Push 25 g of body-art-quality natural henna powder through a fine sieve into a glass or ceramic bowl. Sifting removes grit that would clog the cone tip and break your lines."),
+        ("Mix the paste", "Stir in 1 teaspoon of sugar, then add lemon juice (or cooled strong black tea for sensitive skin) a little at a time — about 60–75 ml in total — until the paste is as thick as yoghurt and holds a soft peak."),
+        ("Rest for dye release", "Press cling film directly onto the paste surface, cover the bowl, and leave it in a warm room for 6–12 hours. The top darkens from green to brownish-olive when the dye has released; a dab on your palm wiped off after five minutes should leave a faint orange mark."),
+        ("Add oil and adjust", "Stir in 1 teaspoon of a skin-safe essential oil such as lavender, tea tree or cajeput (adults only; skip it for children or sensitive skin). Thin with a few drops of liquid until the paste falls off the spoon in a ribbon — toothpaste consistency pipes best."),
+        ("Roll the cone", "Cut a rectangle of cellophane about 15 × 20 cm. Roll it into a tight cone with a closed point, and tape the outside seam so it cannot unroll."),
+        ("Fill and seal", "Spoon paste in until the cone is about two-thirds full — overfilling makes it burst at the back. Fold the wide top down twice and tape it shut."),
+        ("Snip the tip and test", "Snip the smallest possible hole in the tip — you can always cut more, never less. Test a line on paper, then practise dots, lines and teardrops before drawing on skin."),
+        ("Patch test, then draw", "Always patch-test new paste on the inner arm first and wait. Then pick an easy design, rest both elbows on the table, and draw the main motif first, fill last."),
+    ]
+    faq = [("How long does homemade mehndi paste keep?",
+            "Use released paste within about 12 hours at room temperature, or freeze filled cones — frozen natural henna paste keeps for months and thaws ready to use. Powder keeps best sealed, cool and dark."),
+           ("Why did my mehndi stain pale orange?",
+            "Usually the paste was used before dye release finished, the powder was old, or the paste came off too soon. Rest the paste 6–12 hours, leave it on skin at least 2 hours (overnight for the deepest colour), and expect the stain to darken over 24–48 hours."),
+           ("Can I use water instead of lemon juice?",
+            "Yes. Warm water or cooled black tea makes a gentler paste for sensitive skin; lemon juice gives a slightly slower, often deeper dye release. Either way, sugar keeps the paste flexible so it clings without cracking."),
+           ("Is 'black henna' ever safe?",
+            "No. Real henna stains orange to deep maroon-brown and never jet black. Pastes sold as instant 'black henna' can contain PPD, a chemical that can burn skin and cause lifelong allergies. Only use natural, PPD-free henna — see our safety guidance on the About & Aftercare page.")]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "HowTo", "name": "How to make a mehndi cone at home",
+         "description": "Make natural henna paste and roll a mehndi cone at home: recipe, dye-release timing, filling, safety and storage.",
+         "totalTime": "PT12H",
+         "supply": [{"@type": "HowToSupply", "name": n} for n in
+                    ("Body-art-quality natural henna powder (25 g)", "Lemon juice or cooled black tea",
+                     "Sugar (1 teaspoon)", "Lavender, tea tree or cajeput oil (optional, adults only)",
+                     "Cellophane sheet, tape, fine sieve, glass bowl")],
+         "step": [{"@type": "HowToStep", "position": i + 1, "name": t, "text": x}
+                  for i, (t, x) in enumerate(steps)]},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "How to make a mehndi cone",
+             "item": BASE + "/how-to-make-mehndi-cone/"}]}]}
+    steps_html = "".join(f"<li><strong>{esc(t)}.</strong> {esc(x)}</li>" for t, x in steps)
+    faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
+    easy = sorted((d for d in ALL if d["difficulty"] in ("Very simple", "Simple")),
+                  key=lambda d: (COMPLEXITY[d["difficulty"]], d["minutes"], d["slug"]))[:4]
+    body = HEADER + AD_TOP + f"""
+<main>
+<section class="page-hero band">
+<nav class="crumbs"><a href="/">Gallery</a> › <span>How to make a mehndi cone</span></nav>
+<p class="eyebrow">Guide · Start here</p>
+<h1>How to make a mehndi cone at home — paste recipe &amp; steps</h1>
+<p class="lede">Fresh homemade paste stains darker than a shop cone that has sat on a shelf for months. This small batch (25 g of powder) fills about 2–3 cones — enough for both hands — and takes about 15 minutes of work plus 6–12 hours of resting while the dye releases. Natural henna only: if a paste promises instant jet-black colour, it is not henna and it is not safe.</p>
+</section>
+<section class="howto">
+<h2>What you need</h2>
+<ul class="plain-list">
+<li><strong>25 g body-art-quality natural henna powder</strong>, finely sifted — fresh, greenish-brown, smelling of hay. This is the ingredient never to economise on.</li>
+<li><strong>Lemon juice</strong> (about 60–75 ml), or cooled strong black tea / warm water for sensitive skin.</li>
+<li><strong>1 teaspoon sugar</strong> — keeps the paste tacky and flexible so lines cling instead of cracking.</li>
+<li><strong>1 teaspoon essential oil</strong> (lavender, tea tree or cajeput), optional and adults only — deepens the stain. Skip it for children.</li>
+<li><strong>Cellophane sheet</strong> (about 15 × 20 cm per cone), tape, a fine sieve, and a glass or ceramic bowl.</li>
+</ul>
+<h2>Step by step</h2>
+<ol class="steps">{steps_html}</ol>
+<h2>Consistency troubleshooting</h2>
+<ul class="plain-list">
+<li><strong>Lines break or the tip clogs:</strong> paste too thick or unsifted — stir in liquid a few drops at a time and re-sift.</li>
+<li><strong>Lines spread and blur:</strong> paste too thin — stir in a little more sifted powder and rest 30 minutes.</li>
+<li><strong>Paste cracks and falls off skin:</strong> not enough sugar, or the room is very dry — add a pinch more sugar next batch and keep the design warm.</li>
+<li><strong>Weak, pale stain:</strong> dye release was skipped or the paste was old — rest the full 6–12 hours and use fresh powder.</li>
+</ul>
+<p>Safety first: patch-test every new batch, keep paste away from eyes, and read the plain-language safety notes on our <a href="/about/">About &amp; Aftercare</a> page — including why 'black henna' must always be avoided. Aftercare (how long to leave paste on, how to get the darkest colour) lives there too.</p>
+</section>
+{AD_MID}<section class="faq"><h2>Questions</h2>{faq_html}</section>
+<section>
+<h2>Your cone is ready — draw one of these first</h2>
+<p class="lede">The simplest real designs in the collection, easiest first. Each opens with elements, honest drawing time and step-by-step copy instructions. More in <a href="/easiest/">simple mehndi designs</a> and the <a href="/beginner/">Beginner Corner</a>.</p>
+<div class="grid">
+{chr(10).join(card(d) for d in easy)}
+</div>
+</section>
+</main>
+""" + AD_BOTTOM + COLL_JS + footer()
+    write("how-to-make-mehndi-cone/index.html",
+          head("How to Make a Mehndi Cone at Home | Mehndi Studio",
+               "How to make a mehndi cone at home: natural henna paste recipe (powder, lemon, sugar), 6–12 hour dye release, rolling and filling the cone, safety and storage.",
+               "/how-to-make-mehndi-cone/", extra_ld=ld) + body)
+
 def credits_page():
     rows = "".join(
         f'<li class="credit-row"><a href="/designs/{d["slug"]}/"><img src="/assets/img/photos/{d["slug"]}.jpg" alt="" loading="lazy" width="60" height="75"></a>'
@@ -750,7 +877,12 @@ def sitemap():
             ("/easiest/", "monthly", "0.8"), ("/arabic/", "monthly", "0.7"),
             ("/mandala/", "monthly", "0.7"), ("/back-hand/", "monthly", "0.7"),
             ("/front-hand/", "monthly", "0.7"), ("/feet/", "monthly", "0.7"),
-            ("/kids/", "monthly", "0.7"), ("/credits/", "monthly", "0.4"),
+            ("/kids/", "monthly", "0.7"), ("/floral/", "monthly", "0.7"),
+            ("/traditional/", "monthly", "0.7"), ("/full-hand/", "monthly", "0.7"),
+            ("/arm/", "monthly", "0.7"), ("/finger/", "monthly", "0.7"),
+            ("/wedding-guest/", "monthly", "0.7"),
+            ("/how-to-make-mehndi-cone/", "monthly", "0.8"),
+            ("/credits/", "monthly", "0.4"),
             ("/privacy/", "yearly", "0.3")]
     items = "\n".join(f'  <url><loc>{BASE}{u}</loc><changefreq>{c}</changefreq><priority>{p}</priority></url>'
                       for u, c, p in urls)
@@ -790,7 +922,7 @@ def main():
                     ("How long does a full bridal set take?",
                      "A classic front-and-back set with feet usually takes 3–5 hours of drawing in total, plus at least 30 minutes of drying before the bride needs to move around.")])
     eid = [d for d in ALL if "Eid" in d["occasions"]]
-    collection("eid", "Eid Mehndi Designs — Chaand & Quick Henna | Mehndi Studio",
+    collection("eid", "Eid Mehndi Designs — Chaand & Quick | Mehndi Studio",
                "Eid mehndi designs from 5-minute chaand (moon) motifs to full festive palms — every design with difficulty, time and a step-by-step guide.",
                "Eid Mehndi Designs",
                "For Chaand Raat and Eid morning: quick designs you can draw in minutes, crescent-moon motifs, and full festive palms for when there is time to celebrate properly — all real photographs.",
@@ -801,9 +933,9 @@ def main():
                     ("I only have a few minutes on Eid morning. What should I pick?",
                      "Start with the simplest designs in this collection — the very simple ones take about 5–15 minutes and still look complete. The Easiest collection gathers all of them in one place.")])
     easiest = [d for d in ALL if d["difficulty"] in ("Very simple", "Simple")]
-    collection("easiest", "Easiest Mehndi Designs — Simple & Quick | Mehndi Studio",
+    collection("easiest", "Simple Mehndi Designs for Beginners | Mehndi Studio",
                "The easiest mehndi designs: very simple and simple real photographs a beginner can copy, most in under 20 minutes, each with elements and step-by-step copy guides.",
-               "Easiest Mehndi Designs",
+               "Simple Mehndi Designs — Easiest First",
                "Start here: the simplest real designs in the collection — few bold elements, lots of bare skin, most finished in under 20 minutes. Every one was judged copyable by a beginner in our curation pass: simplest lines and fewest elements first.",
                easiest, eyebrow="Easiest first")
     collection("arabic", "Arabic Mehndi Designs — Real Photos | Mehndi Studio",
@@ -836,6 +968,58 @@ def main():
                "Simple Mehndi for Kids",
                "The smallest, quickest designs in the collection — little flowers, dot trails and simple vines that take minutes, chosen for short attention spans and small hands. Natural henna only, and always patch-test first (see About & Aftercare).",
                [d for d in ALL if "Kids" in d["occasions"]], eyebrow="Kids collection")
+    collection("floral", "Floral Mehndi Designs — Real Photos | Mehndi Studio",
+               "Floral mehndi designs in real photographs: roses, flower vines and leafy trails for hands, arms and feet, easiest first, each with difficulty, time and copy steps.",
+               "Floral Mehndi Designs",
+               "Flowers are the heart of halal mehndi: roses, buds, vines and leaves, from a single five-petal flower to full floral bridal coverage. Every design here is a real photograph, sorted easiest first so a beginner can start at the top.",
+               [d for d in ALL if d["style"] == "Floral"], eyebrow="Style collection",
+               faq=[("What is the easiest floral mehndi design to copy?",
+                     "A single five-petal flower with a short leaf stem, or a simple flower vine along one side of the hand. Start with the very simple and simple designs at the top of this page — most take under 20 minutes."),
+                    ("Are floral designs suitable for Eid and weddings?",
+                     "Yes — floral trails suit Eid mornings and wedding guests alike. For a fuller festive look, pair a floral back hand with fingertip caps and a bracelet band at the wrist.")])
+    collection("traditional", "Traditional Mehndi Designs — Real Photos | Mehndi Studio",
+               "Traditional mehndi designs in real photographs: paisleys, jaali lattice, borders and full classic coverage, easiest first, each with difficulty, time and copy steps.",
+               "Traditional Mehndi Designs",
+               "The classic vocabulary: paisleys (ambi), jaali lattice netting, border bands, dots and fingertip caps, built up into full traditional coverage. Real photographs only, easiest first — the dense bridal-style sets are at the end.",
+               [d for d in ALL if d["style"] == "Traditional"], eyebrow="Style collection",
+               faq=[("What makes a mehndi design 'traditional'?",
+                     "Full, structured coverage built from paisleys, jaali (lattice) filling, borders and dots — the style worn for weddings and festivals across Pakistan and India for generations, as opposed to open Arabic trails."),
+                    ("How long does a traditional full-hand design take?",
+                     "A medium traditional design takes roughly 30–45 minutes per hand; detailed and bridal coverage can take hours. Every card here shows that design's own honest drawing time.")])
+    collection("full-hand", "Full Hand Mehndi Designs — Both Hands | Mehndi Studio",
+               "Full hand mehndi designs for both hands in real photographs: matching front-and-back sets from simple pairs to full bridal coverage, easiest first, with times and steps.",
+               "Full Hand Mehndi Designs — Both Hands",
+               "Matching sets for both hands together — the way mehndi is actually worn for Eid, weddings and festivals. Sorted easiest first: simple pairs at the top, full bridal coverage at the end. Planning a complete bridal look? Use the set planner on the bridal page.",
+               [d for d in ALL if d["placement"] == "Both hands"], eyebrow="Placement collection",
+               faq=[("Should both hands match exactly?",
+                     "Traditionally the two hands mirror each other, but many people now wear a fuller design on one hand and a lighter echo on the other. Either reads beautifully — matching sets here show the classic mirrored approach."),
+                    ("How do I draw on my own dominant hand?",
+                     "Draw the non-dominant hand first while both hands are free, let it dry fully, then copy onto the dominant hand slowly with elbows rested. Simpler designs from the top of this page are the forgiving place to start.")])
+    collection("arm", "Arm & Forearm Mehndi Designs | Mehndi Studio",
+               "Mehndi designs for arms and forearms in real photographs: forearm trails, bracelet bands and full bridal sleeves to the elbow, easiest first, with times and steps.",
+               "Arm & Forearm Mehndi Designs",
+               "From a single forearm vine to full bridal sleeves reaching the elbow. Arm designs finish a bridal set and photograph beautifully with bangles — every one here is a real photograph, easiest first.",
+               [d for d in ALL if d["placement"] in ("Forearm", "Full arm")], eyebrow="Placement collection",
+               faq=[("How far up the arm does bridal mehndi go?",
+                     "Classic bridal sets reach the elbow or just below it; modern brides often stop mid-forearm. The full-arm designs at the end of this page show the complete sleeve look with honest drawing times.")])
+    collection("finger", "Finger Mehndi Designs — Real Photos | Mehndi Studio",
+               "Finger mehndi designs in real photographs: fingertip caps, ring chains and leaf trails that finish a hand design, easiest first, each with difficulty, time and steps.",
+               "Finger Mehndi Designs",
+               "Fingertip caps, ring chains and slim leaf trails — the details that finish a hand. Every design here includes real fingertip work in the photograph, sorted easiest first so you can practise caps on their own before a full hand.",
+               [d for d in ALL if "fingertips" in d["elements"]], eyebrow="Placement collection",
+               faq=[("What is the simplest finger mehndi design?",
+                     "Fingertip caps: fill each fingertip solid or with a few neat lines, add one dot or tiny leaf below each nail. It takes minutes, suits every occasion, and is the classic finish for Eid and wedding-guest hands.")])
+    collection("wedding-guest", "Wedding Guest Mehndi Designs | Mehndi Studio",
+               "Mehndi designs for wedding guests in real photographs: festive but not bridal — medium and detailed hands, arms and feet, easiest first, each with time and copy steps.",
+               "Wedding Guest Mehndi Designs",
+               "For the wedding party, not the bride: festive, photogenic designs that stop short of full bridal coverage, so you celebrate without upstaging — or sitting for hours. Real photographs, easiest first; apply one to two days before the event for the deepest colour.",
+               [d for d in ALL if "Wedding" in d["occasions"] and d["difficulty"] != "Bridal"],
+               eyebrow="Occasion collection",
+               faq=[("When should a wedding guest apply mehndi?",
+                     "One to two days before the wedding. Natural henna reaches its deepest colour 24–48 hours after the paste comes off, so Chaand-style last-minute application looks pale in photos."),
+                    ("How much mehndi is right for a guest?",
+                     "Hands front and back with fingertip caps is the classic guest look; add feet for a multi-day celebration. Full sleeves to the elbow are traditionally the bride's — the designs here keep you festive and appropriate.")])
+    cone_guide()
     credits_page()
     my_collection_page()
     maker_page()

@@ -92,6 +92,12 @@ expect = {
     "kids/index.html": sum(1 for p in PHOTOS if "Kids" in p["occasions"]),
     "eid/index.html": sum(1 for p in PHOTOS if "Eid" in p["occasions"]),
     "bridal/index.html": sum(1 for p in PHOTOS if p["difficulty"] == "Bridal" or (p["difficulty"] == "Detailed" and "Wedding" in p["occasions"])),
+    "floral/index.html": sum(1 for p in PHOTOS if p["style"] == "Floral"),
+    "traditional/index.html": sum(1 for p in PHOTOS if p["style"] == "Traditional"),
+    "full-hand/index.html": sum(1 for p in PHOTOS if p["placement"] == "Both hands"),
+    "arm/index.html": sum(1 for p in PHOTOS if p["placement"] in ("Forearm", "Full arm")),
+    "finger/index.html": sum(1 for p in PHOTOS if "fingertips" in p["elements"]),
+    "wedding-guest/index.html": sum(1 for p in PHOTOS if "Wedding" in p["occasions"] and p["difficulty"] != "Bridal"),
 }
 for path, want in expect.items():
     got = page_cards(path)
