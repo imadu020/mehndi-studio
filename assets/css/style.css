@@ -249,3 +249,10 @@ a.save-btn.own-dl { text-decoration: none; display: inline-block; }
 .credit-row { display: flex; gap: .8rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: var(--r-m); padding: .5rem .8rem; font-size: .92rem; }
 .credit-row img { width: 60px; height: 75px; object-fit: cover; border-radius: var(--r-s); display: block; }
 .howto h2 { margin-top: var(--s4); }
+
+/* ---- 11 Dec deep review: 44px touch targets ---- */
+.site-head nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.filter-row select, .plan-controls select { min-height: 44px; }
+.save-btn, .maker-opt { min-height: 44px; }
+.maker-opt.swatch { width: 44px; height: 44px; }
+.btn { min-height: 44px; }

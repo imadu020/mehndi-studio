@@ -1,6 +1,6 @@
 # Mehndi Studio
 
-Free mehndi & henna design gallery — **353 real photographs** of real henna
+Free mehndi & henna design gallery — **333 real photographs** of real henna
 (rebuilt 9 Dec 2026; the previous 102 AI-generated illustrations were removed
 entirely). Every design is halal (flowers, leaves, paisleys, mandalas and
 patterns only — no faces, figures, animals or deity imagery) and passed a

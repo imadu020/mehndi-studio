@@ -1,7 +1,7 @@
 # Licences & credits
 
 - **Design photographs (assets/img/photos/*.jpg):** real photographs of real
-  henna, sourced 9 Dec 2026 from Wikimedia Commons (279) and Openverse (74)
+  henna, sourced 9 Dec 2026 from Wikimedia Commons (267) and Openverse (66)
   under free licences only — CC0, public domain, CC BY and CC BY-SA
   (NC and ND material was rejected at the licence gate). Every photograph's
   author, licence and original page are recorded in `photos_licences.json`

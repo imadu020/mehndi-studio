@@ -25,7 +25,32 @@ def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
              .replace('"', "&quot;"))
 
+def _fit_title(title):
+    if len(title) <= 60:
+        return title
+    cut = title[:60].rsplit(" ", 1)[0].rstrip(" —|·,")
+    return cut
+
+def _fit_desc(desc):
+    desc = " ".join(desc.split())
+    if len(desc) > 160:
+        cut = desc[:160].rsplit(" ", 1)[0].rstrip(" ,;·—")
+        desc = cut if cut.endswith(".") else cut + "."
+        while len(desc) > 160:
+            desc = desc[:-2].rsplit(" ", 1)[0].rstrip(" ,;·—") + "."
+    pads = [" Free, no sign-up — real photographs only, halal designs.",
+            " Easiest designs first, with honest drawing times.",
+            " Download or print any design to copy it at home.",
+            " Free to download and print.", " No sign-up needed."]
+    i = 0
+    while len(desc) < 140 and i < len(pads):
+        if len(desc) + len(pads[i]) <= 160:
+            desc += pads[i]
+        i += 1
+    return desc
+
 def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
+    title, desc = _fit_title(title), _fit_desc(desc)
     url = BASE + path
     og = og_img or (BASE + "/assets/og.png")
     ld = ""
@@ -165,8 +190,9 @@ def home():
     assert all(d["beauty"] == 3 for d in panel + picks), "hero/picks must be beauty tier 3"
     panel_html = "\n".join(
         f'    <a href="/designs/{d["slug"]}/"><img src="/assets/img/photos/{d["slug"]}.jpg" '
-        f'alt="{esc(d["name"])} mehndi design — real photo" width="{d["img_w"]}" height="{d["img_h"]}"></a>'
-        for d in panel)
+        f'alt="{esc(d["name"])} mehndi design — real photo" width="{d["img_w"]}" height="{d["img_h"]}"'
+        f'{" fetchpriority=\"high\"" if i == 0 else " loading=\"lazy\""}></a>'
+        for i, d in enumerate(panel))
     def opts(vals):
         return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in vals)
     ld = {"@context": "https://schema.org", "@graph": [
@@ -273,7 +299,7 @@ def home():
 </section>
 </main>
 """ + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + COLL_JS + footer()
-    write("index.html", head(f"Mehndi Studio — {len(ALL)} Real Mehndi Design Photos with Step-by-Step Guides",
+    write("index.html", head(f"Mehndi Studio — {len(ALL)} Real Mehndi Designs & Guides",
           f"Browse {len(ALL)} real mehndi design photographs — halal designs only (flowers, paisleys, mandalas, patterns), easiest first, with difficulty, time and a step-by-step guide to copy each one.",
           "/", extra_ld=ld) + body)
 
@@ -294,7 +320,13 @@ def design_page(d):
               "license": d["photo_license_url"] or None,
               "acquireLicensePage": d["photo_page"]}
     ld = {"@context": "https://schema.org", "@graph": [steps_ld, crumbs, img_ld]}
-    rel = [x for x in ALL if x is not d and (x["style"] == d["style"] or x["difficulty"] == d["difficulty"])][:3]
+    def _rel_score(x):
+        return ((3 if x["style"] == d["style"] else 0)
+                + (2 if x["placement"] == d["placement"] else 0)
+                + (1 if x["difficulty"] == d["difficulty"] else 0)
+                + len(set(x["elements"]) & set(d["elements"])))
+    rel = sorted((x for x in ALL if x is not d),
+                 key=lambda x: (-_rel_score(x), x["slug"]))[:3]
     def step_li(i, s):
         return f"<li>{esc(s)}</li>"
     steps_html = "\n".join(step_li(i, s) for i, s in enumerate(d["steps"]))
@@ -338,8 +370,8 @@ def design_page(d):
 </main>
 """ + AD_BOTTOM + COLL_JS + footer()
     write(f"designs/{d['slug']}/index.html",
-          head(f"{d['name']} Mehndi Design — {d['difficulty']}, {d['minutes']} min | Mehndi Studio",
-               f"{d['name']}: a {d['difficulty'].lower()} {d['style'].lower()} mehndi design (real photo) for {occ_links.lower()}, about {d['minutes']} minutes, with the design's elements and a step-by-step guide to copy it.",
+          head(f"{d['name']} Mehndi | Mehndi Studio",
+               f"{d['name']}: {d['difficulty'].lower()} {d['style'].lower()} mehndi design in a real photo, about {d['minutes']} minutes. See its elements and follow the step-by-step copy guide.",
                f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/photos/{d['slug']}.jpg", extra_ld=ld) + body)
 
 # ================= COLLECTION PAGES =================
@@ -433,7 +465,7 @@ def beginner():
 </main>
 """ + AD_BOTTOM + COLL_JS + footer()
     write("beginner/index.html",
-          head("Beginner Corner — Learn Mehndi with the Easiest Real Designs | Mehndi Studio",
+          head("Beginner Corner — Learn Mehndi, Easiest First | Mehndi Studio",
                "New to henna? How to use Mehndi Studio, how to apply mehndi step by step (cone handling, basic strokes), and the five easiest real designs to learn with, in order.",
                "/beginner/", extra_ld=ld) + body)
 
@@ -745,7 +777,7 @@ def main():
     beginner()
     designs_index()
     bridal = [d for d in ALL if d["difficulty"] == "Bridal" or (d["difficulty"] == "Detailed" and "Wedding" in d["occasions"])]
-    collection("bridal", "Bridal Mehndi Collection — Full-Hand & Modern Bridal Designs | Mehndi Studio",
+    collection("bridal", "Bridal Mehndi Designs — Full Sets | Mehndi Studio",
                "Bridal mehndi designs: classic full-hand sets front and back, arms to the elbow, bridal feet, and a modern minimal bridal — each with time, steps and printable sheet.",
                "Bridal Mehndi Collection",
                "The full bridal shelf: classic full-hand sets, arms to the elbow, bridal feet and ankles — every one a real photograph. Every design lists its real drawing time, so you can plan the day honestly.",
@@ -758,7 +790,7 @@ def main():
                     ("How long does a full bridal set take?",
                      "A classic front-and-back set with feet usually takes 3–5 hours of drawing in total, plus at least 30 minutes of drying before the bride needs to move around.")])
     eid = [d for d in ALL if "Eid" in d["occasions"]]
-    collection("eid", "Eid Mehndi Designs — Chaand, Quick & Festive Henna | Mehndi Studio",
+    collection("eid", "Eid Mehndi Designs — Chaand & Quick Henna | Mehndi Studio",
                "Eid mehndi designs from 5-minute chaand (moon) motifs to full festive palms — every design with difficulty, time and a step-by-step guide.",
                "Eid Mehndi Designs",
                "For Chaand Raat and Eid morning: quick designs you can draw in minutes, crescent-moon motifs, and full festive palms for when there is time to celebrate properly — all real photographs.",
@@ -769,7 +801,7 @@ def main():
                     ("I only have a few minutes on Eid morning. What should I pick?",
                      "Start with the simplest designs in this collection — the very simple ones take about 5–15 minutes and still look complete. The Easiest collection gathers all of them in one place.")])
     easiest = [d for d in ALL if d["difficulty"] in ("Very simple", "Simple")]
-    collection("easiest", "Easiest Mehndi Designs — Simple Real Photos to Copy | Mehndi Studio",
+    collection("easiest", "Easiest Mehndi Designs — Simple & Quick | Mehndi Studio",
                "The easiest mehndi designs: very simple and simple real photographs a beginner can copy, most in under 20 minutes, each with elements and step-by-step copy guides.",
                "Easiest Mehndi Designs",
                "Start here: the simplest real designs in the collection — few bold elements, lots of bare skin, most finished in under 20 minutes. Every one was judged copyable by a beginner in our curation pass: simplest lines and fewest elements first.",
@@ -789,7 +821,7 @@ def main():
                "Back Hand Mehndi Designs",
                "Designs for the back of the hand — the most-photographed view in mehndi: trailing vines, centred mandalas, bracelet bands and full bridal coverage.",
                [d for d in ALL if d["placement"] == "Back hand"], eyebrow="Placement collection")
-    collection("front-hand", "Front Hand (Palm) Mehndi Designs — Real Photos | Mehndi Studio",
+    collection("front-hand", "Front Hand & Palm Mehndi Designs | Mehndi Studio",
                "Front hand and palm mehndi designs in real photographs: centred palms, full coverage and simple first designs, each with a step-by-step copy guide.",
                "Front Hand Mehndi Designs",
                "Designs for the palm side: the deepest-staining skin on the hand, home of the classic centred palm design and full bridal fronts.",
@@ -799,7 +831,7 @@ def main():
                "Feet Mehndi Designs",
                "For feet and ankles: anklet chains, toe rings of dots, and full bridal feet — the finishing touch of a complete set.",
                [d for d in ALL if d["placement"] == "Feet"], eyebrow="Placement collection")
-    collection("kids", "Simple Mehndi Designs for Kids — Real Photos | Mehndi Studio",
+    collection("kids", "Simple Mehndi Designs for Kids | Mehndi Studio",
                "Simple mehndi designs for kids: the easiest real photographs — small flowers, dots and vines a child can sit still for, each with a step-by-step copy guide.",
                "Simple Mehndi for Kids",
                "The smallest, quickest designs in the collection — little flowers, dot trails and simple vines that take minutes, chosen for short attention spans and small hands. Natural henna only, and always patch-test first (see About & Aftercare).",
