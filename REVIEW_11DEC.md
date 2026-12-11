@@ -109,3 +109,11 @@ Beginner Corner copy — Malika ranks with that vocabulary.
 - Beginner-shape vocabulary copy (gol tikki etc.) — noted above.
 - PIN_PACK.md still references the pre-audit catalogue (internal doc,
   not served as a page; regenerate before any Pinterest push).
+
+## Deploy + live verification
+Pushed to `main`; Cloudflare Pages auto-deployed. Live checks: homepage
+prints 333, /easiest/ /credits/ design page sitemap photo all 200,
+removed design URL correctly 404, new title template live. IndexNow:
+key file live (200); Bing single-URL submission accepted (202);
+batch submission returned 403 from both api.indexnow.org and Bing —
+retry batch later, sitemap is exact meanwhile.
