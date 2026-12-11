@@ -85,3 +85,11 @@ substantial slice of the catalogue with its own copy.
 - Catalogue growth still blocked on lawful supply (no Unsplash/Pexels/
   Pixabay keys); 333 verified, never padded. PIN_PACK.md still stale.
 - IndexNow batch result recorded below after deploy.
+
+## Deploy + live verification
+Commit f6e10ca pushed to `main` (ls-remote verified); Cloudflare Pages
+auto-deployed. Live 200: home, /floral/ /traditional/ /full-hand/ /arm/
+ /finger/ /wedding-guest/ /how-to-make-mehndi-cone/ /easiest/ /beginner/
+sitemap.xml (357 URLs live); new easiest title and floral count line
+verified live. IndexNow: key file 200; batch of 12 URLs accepted —
+api.indexnow.org 200 and Bing 200 (the earlier 403 batch issue is gone).
