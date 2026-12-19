@@ -1,7 +1,7 @@
 /* Mehndi Studio — design elevation (kit §0–§7 + Pass 2).
    Identity: hard deep henna maroon #7F1D1D, byte-identical. The colour is now
    a field (deep hero/closing bands, tinted sections, maroon-tinted shadows),
-   not a garnish. Display face: Georgia serif; UI/body: Inter (loaded). */
+   not a garnish. Display/UI: Nunito (human rounded type, 18 Dec fleet standard); headings ExtraBold. */
 :root {
   --brand: #7F1D1D;
   --brand-deep: #360D0D;
@@ -18,8 +18,8 @@
   --r-s: 10px; --r-m: 14px; --r-l: 20px; --r-pill: 999px;
   --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px;
   --sec: clamp(56px, 9vw, 96px);
-  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: Georgia, "Times New Roman", serif;
+  --font-ui: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Nunito", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 html, body { overflow-x: clip; }
@@ -44,7 +44,7 @@ a { color: var(--brand); }
 
 /* ---------- layout & type ---------- */
 main { max-width: 1180px; margin: 0 auto; padding: 0 24px var(--s5); }
-h1, h2, h3 { font-family: var(--font-display); color: var(--ink); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 800; color: var(--ink); }
 h1 { font-size: clamp(2rem, 3.6vw, 2.4rem); line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 var(--s2); }
 h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 var(--s2); }
 h3 { font-size: 1.2rem; line-height: 1.25; }
@@ -260,3 +260,10 @@ a.save-btn.own-dl { text-decoration: none; display: inline-block; }
 /* Accessibility (11 Dec audit): skip link */
 .skip-link{position:absolute;left:-9999px;top:0;background:#111;color:#fff;padding:12px 16px;z-index:9999;border-radius:0 0 8px 0;font-weight:600}
 .skip-link:focus{left:0}
+
+/* Answer-in-10-seconds (differentiator, generator-integrated 19 Dec) */
+.qa10 { max-width: 860px; margin: 2.5rem auto; padding: 1.4rem 1.2rem; background: var(--tint-1); border: 1px solid var(--line); border-radius: var(--r-l); }
+.qa10 h2 { margin-top: 0; color: var(--brand-ink); }
+.qa10 h3 { margin: 1.1rem 0 .3rem; }
+.qa10 p { line-height: 1.65; }
+.qa10 .trust { font-weight: 700; margin-top: 1rem; }

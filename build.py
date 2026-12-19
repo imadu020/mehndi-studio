@@ -90,7 +90,7 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 <meta name="theme-color" content="#7F1D1D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 {ld}</head>
 """
@@ -123,7 +123,7 @@ def footer(smartlink=SMARTLINK):
     if smartlink:
         sl = f' · <a href="{smartlink}" target="_blank" rel="sponsored noopener">Sponsored</a>'
     return f"""{FLEET_DIR}
-<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. Every design is a real photograph, credited to its photographer — see <a href="/credits/">Photo Credits</a>. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/how-to-make-mehndi-cone/">How to make a mehndi cone</a> · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">{NAME} — free mehndi &amp; henna designs with step-by-step guides. Every design is a real photograph, credited to its photographer — see <a href="/credits/">Photo Credits</a>. · <a href="/#all-our-websites">All our websites</a>{sl} · <a href="/how-to-make-mehndi-cone/">How to make a mehndi cone</a> · <a href="/how-to-draw-mandala-mehndi/">Draw a mandala step by step</a> · <a href="/how-to-make-mehndi-darker-and-last-longer/">Darker mehndi aftercare</a> · <a href="/privacy/">Privacy</a></footer>
 <script src="/assets/js/ads.js" defer></script>
 </body>
 </html>
@@ -179,6 +179,21 @@ def write(path, content):
     print("wrote", path)
 
 # ================= HOME (gallery + filters) =================
+
+QA10_HOME = """<section class="qa10" aria-label="Answer in 10 seconds">
+<h2>Answer in 10 seconds</h2>
+<h3>What is the easiest mehndi design for beginners?</h3>
+<p>A central mandala (gol tikki) with dots and fingertip bands on the front hand — circles, petals and dots forgive a shaky hand. Start with the <a href="/easiest/">easiest designs</a>, most under 20 minutes.</p>
+<h3>How can I make my mehndi darker?</h3>
+<p>Fresh paste, 6–8 hours of contact, scrape instead of washing, keep water away while the stain develops, and keep hands warm. Full <a href="/how-to-make-mehndi-darker-and-last-longer/">aftercare guide</a>.</p>
+<h3>How long does mehndi last?</h3>
+<p>Usually 7–14 days, with colour peaking around 48 hours after the paste comes off. Palms stain darkest and last longest.</p>
+<h3>How do I draw a mandala mehndi step by step?</h3>
+<p>Centre dot first, then rings outward: petal ring, guide circle, filler band, dotted halo. Plan your rings in the <a href="/how-to-draw-mandala-mehndi/">mandala step-by-step guide</a>.</p>
+<p class="trust">Free · No sign-up · Real photographs only · Halal designs (flowers, paisleys, mandalas, patterns)</p>
+</section>
+"""
+
 def home():
     import datetime
     diffs = ["Very simple", "Simple", "Medium", "Detailed", "Bridal"]
@@ -305,10 +320,12 @@ def home():
     <a href="/finger/">Finger designs · {sum(1 for d in ALL if 'fingertips' in d['elements'])}</a>
     <a href="/wedding-guest/">Wedding-guest designs · {sum(1 for d in ALL if 'Wedding' in d['occasions'] and d['difficulty'] != 'Bridal')}</a>
     <a href="/how-to-make-mehndi-cone/">How to make a mehndi cone at home</a>
+    <a href="/how-to-draw-mandala-mehndi/">How to draw a mandala mehndi step by step</a>
+    <a href="/how-to-make-mehndi-darker-and-last-longer/">How to make mehndi darker &amp; last longer</a>
     <a href="/credits/">Photo credits</a>
   </div>
 </section>
-<section class="closing band">
+{QA10_HOME}<section class="closing band">
   <p class="eyebrow eyebrow-light">Mehndi Studio</p>
   <h2>Find a mehndi design you love — and learn to draw it yourself.</h2>
   <p class="closing-lede">Browse the full gallery, save favourites to <a href="/collection/">My Collection</a> on this device, or <a href="/bridal/#planner">plan a complete bridal set</a> in under a minute.</p>
@@ -856,6 +873,216 @@ def cone_guide():
                "How to make a mehndi cone at home: natural henna paste recipe (powder, lemon, sugar), 6–12 hour dye release, rolling and filling the cone, safety and storage.",
                "/how-to-make-mehndi-cone/", extra_ld=ld) + body)
 
+
+def darker_guide():
+    faq = [("How can I make my mehndi darker?",
+            "Fresh paste, 6–8 hours of contact, scrape instead of washing, keep water away while the stain develops, and keep hands warm."),
+           ("How long does mehndi last?",
+            "Usually 7–14 days, with colour peaking around 48 hours after the paste comes off. Palms stain darkest; arms and feet fade faster."),
+           ("How long should I keep mehndi on before removing it?",
+            "6–8 hours is a good target; overnight gives the deepest stain for most people. Under 2 hours usually means a pale orange result."),
+           ("What is the easiest mehndi design for beginners?",
+            "A central mandala with dots and fingertip bands on the front hand — see our easiest-first collection and the step-by-step mandala guide.")]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": "How can I make my mehndi darker and last longer?",
+         "description": "How long mehndi lasts, how long to keep it on, and honest aftercare for a darker stain.",
+         "mainEntityOfPage": BASE + "/how-to-make-mehndi-darker-and-last-longer/"},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Darker mehndi aftercare",
+             "item": BASE + "/how-to-make-mehndi-darker-and-last-longer/"}]}]}
+    faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
+    body = HEADER + AD_TOP + f"""
+<main id="main" tabindex="-1">
+<section class="page-hero band">
+<nav class="crumbs"><a href="/">Gallery</a> › <span>Darker mehndi aftercare</span></nav>
+<p class="eyebrow">Guide · Aftercare</p>
+<h1>How to make mehndi darker &amp; last longer</h1>
+<p class="lede">Dark mehndi is mostly patience: fresh paste, hours of contact, warmth, and keeping water away while the stain develops. No shortcuts, and no chemical “black henna” — ever.</p>
+</section>
+<section class="qa10" aria-label="Answer in 10 seconds">
+<h2>Answer in 10 seconds</h2>
+<p><strong>Darker:</strong> fresh paste + 6–8 hours on skin + scrape off, don't wash + no water/soap while it develops + warm hands. <strong>Lasts:</strong> 7–14 days, deepest at about 48 hours. <strong>Keep paste on:</strong> 6–8 hours, overnight for the deepest colour.</p>
+</section>
+<section class="howto">
+<h2>The aftercare that works</h2>
+<ul class="plain-list">
+<li><strong>Fresh, natural paste</strong> — old shop cones give weak colour. Make your own with our <a href="/how-to-make-mehndi-cone/">mehndi cone guide</a> (25 g powder, 6–12 hour dye release).</li>
+<li><strong>Keep it on 6–8 hours</strong> if you can; overnight is common before Eid or a wedding. Longer contact, darker stain.</li>
+<li><strong>Scrape, do not wash</strong> — remove dried paste by rubbing/scraping, then avoid water and soap on the design for as long as practical (many people aim for 12–24 hours).</li>
+<li><strong>Warmth helps</strong> — warm hands develop colour faster than cold ones; keep hands warm while the paste is on and after removal.</li>
+<li><strong>Moisturise after the first day</strong> to slow fading, and avoid exfoliating scrubs on the design.</li>
+</ul>
+<h2>How long does mehndi last?</h2>
+<p>Typically <strong>7–14 days</strong>. Colour peaks around <strong>48 hours</strong> after removal — it often looks orange at first and deepens — then fades as skin renews. Palms stain darkest and hold longest; the back of the hand, arms and feet fade faster. That is why bridal and Eid mehndi is applied one to two days before the event, not the same morning.</p>
+<h2>Safety, plainly</h2>
+<p>Avoid “black henna”: it can contain PPD, a chemical that causes serious allergic reactions and scarring. Natural henna is reddish-brown, never jet black. Patch-test new paste on the inner arm first. Every design in this studio is a real photograph, halal-curated: flowers, leaves, paisleys, mandalas and geometric patterns only — no faces, figures or animals.</p>
+<p>Start with the <a href="/easiest/">easiest designs</a> or the <a href="/beginner/">Beginner Corner</a>, and draw a mandala step by step from the centre dot outward with our <a href="/how-to-draw-mandala-mehndi/">mandala guide</a>.</p>
+</section>
+{AD_MID}<section class="faq"><h2>Questions, answered</h2>{faq_html}</section>
+</main>
+""" + AD_BOTTOM + COLL_JS + footer()
+    write("how-to-make-mehndi-darker-and-last-longer/index.html",
+          head("How to Make Mehndi Darker & Last Longer | Mehndi Studio",
+               "How long mehndi lasts (7–14 days, peak at 48 hours), how long to keep paste on (6–8 hours), and honest aftercare for a darker stain — no black henna, ever.",
+               "/how-to-make-mehndi-darker-and-last-longer/", extra_ld=ld) + body)
+
+def mandala_guide():
+    faq = [("How do I draw a mandala mehndi step by step?",
+            "Centre dot first, then work outward ring by ring: small circle, petal ring (compass points first), guide circle, filler band, dotted halo. Each ring checks the one before it."),
+           ("What is the easiest mandala for a beginner?",
+            "A three-ring palm mandala with eight petals and a dotted halo — about 10–15 minutes, and the dots forgive uneven spacing."),
+           ("How long does a simple mandala mehndi design take?",
+            "About 10–15 minutes for three rings, 20–30 minutes for four or five rings with finger bands or a wrist cuff. First attempts run slower; practise the rings on paper first."),
+           ("Why does my mandala look lopsided?",
+            "Usually the petal ring was drawn in order around the circle, so small spacing errors added up. Draw petals at 12, 3, 6 and 9 o'clock first, then fill the gaps — and let the dotted halo absorb what is left.")]
+    steps = [
+        ("Place the centre dot", "Rest the hand flat, fingers relaxed. Put one neat dot at the centre of the palm (or back of hand) — roughly where the main creases cross. Everything is measured from this dot."),
+        ("Draw the heart circle", "A small circle about 1 cm wide around the dot. Fill it solid, leave the dot alone inside, or ring it with eight mini-dots."),
+        ("Add the petal ring — compass first", "Draw four petals at 12, 3, 6 and 9 o'clock, then fill the four gaps. This is the whole secret to even spacing: never draw petals one after another around the circle."),
+        ("Pull a guide circle", "One thin circle around the petal tips. It audits the ring — a petal that sits wide or short shows up here, while you can still balance it with the next ring."),
+        ("Add a filler band", "Between guide circles, choose one forgiving filler: dots, scallops (humps), or small leaves. Dots forgive the most; scallops look like lace."),
+        ("Second petals, offset", "A ring of larger petals sitting in the gaps of the first ring, not aligned with it. A dot or vein line inside each petal adds depth for almost no effort."),
+        ("Finish with the dotted halo", "A ring of dots standing off the petals by a finger's width of clear skin, then one fine circle beyond the dots to close the medallion. The halo hides small unevenness better than any other ring."),
+        ("Fingers and wrist (optional)", "Two fine lines with dots between them at each finger's middle joint, a small petal at each finger base pointing at the mandala, and a scalloped band at the wrist. Quiet fingers make the centre look richer."),
+    ]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "HowTo", "name": "How to draw a mandala mehndi design step by step",
+         "description": "Draw a mandala mehndi ring by ring: centre dot, petal ring, guide circle, filler band and dotted halo, with a ring planner for placement, size and honest time.",
+         "totalTime": "PT20M",
+         "supply": [{"@type": "HowToSupply", "name": n} for n in
+                    ("One fresh natural henna cone with a fine tip", "Paper for a practice ring", "Tissue for blotting")],
+         "step": [{"@type": "HowToStep", "position": i + 1, "name": t, "text": x}
+                  for i, (t, x) in enumerate(steps)]},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Gallery", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "How to draw a mandala mehndi",
+             "item": BASE + "/how-to-draw-mandala-mehndi/"}]}]}
+    steps_html = "".join(f"<li><strong>{esc(t)}.</strong> {esc(x)}</li>" for t, x in steps)
+    faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
+    easy = sorted((d for d in ALL if d["style"] == "Mandala"),
+                  key=lambda d: (COMPLEXITY[d["difficulty"]], d["minutes"], d["slug"]))[:4]
+    planner = """
+<section class="planner" id="ring-planner">
+<h2>Mandala ring planner — your design, planned before the cone</h2>
+<p class="lede">Pick where it goes, how many rings, and how it finishes. You get the exact ring-by-ring plan, a size guide, and an honest time estimate — copy it, print it, or save it on this device.</p>
+<div class="plan-controls filter-row">
+<label>Placement <select id="mp-place">
+<option value="palm" selected>Front hand (palm)</option>
+<option value="back">Back of hand</option>
+<option value="foot">Top of foot</option>
+<option value="wrist">Wrist mini</option>
+</select></label>
+<label>Rings <select id="mp-rings">
+<option value="3" selected>3 rings — easiest first mandala</option>
+<option value="4">4 rings — classic</option>
+<option value="5">5 rings — full medallion</option>
+</select></label>
+<label>Petals per ring <select id="mp-petals">
+<option value="8" selected>8 petals</option>
+<option value="12">12 petals — denser</option>
+</select></label>
+<label>Finish <select id="mp-finish">
+<option value="none" selected>Mandala only</option>
+<option value="fingers">+ finger bands</option>
+<option value="full">+ fingers &amp; wrist cuff</option>
+</select></label>
+</div>
+<div class="plan-output" id="mp-output" aria-live="polite"></div>
+<p class="plan-actions"><button class="btn" type="button" id="mp-copy">Copy my plan</button>
+<button class="btn ghost" type="button" id="mp-print">Print my plan</button>
+<button class="btn ghost" type="button" id="mp-clear">Clear saved plan</button>
+<span class="plan-saved-note" id="mp-note" hidden></span></p>
+<p class="pin-note">Times are honest estimates for a careful beginner, not a promise — your first mandala runs slower, the third much faster. Saved on this device only.</p>
+</section>
+<script>
+(function(){
+var place=document.getElementById('mp-place'),rings=document.getElementById('mp-rings'),
+petals=document.getElementById('mp-petals'),finish=document.getElementById('mp-finish'),
+out=document.getElementById('mp-output'),note=document.getElementById('mp-note');
+var SIZES={palm:['Front hand (palm)','6–7 cm across','the palm stains darkest, so even thin lines read clearly'],
+back:['Back of hand','5–6 cm across','the most-photographed view; leave clear skin around the halo'],
+foot:['Top of foot','5–6 cm across','centre it over the instep, toes left quiet or dotted'],
+wrist:['Wrist mini','3–4 cm across','small and quick; three rings is plenty here']};
+var RINGNAMES=['Heart circle around the centre dot','Petal ring (compass points first, then fill gaps)',
+'Guide circle + filler band (dots, scallops or small leaves)','Second petal ring, offset into the gaps',
+'Dotted halo + closing circle'];
+function plan(){
+ var r=+rings.value,p=+petals.value,sz=SIZES[place.value];
+ var mins=4+r*3+(p===12?3:0)+(finish.value==='fingers'?6:finish.value==='full'?10:0);
+ var lines=[];
+ for(var i=0;i<r;i++){lines.push('Ring '+(i+1)+': '+RINGNAMES[i]+(i===1||i===3?' — '+p+' petals':''));}
+ if(finish.value!=='none')lines.push('Fingers: two fine lines with dots between at each middle joint; small petal at each finger base.');
+ if(finish.value==='full')lines.push('Wrist: scalloped band between two lines, one dot inside each scallop.');
+ var text='My mandala plan — '+sz[0]+', '+r+' rings, '+p+' petals\\nSize: about '+sz[1]+' ('+sz[2]+')\\n'+
+   lines.map(function(l,i){return (i+1)+'. '+l;}).join('\\n')+
+   '\\nEstimated drawing time: about '+mins+'–'+(mins+8)+' minutes (careful beginner).\\nKeep paste on 6–8 hours; colour peaks at about 48 hours.';
+ out.innerHTML='<p><strong>'+sz[0]+'</strong> · about '+sz[1]+' — '+sz[2]+'.</p><ol class="steps">'+
+   lines.map(function(l){return '<li>'+l+'</li>';}).join('')+'</ol>'+
+   '<p><strong>Estimated drawing time: about '+mins+'–'+(mins+8)+' minutes.</strong> Then keep the paste on 6–8 hours; see the <a href="/how-to-make-mehndi-darker-and-last-longer/">aftercare guide</a> for the darkest stain.</p>';
+ try{localStorage.setItem('mehndi-mandala-plan',JSON.stringify({place:place.value,rings:rings.value,petals:petals.value,finish:finish.value}));}catch(e){}
+ return text;
+}
+try{var saved=JSON.parse(localStorage.getItem('mehndi-mandala-plan')||'null');
+ if(saved){place.value=saved.place;rings.value=saved.rings;petals.value=saved.petals;finish.value=saved.finish;}}catch(e){}
+[place,rings,petals,finish].forEach(function(el){el.addEventListener('change',plan);});
+plan();
+document.getElementById('mp-copy').addEventListener('click',function(){
+ var t=plan();
+ if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){note.hidden=false;note.textContent='Plan copied.';});}
+ else{note.hidden=false;note.textContent=t;}});
+document.getElementById('mp-print').addEventListener('click',function(){window.print();});
+document.getElementById('mp-clear').addEventListener('click',function(){
+ try{localStorage.removeItem('mehndi-mandala-plan');}catch(e){}
+ note.hidden=false;note.textContent='Saved plan cleared from this device.';});
+})();
+</script>
+"""
+    body = HEADER + AD_TOP + f"""
+<main id="main" tabindex="-1">
+<section class="page-hero band">
+<nav class="crumbs"><a href="/">Gallery</a> › <span>How to draw a mandala mehndi</span></nav>
+<p class="eyebrow">Guide · Step by step</p>
+<h1>How to draw a mandala mehndi design step by step</h1>
+<p class="lede">A mandala is not one hard drawing — it is three to five easy rings, each one checking the ring before it. Centre dot, petals, dots, halo: a beginner's first clean mandala takes about 10–15 minutes.</p>
+</section>
+<section class="qa10" aria-label="Answer in 10 seconds">
+<h2>Answer in 10 seconds</h2>
+<p><strong>Order:</strong> centre dot → heart circle → petal ring (compass points first) → guide circle → filler band → dotted halo. <strong>Easiest:</strong> 3 rings, 8 petals, palm centre. <strong>Time:</strong> about 10–15 minutes; 20–30 with finger bands. Sketch it first in the <a href="/maker/">Mandala Maker</a>.</p>
+</section>
+{planner}
+<section class="howto">
+<h2>Step by step</h2>
+<ol class="steps">{steps_html}</ol>
+<h2>Fixing the three beginner problems</h2>
+<ul class="plain-list">
+<li><strong>Lopsided petals:</strong> you drew around the circle in order and errors added up. Compass points first (12, 3, 6, 9), then fill gaps — every ring, every time.</li>
+<li><strong>Wobbly circles:</strong> turn the hand, not the wrist, and let the paste fall as a thread just off the skin instead of dragging the tip. A dotted halo over a wobbly circle hides it completely.</li>
+<li><strong>Blobs at joins:</strong> ease off the squeeze before you stop moving, then lift. Pausing with pressure on is what makes the blob.</li>
+</ul>
+<p>Before your first design you need paste and a cone: our <a href="/how-to-make-mehndi-cone/">step-by-step cone guide</a> covers the recipe, dye-release timing and safety. After drawing, the <a href="/how-to-make-mehndi-darker-and-last-longer/">aftercare guide</a> covers keeping it on 6–8 hours for the darkest colour.</p>
+</section>
+{AD_MID}<section class="faq"><h2>Questions</h2>{faq_html}</section>
+<section>
+<h2>Copy a real one — easiest mandalas first</h2>
+<p class="lede">Real photographs from the collection, easiest first. Each opens with elements, honest drawing time and step-by-step copy instructions. More in <a href="/mandala/">mandala designs</a> and the <a href="/easiest/">easiest collection</a>.</p>
+<div class="grid">
+{chr(10).join(card(d) for d in easy)}
+</div>
+</section>
+</main>
+""" + AD_BOTTOM + COLL_JS + footer()
+    write("how-to-draw-mandala-mehndi/index.html",
+          head("How to Draw Mandala Mehndi Step by Step | Mehndi Studio",
+               "How to draw a mandala mehndi step by step: centre dot, petal rings, dotted halo — with a free ring planner for placement, size and honest drawing time.",
+               "/how-to-draw-mandala-mehndi/", extra_ld=ld) + body)
+
 def credits_page():
     rows = "".join(
         f'<li class="credit-row"><a href="/designs/{d["slug"]}/"><img src="{deriv(d, "thumbs", 160)[0]}" alt="" loading="lazy" decoding="async" width="60" height="75"></a>'
@@ -893,6 +1120,8 @@ def sitemap():
             ("/arm/", "monthly", "0.7"), ("/finger/", "monthly", "0.7"),
             ("/wedding-guest/", "monthly", "0.7"),
             ("/how-to-make-mehndi-cone/", "monthly", "0.8"),
+            ("/how-to-draw-mandala-mehndi/", "monthly", "0.8"),
+            ("/how-to-make-mehndi-darker-and-last-longer/", "monthly", "0.8"),
             ("/credits/", "monthly", "0.4"),
             ("/privacy/", "yearly", "0.3")]
     items = "\n".join(f'  <url><loc>{BASE}{u}</loc><changefreq>{c}</changefreq><priority>{p}</priority></url>'
@@ -958,7 +1187,12 @@ def main():
                "Mandala mehndi designs in real photographs: centred circles of petals, dots and rings for palms and hands, each with a step-by-step copy guide.",
                "Mandala Mehndi Designs",
                "The mandala shelf: one strong centre — a ring of petals, dots and circles — built outwards. Perfect symmetry practice, and the Mandala Maker can help you sketch your own first.",
-               [d for d in ALL if d["style"] == "Mandala"], eyebrow="Style collection")
+               [d for d in ALL if d["style"] == "Mandala"], eyebrow="Style collection",
+               extra_html='<section class="qa10"><h2>Learn to draw one yourself</h2><p>Every mandala here is built ring by ring from a centre dot. Our <a href="/how-to-draw-mandala-mehndi/">step-by-step mandala guide</a> plans your rings, petals and honest drawing time before you touch the cone — or sketch it first in the <a href="/maker/">Mandala Maker</a>.</p></section>',
+               faq=[("What is the easiest mandala mehndi design to draw?",
+                     "A three-ring palm mandala: centre dot, one ring of eight petals, and a dotted halo. It takes about 10–15 minutes and forgives wobbly lines because the dots hide small unevenness."),
+                    ("How long does a simple mandala mehndi take?",
+                     "About 10–15 minutes for a simple three-ring design, 20–30 minutes for four or five rings with finger bands. Every design card on this page shows its own honest drawing time.")])
     collection("back-hand", "Back Hand Mehndi Designs — Real Photos | Mehndi Studio",
                "Back-of-hand mehndi designs in real photographs, from 5-minute vines to full bridal backs, each with difficulty, time and a step-by-step copy guide.",
                "Back Hand Mehndi Designs",
@@ -1031,6 +1265,8 @@ def main():
                     ("How much mehndi is right for a guest?",
                      "Hands front and back with fingertip caps is the classic guest look; add feet for a multi-day celebration. Full sleeves to the elbow are traditionally the bride's — the designs here keep you festive and appropriate.")])
     cone_guide()
+    darker_guide()
+    mandala_guide()
     credits_page()
     my_collection_page()
     maker_page()
