@@ -49,10 +49,11 @@ def _fit_desc(desc):
         i += 1
     return desc
 
-def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
+def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None, og_alt=None):
     title, desc = _fit_title(title), _fit_desc(desc)
     url = BASE + path
     og = og_img or (BASE + "/assets/og.png")
+    og_alt = og_alt or "Mehndi Studio — real photographs of halal mehndi designs: flowers, paisleys, mandalas and patterns"
     ld = ""
     if extra_ld:
         ld = ('<script type="application/ld+json">\n'
@@ -76,10 +77,12 @@ def head(title, desc, path, og_img=None, extra_ld=None, pin_desc=None):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{og}">
+<meta property="og:image:alt" content="{esc(og_alt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og}">
+<meta name="twitter:image:alt" content="{esc(og_alt)}">
 <meta property="og:site_name" content="Mehndi Studio">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -129,10 +132,15 @@ def footer(smartlink=SMARTLINK):
 </html>
 """
 
-AD_TOP = '<div class="ad-slot" data-slot="page-top"></div>\n'
-AD_BOTTOM = '<div class="ad-slot" data-slot="page-bottom"></div>\n'
-AD_MID = '<div class="ad-slot" data-slot="gallery-mid"></div>\n'
-AD_AFTER_STEPS = '<div class="ad-slot" data-slot="after-steps"></div>\n'
+# Exactly ONE Native slot per content page (fleet rule 20 Dec): placed near
+# the gallery/content, never buried at page bottom. ads.js labels it only
+# when it actually fills and collapses it when unfilled. Privacy + 404
+# intentionally carry no ad slot.
+AD_NATIVE = '<div class="ad-slot" data-slot="native"></div>\n'
+AD_MID = AD_NATIVE
+AD_AFTER_STEPS = AD_NATIVE
+AD_TOP = AD_NATIVE  # pages with no in-content slot: native at content top
+AD_BOTTOM = ""  # removed: no second/bottom slot
 COLL_JS = '<script src="/assets/js/collection.js" defer></script>\n'
 
 def _icon(paths):
@@ -164,7 +172,7 @@ def card(d):
     return f"""<article class="card" data-slug="{d['slug']}" data-difficulty="{esc(d['difficulty'])}" data-occasions="{esc(occ)}" data-style="{esc(d['style'])}" data-placement="{esc(d['placement'])}" data-time="{tband}">
   <a href="/designs/{d['slug']}/"><img src="{src}" alt="{esc(d['name'])} mehndi design — real photo of henna on the {esc(d['placement'].lower())}" loading="lazy" decoding="async" width="{w}" height="{h}"></a>
   <div class="card-body">
-    <h2><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h2>
+    <h3><a href="/designs/{d['slug']}/">{esc(d['name'])}</a></h3>
     <p class="facts"><span class="chip diff">{esc(d['difficulty'])}</span> <span class="chip">{ICON_CLOCK} {t} min</span> <span class="chip">{esc(d['style'])}</span> <span class="chip">{esc(d['placement'])}</span></p>
     <p class="credit">Photo: {esc(d['photo_author'])} · {esc(d['photo_license'])}</p>
     <p class="save-row"><button class="save-btn" type="button" data-save="{d['slug']}" aria-pressed="false">♡ Save to My Collection</button></p>
@@ -223,14 +231,15 @@ def home():
         return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in vals)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": NAME, "url": BASE + "/"},
-        {"@type": "ItemList", "name": "Mehndi designs", "numberOfItems": len(ALL),
-         "itemListElement": [{"@type": "ListItem", "position": i + 1,
-                              "url": f"{BASE}/designs/{d['slug']}/", "name": d["name"]}
-                             for i, d in enumerate(ALL)]}]}
-    all_cards = [card(d) for d in ALL]
-    grid_first = chr(10).join(all_cards[:24])
-    grid_rest = chr(10).join(all_cards[24:])
-    body = HEADER + AD_TOP + f"""
+        {"@type": "ItemList", "name": "Mehndi designs", "numberOfItems": len(ALL)}]}
+    # Home payload cap (20 Dec audit P1): preview the 24 easiest designs;
+    # the full catalogue lives on /designs/ and the category collections.
+    preview = sorted(ALL, key=lambda d: (COMPLEXITY[d["difficulty"]],
+                                         d["minutes"], d["slug"]))[:24]
+    preview_cards = [card(d) for d in preview]
+    grid_first = chr(10).join(preview_cards[:12])
+    grid_rest = chr(10).join(preview_cards[12:])
+    body = HEADER + f"""
 <main id="main" tabindex="-1">
 <section class="hero band">
   <p class="eyebrow eyebrow-light">Mehndi Studio · Free henna designs</p>
@@ -277,22 +286,16 @@ def home():
 </section>
 <section class="filters" id="gallery">
   <p class="eyebrow">The gallery</p>
-  <h2>Browse all {len(ALL)} designs</h2>
-  <div class="filter-row">
-    <label>Difficulty <select id="f-difficulty"><option value="">All levels</option>{opts(diffs)}</select></label>
-    <label>Occasion <select id="f-occasion"><option value="">All occasions</option>{opts(occs)}</select></label>
-    <label>Style <select id="f-style"><option value="">All styles</option>{opts(styles)}</select></label>
-    <label>Placement <select id="f-placement"><option value="">All placements</option>{opts(places)}</select></label>
-    <label>Time <select id="f-time"><option value="">Any time</option><option value="t1">Under 10 min</option><option value="t2">10–20 min</option><option value="t3">20–40 min</option><option value="t4">Over 40 min</option></select></label>
-  </div>
-  <p class="count" id="result-count"></p>
+  <h2>Start with the easiest designs</h2>
+  <p class="lede">The 24 easiest of our {len(ALL)} real designs, simplest first. Browse the full collection by level, or jump straight to a style below.</p>
+  <p class="count">Showing 24 of {len(ALL)} designs · <a href="/designs/">Browse all {len(ALL)} designs →</a> · <a href="/easiest/">Simple &amp; easiest</a> · <a href="/arabic/">Arabic</a> · <a href="/mandala/">Mandala</a> · <a href="/bridal/">Bridal</a> · <a href="/eid/">Eid</a></p>
   <div class="grid">
 {grid_first}
   </div>
 {AD_MID}  <div class="grid">
 {grid_rest}
   </div>
-  <p class="empty" id="no-results" hidden>No design matches that mix yet — try removing one filter.</p>
+  <p class="closing-cta"><a class="btn" href="/designs/">Browse all {len(ALL)} designs →</a></p>
 </section>
 <section class="collections band band-tint">
   <p class="eyebrow">Tools &amp; collections</p>
@@ -333,7 +336,7 @@ def home():
   <p class="fine">Every picture on this site is a real photograph of real henna, credited to its photographer on our <a href="/credits/">credits page</a> — and every design is halal: patterns and flowers only. Free, no sign-up, nothing to buy.</p>
 </section>
 </main>
-""" + AD_BOTTOM + '<script src="/assets/js/gallery.js" defer></script>\n' + COLL_JS + footer()
+""" + COLL_JS + footer()
     write("index.html", head(f"Mehndi Studio — {len(ALL)} Real Mehndi Designs & Guides",
           f"Browse {len(ALL)} real mehndi design photographs — halal designs only (flowers, paisleys, mandalas, patterns), easiest first, with difficulty, time and a step-by-step guide to copy each one.",
           "/", extra_ld=ld) + body)
@@ -378,7 +381,7 @@ def design_page(d):
                   if d["style"] in _style_url else esc(d["style"]))
     place_html = (f'<a href="{_place_url[d["placement"]]}">{esc(d["placement"])}</a>'
                   if d["placement"] in _place_url else esc(d["placement"]))
-    body = HEADER + AD_TOP + f"""
+    body = HEADER + f"""
 <main id="main" tabindex="-1">
 <article class="design">
   <section class="page-hero band">
@@ -419,7 +422,8 @@ def design_page(d):
     write(f"designs/{d['slug']}/index.html",
           head(f"{d['name']} Mehndi | Mehndi Studio",
                f"{d['name']}: {d['difficulty'].lower()} {d['style'].lower()} mehndi design in a real photo, about {d['minutes']} minutes. See its elements and follow the step-by-step copy guide.",
-               f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/photos/{d['slug']}.jpg", extra_ld=ld) + body)
+               f"/designs/{d['slug']}/", og_img=f"{BASE}/assets/img/photos/{d['slug']}.jpg", extra_ld=ld,
+               og_alt=f"{d['name']} mehndi design — real photograph of henna on the {d['placement'].lower()}") + body)
 
 # ================= COLLECTION PAGES =================
 RELATED = [("easiest", "Simple & easiest designs"), ("arabic", "Arabic designs"),
@@ -454,8 +458,9 @@ def collection(slugpath, title, desc, h1, intro, designs, faq=None, extra_html="
                      '\n</div>\n' + AD_MID + '<div class="grid">\n' +
                      chr(10).join(coll_cards[12:]) + '\n</div>')
     else:
-        grid_html = '<div class="grid">\n' + chr(10).join(coll_cards) + '\n</div>'
-    body = HEADER + AD_TOP + f"""
+        grid_html = ('<div class="grid">\n' + chr(10).join(coll_cards) +
+                     '\n</div>\n' + AD_MID)
+    body = HEADER + f"""
 <main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>{esc(h1)}</span></nav>
@@ -499,7 +504,7 @@ def beginner():
 <section class="howto">
 <h2>How to use this site</h2>
 <ol class="steps">
-<li><strong>Find</strong> a design you love: start with the <a href="/easiest/">easiest designs</a>, or filter the <a href="/#gallery">gallery</a> by difficulty, occasion, style, placement and time.</li>
+<li><strong>Find</strong> a design you love: start with the <a href="/easiest/">easiest designs</a>, or browse the <a href="/designs/">full gallery</a> by level, style and placement.</li>
 <li><strong>Copy</strong> it: open the design and follow its "How to copy this design" steps — they break the photo down element by element, in drawing order.</li>
 <li><strong>Save</strong> favourites with the ♡ button into <a href="/collection/">My Collection</a> (stored on this device only), <strong>download</strong> the photo to study it up close, or <strong>print</strong> the design page to trace over.</li>
 </ol>
@@ -557,7 +562,7 @@ def designs_index():
 <nav class="crumbs"><a href="/">Gallery</a> › <span>All designs A–Z by level</span></nav>
 <p class="eyebrow">Full index</p>
 <h1>All {len(ALL)} mehndi designs, by level</h1>
-<p class="lede">Every design on the site, grouped from very simple to full bridal. Prefer pictures? Use the <a href="/#gallery">gallery with filters</a> instead.</p>
+<p class="lede">Every design on the site, grouped from very simple to full bridal. Prefer pictures? Start with the <a href="/#gallery">easiest designs on the home page</a> or a style collection instead.</p>
 </section>
 {secs}
 </main>
@@ -619,7 +624,7 @@ def privacy():
 <p class="lede">Mehndi Studio is a static website. We run no accounts, no sign-ups, no comments and no contact forms, and we collect no personal information about you.</p>
 </section>
 <h2>What runs on this site</h2>
-<p>Pages are plain files. The gallery filters work entirely in your browser. Downloading a printable sheet simply downloads the image file — nothing is uploaded anywhere.</p>
+<p>Pages are plain files and work entirely in your browser. Downloading a printable sheet simply downloads the image file — nothing is uploaded anywhere.</p>
 <h2>Advertising</h2>
 <p>When advertising is enabled on this site it is served by Adsterra, which may use cookies to measure and personalise ads. You can clear or block cookies in your browser settings at any time; the site works fully without them.</p>
 <h2>Analytics</h2>
@@ -830,7 +835,7 @@ def cone_guide():
     faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
     easy = sorted((d for d in ALL if d["difficulty"] in ("Very simple", "Simple")),
                   key=lambda d: (COMPLEXITY[d["difficulty"]], d["minutes"], d["slug"]))[:4]
-    body = HEADER + AD_TOP + f"""
+    body = HEADER + f"""
 <main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>How to make a mehndi cone</span></nav>
@@ -895,7 +900,7 @@ def darker_guide():
             {"@type": "ListItem", "position": 2, "name": "Darker mehndi aftercare",
              "item": BASE + "/how-to-make-mehndi-darker-and-last-longer/"}]}]}
     faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
-    body = HEADER + AD_TOP + f"""
+    body = HEADER + f"""
 <main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>Darker mehndi aftercare</span></nav>
@@ -1044,7 +1049,7 @@ document.getElementById('mp-clear').addEventListener('click',function(){
 })();
 </script>
 """
-    body = HEADER + AD_TOP + f"""
+    body = HEADER + f"""
 <main id="main" tabindex="-1">
 <section class="page-hero band">
 <nav class="crumbs"><a href="/">Gallery</a> › <span>How to draw a mandala mehndi</span></nav>

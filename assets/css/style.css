@@ -147,8 +147,9 @@ ol.steps li, .lessons li { margin-bottom: .55rem; line-height: 1.5; }
 .step-visuals h3 a { color: var(--brand); text-decoration: none; }
 .dotd .grid, .trending .grid { grid-template-columns: repeat(auto-fill, minmax(230px, 300px)); }
 
-/* ---------- ads (slots untouched — structure/positions unchanged) ---------- */
-.ad-slot { max-width: 1180px; margin: .8rem auto; text-align: center; }
+/* ---------- ads: one Native slot/page; collapsed until it fills ---------- */
+.ad-slot { max-width: 1180px; margin: 0 auto; text-align: center; }
+.ad-slot.filled { margin: .8rem auto; }
 .ad-label { font-size: .7rem; color: var(--mut); text-transform: uppercase; letter-spacing: .08em; }
 
 /* ---------- fleet directory + footer ---------- */

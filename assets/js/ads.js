@@ -1,51 +1,50 @@
-/* Mehndi Studio — ad loader (fleet standard).
-   Adsterra website 6268057 (registered 10 Dec 2026, Approved) — slots are
-   filled with the site's own keys: page-top = 728x90 (every page),
-   page-bottom = 300x250 + Native (every page), gallery-mid = 300x250
-   (in-flow inside the homepage gallery grid and inside collection-page
-   grids — bridal, Eid), after-steps = 300x250 (design pages, in the
-   content column right after the step-by-step guide). The loader removes
-   any slot with no code, so no blank box ever shows.
-   NO popunder, NO social bar (fleet rule). Smartlink (placement 32774668)
-   is wired the fleet way: a clearly labelled "Sponsored" link in the
-   footer — see build.py's SMARTLINK constant. The site's genuine
-   downloads (printable design sheets, Mandala Maker PNG) stay clean. */
-window.ADS_CONFIG = {
-  slots: {
-    "page-top": "<script>atOptions={'key':'a4e7f8f227c35d01d20964f3cf3e68e1','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/a4e7f8f227c35d01d20964f3cf3e68e1/invoke.js\"></script>",
-    "page-bottom": "<script>atOptions={'key':'82bf1ec4487f69b23e53ec42cf6367c8','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/82bf1ec4487f69b23e53ec42cf6367c8/invoke.js\"></script><script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/32eb8e6af04475317558799178da9b23/invoke.js\"></script><div id=\"container-32eb8e6af04475317558799178da9b23\"></div>",
-    "gallery-mid": "<script>atOptions={'key':'82bf1ec4487f69b23e53ec42cf6367c8','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/82bf1ec4487f69b23e53ec42cf6367c8/invoke.js\"></script>",
-    "after-steps": "<script>atOptions={'key':'82bf1ec4487f69b23e53ec42cf6367c8','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/82bf1ec4487f69b23e53ec42cf6367c8/invoke.js\"></script>"
-  }
-};
+/* Mehndi Studio — ad loader (fleet standard, 20 Dec 2026).
+   Exactly ONE Native slot per content page, placed near the gallery /
+   content / result in build.py (never buried at page bottom). Existing
+   Native key only (Adsterra website 6268057); the old 728x90 and 300x250
+   banner slots were removed 20 Dec. NO popunder, NO social bar.
+   The "Advertisement" label is added ONLY when the Native container
+   actually fills; an unfilled slot is removed (collapsed, no blank box).
+   Smartlink stays a clearly labelled "Sponsored" footer link (build.py). */
 (function () {
-  var cfg = window.ADS_CONFIG || { slots: {} };
-  function fill(slot) {
-    var code = cfg.slots[slot.getAttribute("data-slot")];
-    if (!code) return false;
-    var label = document.createElement("div");
-    label.className = "ad-label";
-    label.textContent = "Advertisement";
-    slot.appendChild(label);
-    var box = document.createElement("div");
-    box.innerHTML = code;
-    slot.appendChild(box);
-    box.querySelectorAll("script").forEach(function (old) {
-      var s = document.createElement("script");
-      for (var i = 0; i < old.attributes.length; i++) {
-        s.setAttribute(old.attributes[i].name, old.attributes[i].value);
-      }
-      s.textContent = old.textContent;
-      old.replaceWith(s);
-    });
-    slot.classList.add("filled");
-    return true;
-  }
+  var NATIVE_KEY = "32eb8e6af04475317558799178da9b23";
   function run() {
-    document.querySelectorAll(".ad-slot[data-slot]").forEach(function (slot) {
-      if (!fill(slot)) {
-        setTimeout(function () { slot.remove(); }, 4500);
+    var slots = document.querySelectorAll(".ad-slot[data-slot]");
+    slots.forEach(function (slot, i) {
+      if (i > 0) { slot.remove(); return; } /* exactly one per page */
+      var container = document.createElement("div");
+      container.id = "container-" + NATIVE_KEY;
+      slot.appendChild(container);
+      var script = document.createElement("script");
+      script.async = true;
+      script.setAttribute("data-cfasync", "false");
+      script.src = "https://bauval.org/21/" + NATIVE_KEY + "/invoke.js";
+      slot.appendChild(script);
+      var done = false;
+      function filled() {
+        return container.childElementCount > 0 ||
+               container.textContent.trim().length > 0;
       }
+      function finish(ok) {
+        if (done) return;
+        done = true;
+        observer.disconnect();
+        if (!ok) { slot.remove(); return; } /* collapse unfilled */
+        var label = document.createElement("div");
+        label.className = "ad-label";
+        label.textContent = "Advertisement";
+        slot.insertBefore(label, container);
+        slot.classList.add("filled");
+      }
+      var observer = new MutationObserver(function () {
+        if (filled()) finish(true);
+      });
+      observer.observe(container, { childList: true, subtree: true });
+      var checks = 0;
+      var timer = setInterval(function () {
+        if (filled()) { clearInterval(timer); finish(true); }
+        else if (++checks >= 24) { clearInterval(timer); finish(false); }
+      }, 500); /* give up after ~12s: collapse, no label, no blank box */
     });
   }
   if (document.readyState === "loading") {
