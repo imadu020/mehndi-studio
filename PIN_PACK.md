@@ -1220,12 +1220,6 @@ Covers all 353 real-photo designs. One pin per design: pin the photo from its pa
 - **Description:** Real photo of a detailed bridal mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-jaali-lattice-both-hands/ (Photo: Sonaart, CC BY-SA 4.0)
 - **Alt text:** Bridal Paisley Jaali Lattice Both Hands mehndi design — real photo of henna on the both hands
 
-## Peacock Feather Jaali Lattice Back Hand
-- **Pin title:** Peacock Feather Jaali Lattice Back Hand Mehndi Design — Detailed, about 45 min
-- **Board:** Traditional mehndi designs
-- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-jaali-lattice-back-hand/ (Photo: Thamizhpparithi Maari, CC BY-SA 4.0)
-- **Alt text:** Peacock Feather Jaali Lattice Back Hand mehndi design — real photo of henna on the back hand
-
 ## Bridal Jaali Lattice Paisley Back Hand
 - **Pin title:** Bridal Jaali Lattice Paisley Back Hand Mehndi Design — Detailed, about 45 min
 - **Board:** Bridal mehndi designs
@@ -1514,18 +1508,6 @@ Covers all 353 real-photo designs. One pin per design: pin the photo from its pa
 - **Description:** Real photo of a detailed traditional mehndi design for the both hands — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/paisley-floral-both-hands-ix/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
 - **Alt text:** Paisley Floral Both Hands IX mehndi design — real photo of henna on the both hands
 
-## Peacock Feather Mandala Full Arm
-- **Pin title:** Peacock Feather Mandala Full Arm Mehndi Design — Detailed, about 65 min
-- **Board:** Traditional mehndi designs
-- **Description:** Real photo of a detailed traditional mehndi design for the full arm — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-mandala-full-arm/ (Photo: रोहित साव27, CC BY-SA 4.0)
-- **Alt text:** Peacock Feather Mandala Full Arm mehndi design — real photo of henna on the full arm
-
-## Peacock Feather Jaali Lattice Back Hand II
-- **Pin title:** Peacock Feather Jaali Lattice Back Hand II Mehndi Design — Detailed, about 45 min
-- **Board:** Traditional mehndi designs
-- **Description:** Real photo of a detailed traditional mehndi design for the back hand — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-jaali-lattice-back-hand-ii/ (Photo: Nikhita Prabakaran, CC0)
-- **Alt text:** Peacock Feather Jaali Lattice Back Hand II mehndi design — real photo of henna on the back hand
-
 ## Bridal Paisley Floral Both Hands
 - **Pin title:** Bridal Paisley Floral Both Hands Mehndi Design — Detailed, about 70 min
 - **Board:** Bridal mehndi designs
@@ -1549,12 +1531,6 @@ Covers all 353 real-photo designs. One pin per design: pin the photo from its pa
 - **Board:** Bridal mehndi designs
 - **Description:** Real photo of a detailed bridal mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/bridal-paisley-floral-feet/ (Photo: AmanAgrahari01, CC BY-SA 4.0)
 - **Alt text:** Bridal Paisley Floral Feet mehndi design — real photo of henna on the feet
-
-## Peacock Feather Paisley Feet
-- **Pin title:** Peacock Feather Paisley Feet Mehndi Design — Detailed, about 40 min
-- **Board:** Traditional mehndi designs
-- **Description:** Real photo of a detailed traditional mehndi design for the feet — elements, timing and a step-by-step copy guide: https://mehndi-studio-bh9.pages.dev/designs/peacock-feather-paisley-feet/ (Photo: Madhu ghorawat, CC BY-SA 4.0)
-- **Alt text:** Peacock Feather Paisley Feet mehndi design — real photo of henna on the feet
 
 ## Paisley Floral Both Hands X
 - **Pin title:** Paisley Floral Both Hands X Mehndi Design — Detailed, about 70 min
